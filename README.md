@@ -6,15 +6,15 @@
 <br/>
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git Submodules](https://img.shields.io/badge/Git-15%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
+![Git Submodules](https://img.shields.io/badge/Git-20%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
 ![Architectural Charter](https://img.shields.io/badge/Architecture-ElmasCore%20Charter-blue?style=flat-square)
-![Status](https://img.shields.io/badge/Status-15%20Active%20Systems-6366F1?style=flat-square)
+![Status](https://img.shields.io/badge/Status-20%20Active%20Systems-6366F1?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)
 
 <br/>
 
 **"From Data to Systems"**  
-Le hub d'orchestration souverain regroupant **quinze systèmes** de data science appliquée : compétitions ML Kaggle, épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable, survie industrielle et télémétrie financière.
+Le hub d'orchestration souverain regroupant **vingt systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED), épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
 
 </div>
 
@@ -22,12 +22,12 @@ Le hub d'orchestration souverain regroupant **quinze systèmes** de data science
 
 <table align="center">
 <tr>
-<td align="center"><h2>15</h2><sub>systèmes souverains</sub></td>
-<td align="center"><h2>1,483,124</h2><sub>observations auditées</sub></td>
+<td align="center"><h2>20</h2><sub>systèmes souverains</sub></td>
+<td align="center"><h2>20,300,000+</h2><sub>observations auditées</sub></td>
 <td align="center"><h2>0.95331</h2><sub>PCCF Public (#26 Top 2.0%)</sub></td>
-<td align="center"><h2>80.77%</h2><sub>NIDSZ Recall @ 0.1% FPR</sub></td>
-<td align="center"><h2>+$4.42M</h2><sub>HREOP Économie HRRP</sub></td>
-<td align="center"><h2>0.9658</h2><sub>AGCRS R² Hors-Temps</sub></td>
+<td align="center"><h2>0.8309</h2><sub>BNBOR LambdaRank MAP@7</sub></td>
+<td align="center"><h2>99.89%</h2><sub>ATMLO SLA Réseau 111 DAB</sub></td>
+<td align="center"><h2>-0.81%</h2><sub>BSSTE SVB Tier 1 @ +300bps</sub></td>
 </tr>
 </table>
 
@@ -53,6 +53,11 @@ Le hub d'orchestration souverain regroupant **quinze systèmes** de data science
    - [13. HREOP - Hospital 30-Day Readmission & Clinical Triage Optimization (130 US Hospitals)](#13-hreop---hospital-30-day-readmission--clinical-triage-optimization-130-us-hospitals)
    - [14. NIDSZ - Network Intrusion Detection & Zero-Day Generalization (UNSW-NB15)](#14-nidsz---network-intrusion-detection--zero-day-generalization-unsw-nb15)
    - [15. AGCRS - Global Agricultural Yield, Climate Shocks & Parametric Crop Insurance](#15-agcrs---global-agricultural-yield-climate-shocks--parametric-crop-insurance)
+   - [16. AMLGM - Anti-Money Laundering Graph & Motif Intelligence (IBM AML HI-Small)](#16-amlgm---anti-money-laundering-graph--motif-intelligence-ibm-aml-hi-small)
+   - [17. LGDIF - Loss Given Default & IFRS 9 Recovery Intelligence (LendingClub)](#17-lgdif---loss-given-default--ifrs-9-recovery-intelligence-lendingclub)
+   - [18. BNBOR - Banking Next-Best-Offer & Cross-Sell Ranking (Santander 24 Products)](#18-bnbor---banking-next-best-offer--cross-sell-ranking-santander-24-products)
+   - [19. ATMLO - ATM Cash Liquidity & Replenishment Optimization (NN5 111 UK ATMs)](#19-atmlo---atm-cash-liquidity--replenishment-optimization-nn5-111-uk-atms)
+   - [20. BSSTE - Banking Systemic Stress-Testing & Insolvency Early Warning (FDIC + FRED)](#20-bsste---banking-systemic-stress-testing--insolvency-early-warning-fdic--fred)
 4. [Synthèse Comparative des Enseignements & Conclusions Déclaratives](#synthèse-comparative-des-enseignements--conclusions-déclaratives)
 5. [Protocole de Gouvernance & Synchronisation Multi-Dépôts](#protocole-de-gouvernance--synchronisation-multi-dépôts)
 6. [Clonage & Reproduction Intégrale](#clonage--reproduction-intégrale)
@@ -93,6 +98,11 @@ flowchart TD
     ROOT --> SUB13["HREOP (elm-as/HREOP)"]
     ROOT --> SUB14["NIDSZ (elm-as/NIDSZ)"]
     ROOT --> SUB15["AGCRS (elm-as/AGCRS)"]
+    ROOT --> SUB16["AMLGM (elm-as/AMLGM)"]
+    ROOT --> SUB17["LGDIF (elm-as/LGDIF)"]
+    ROOT --> SUB18["BNBOR (elm-as/BNBOR)"]
+    ROOT --> SUB19["ATMLO (elm-as/ATMLO)"]
+    ROOT --> SUB20["BSSTE (elm-as/BSSTE)"]
 
     SUB1 --> P_SRC["src/ Domain Architecture"]
     SUB1 --> P_SUB["submissions/ Nelder-Mead Rank-Logit Blend"]
@@ -119,6 +129,11 @@ flowchart TD
     SUB13 --> HR_SRC["src/ Mortality Purge, Patient GroupKFold & HRRP Triage"]
     SUB14 --> NI_SRC["src/ Zero-Day LOAO, Low-FPR SOC & Shortcut Ablation"]
     SUB15 --> AG_SRC["src/ Dedup Panel FE, Climate Shocks & Conformal Insurance"]
+    SUB16 --> AM_SRC["src/ Causal Temporal GraphSAGE, AML Motifs & Subgraph Explorer"]
+    SUB17 --> LG_SRC["src/ ZOIB & Two-Stage Hurdle LGD, IFRS 9 Downturn ECL"]
+    SUB18 --> BN_SRC["src/ 24-Product LambdaRank, Markov, Implicit ALS & Anti-Spam"]
+    SUB19 --> AT_SRC["src/ 3-Level MinT/Bottom-Up Reconciliation & Newsvendor CIT"]
+    SUB20 --> BS_SRC["src/ FDIC/FRED VAR-IRF, 4-8Q CAMELS EWS & IRRBB Stress-Test"]
 
     style ROOT fill:#EEF2FF,stroke:#6366F1,color:#1e1b4b
     style SUB1 fill:#ECFDF5,stroke:#10B981,color:#064e3b
@@ -136,6 +151,11 @@ flowchart TD
     style SUB13 fill:#FEF2F2,stroke:#B91C1C,color:#7f1d1d
     style SUB14 fill:#ECFDF5,stroke:#0F766E,color:#134e4a
     style SUB15 fill:#FEFCE8,stroke:#B45309,color:#78350f
+    style SUB16 fill:#ECFDF5,stroke:#0F766E,color:#134e4a
+    style SUB17 fill:#FEF2F2,stroke:#B91C1C,color:#7f1d1d
+    style SUB18 fill:#EFF6FF,stroke:#0F2942,color:#0f172a
+    style SUB19 fill:#FFFBEB,stroke:#B45309,color:#78350f
+    style SUB20 fill:#FEF2F2,stroke:#991B1B,color:#7f1d1d
 ```
 
 ---
@@ -636,6 +656,92 @@ Sur le panel FAO/Banque Mondiale (`patelris/crop-yield-prediction-dataset`, `28 
 
 ---
 
+### 16. [AMLGM - Anti-Money Laundering Graph & Motif Intelligence (IBM AML HI-Small)](https://github.com/elm-as/AMLGM)
+> **Dépôt officiel** : [`elm-as/AMLGM`](https://github.com/elm-as/AMLGM) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/AMLGM/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Conformité LCB-FT, Graphes Dirigés Temporels & GraphSAGE`
+
+#### A. Problématique & Enjeux LCB-FT
+Sur **5 078 345 virements inter-comptes** (`IBM AML HI-Small`, `518 581` comptes, `370` circuits de blanchiment documentés), les règles seuils classiques déclenchent un taux de faux positifs massif (`60 %` de FPR). Comment détecter les circuits multi-sauts (*smurfing*, *fan-in/fan-out*, *scatter-gather*, *cycles*) sans fuite temporelle ni biais de la queue synthétique `09/11–09/18` ?
+
+#### B. Résultats Métriques Clés
+- **Détection de circuits complets (88 circuits hors-temps denses vs 440 sous-graphes négatifs BFS bidirectionnels)** : **`0.7848` PR-AUC (mean)** et **`0.7592` PR-AUC (max)** pour `Directed GraphSAGE + Motifs` (vs `0.4473` pour les règles seuils).
+- **Réduction des fausses alertes conformité (@ 65 % Rappel)** : **`-87.8 %`** (`GraphSAGE`) à **`-92.0 %`** (`Topological Motif MLP`), multipliant par **7.0× à 9.9×** la précision des analystes.
+
+<p align="center">
+  <img src="images/amlgm_ablation_pr_curves.png" alt="AMLGM Ablation PR Curves" width="88%" /><br/>
+  <sub><b>Figure 1. Ablation Graphe & Motifs AML.</b> Supériorité nette sur les circuits complets hors-temps.</sub>
+</p>
+
+---
+
+### 17. [LGDIF - Loss Given Default & IFRS 9 Recovery Intelligence (LendingClub)](https://github.com/elm-as/LGDIF)
+> **Dépôt officiel** : [`elm-as/LGDIF`](https://github.com/elm-as/LGDIF) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/LGDIF/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Risque Crédit Post-Défaut, Régression Bimodale ZOIB & IFRS 9`
+
+#### A. Problématique Post-Défaut & Provisionnement IFRS 9
+Sur `5 627` prêts réels en défaut (`LendingClub 2007–2011`), la **LGD** suit une distribution bornée sur $[0, 1]$ à fort pic de perte totale (`34.71 %` à $\text{LGD}=1$). Les régressions simples manquent ce régime bimodal (`0.06 %–0.49 %` prédit).
+
+#### B. Résultats Métriques Clés
+- **Calibration Bimodale Hors-Temps (`2011`, `$28.19M` EAD)** : **`Zero-One Inflated Beta (ZOIB)`** obtient la meilleure **MAE (`0.0649`)**, le meilleur **Pinball q10 (`0.0262`)** et capture le pic à 1 (`39.99 %` vs `31.79 %` observé) ; `Clipped OLS` atteint **`0.0507` CRPS**.
+- **Stress-Testing Downturn LGD (Frye-Jacobs)** : Sous choc récessif `+450 bps` de chômage, la LGD moyenne grimpe de `92.02 % → 99.37 %` et les provisions **IFRS 9 ECL** bondissent de **`+76.96 %`** (`+$4.20M`).
+- **Priorisation du Recouvrement (Top 20 %)** : **`+182.7 %`** de récupération nette réalisée vs ciblage aléatoire (`$969.7K` vs `$343.0K`).
+
+<p align="center">
+  <img src="images/lgdif_ifrs9_stress_ecl.png" alt="LGDIF IFRS 9 Downturn ECL" width="88%" /><br/>
+  <sub><b>Figure 1. Stress-Test IFRS 9 & Downturn LGD.</b> Hausse de +76.96 % des provisions ECL sous choc macro sévère.</sub>
+</p>
+
+---
+
+### 18. [BNBOR - Banking Next-Best-Offer & Cross-Sell Ranking (Santander 24 Products)](https://github.com/elm-as/BNBOR)
+> **Dépôt officiel** : [`elm-as/BNBOR`](https://github.com/elm-as/BNBOR) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/BNBOR/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Recommandation Multi-Produits, Learning-to-Rank & Anti-Spam`
+
+#### A. Problématique Cross-Sell Bancaire
+Sur **13 647 309 lignes mensuelles Santander** (`24` produits bancaires, `115 806` clients OOT non biaisés en mai 2016), recommander le prochain produit **non détenu** en évitant la pression commerciale excessive.
+
+#### B. Résultats Métriques Clés
+- **Benchmark Ranking Hors-Temps** : **`LightGBM LambdaRank`** domine largement avec **`0.8309` MAP@7**, **`0.8731` NDCG@7**, **`91.28 %` Recall@3** et **`72.15 %` HitRate@1** (vs `0.6435` Popularité, `0.7054` Markov, `0.1186` ALS pur).
+- **Simulation Anti-Spam** : Plafonner les envois au **Top 10 %** double le taux de conversion (`2.18 % → 4.54 %`), élimine **90 %** du spam et retourne la marge commerciale de **`-59 904 €`** à **`+6 298 €`** (`+66 202 €` d'écart net).
+
+<p align="center">
+  <img src="images/bnbor_antispam_conversion_frontier.png" alt="BNBOR Anti-Spam Frontier" width="88%" /><br/>
+  <sub><b>Figure 1. Frontière Anti-Spam & Marge Commerciale.</b> Retournement de +66.2 K€ en ciblant le Top 10 %.</sub>
+</p>
+
+---
+
+### 19. [ATMLO - ATM Cash Liquidity & Replenishment Optimization (NN5 111 UK ATMs)](https://github.com/elm-as/ATMLO)
+> **Dépôt officiel** : [`elm-as/ATMLO`](https://github.com/elm-as/ATMLO) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/ATMLO/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Séries Hiérarchiques (MinT / Bottom-Up) & Optimisation CIT (s, S)`
+
+#### A. Problématique Trésorerie DAB
+Prévoir simultanément `111` DAB britanniques (`NN5`, `791` jours) réconciliés sur une hiérarchie à **3 niveaux (`118` nœuds)** et optimiser les tournées de convoyeurs de fonds (CIT) sous arbitrage coût d'immobilisation vs rupture SLA.
+
+#### B. Résultats Métriques Clés
+- **Réconciliation Hiérarchique (`56` jours OOT)** : Erreur de cohérence ramenée de `£358.9K/j` à **`0.00000000` exact** (`Bottom-Up`, `OLS`, `MinT-Shrink`), avec **`18.52 %` wMAPE** bas-niveau et RMSE réseau abaissée à **`372.88`**.
+- **Politique Stochastique Newsvendor `(s, S)`** : Réduit le coût d'immobilisation de cash de **`-50.7 %`** (`£114.1K → £56.2K`) et les pénalités de rupture de **`-61.8 %`**, tout en maintenant **`99.89 %` de disponibilité DAB** sur `6 216` DAB-jours.
+
+<p align="center">
+  <img src="images/atmlo_cit_cost_optimization.png" alt="ATMLO CIT Cost Optimization" width="88%" /><br/>
+  <sub><b>Figure 1. Optimisation des Coûts CIT & SLA DAB.</b> -50.7 % de cash immobilisé à 99.89 % de disponibilité.</sub>
+</p>
+
+---
+
+### 20. [BSSTE - Banking Systemic Stress-Testing & Insolvency Early Warning (FDIC + FRED)](https://github.com/elm-as/BSSTE)
+> **Dépôt officiel** : [`elm-as/BSSTE`](https://github.com/elm-as/BSSTE) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/BSSTE/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Supervision Bancaire, VAR/IRF, CAMELS 4–8Q & Stress-Test IRRBB`
+
+#### A. Problématique ALM & Crise Régionale SVB 2023
+Croiser les bilans réglementaires réels **FDIC Call Reports** (`5 284` banques-trimestres), les **588 faillites bancaires US (2000–2024)** et les taux **FRED** (`119` trimestres) pour modéliser la transmission macro (`VAR(4)` + IRF), détecter l'insolvabilité à 4–8 trimestres et simuler un choc de taux `+100/+300 bps`.
+
+#### B. Résultats Métriques Clés
+- **Alerte Avancée 4–8 Trimestres (OOT `2015–2024`)** : `Banking Z-Score` atteint **`0.8603` ROC-AUC**, `Logistic CAMELS` **`0.6777` PR-AUC**, et `LightGBM CAMELS+IRRBB` capture **`53.92 %`** des faillites dans le Top décile.
+- **Stress-Test Bilan `2022Q4` (`+300 bps`)** : **`$573.9B`** de pertes MTM obligataires, **`40` banques sous le seuil PCA 4 %** (`$2.59T` d'actifs), et le ratio Tier 1 de **Silicon Valley Bank (`CERT 24735`)** chute à **`-0.81 %` (insolvable)** dès le bilan pré-crise.
+
+<p align="center">
+  <img src="images/bsste_sector_fragility_map.png" alt="BSSTE 2022Q4 Sector Fragility Map" width="88%" /><br/>
+  <sub><b>Figure 1. Carte de Fragilité Bancaire US (2022Q4).</b> SVB, Signature et First Republic isolées avant la crise de mars 2023.</sub>
+</p>
+
+---
+
 ## Synthèse Comparative des Enseignements & Conclusions Déclaratives
 
 Le tableau suivant récapitule les enseignements empiriques fondamentaux dégagés par chaque système :
@@ -657,6 +763,11 @@ Le tableau suivant récapitule les enseignements empiriques fondamentaux dégag�
 | **HREOP** | Clinique & Triage HRRP | 99 343 séjours (69 990 patients) | LightGBM Patient GroupKFold | **0.6787 AUC · +$4.42M HRRP** | Purger décès/hospice et grouper par patient élimine 41.57 % de fuite ; le Top 15 % maximise l'économie nette. |
 | **NIDSZ** | Cybersécurité Zero-Day | 257 673 flux (UNSW-NB15) | LightGBM Platt + LOAO | **80.77% @ 0.1% FPR · 143k/s** | L'ablation des raccourcis lab accélère le débit (+42 %) et renforce le zero-day `Exploits`/`Worms`, mais `Shellcode` reste fragile. |
 | **AGCRS** | Agronomie & Climat | 13 130 panel unique (101 pays) | Ridge FE + Conformal Adaptatif | **0.9658 R² · 89.77% PICP** | Dédupliquer -53.51 % révèle la vraie résilience ; Sorgho & Maïs subissent le choc sécheresse (-6.3 % à -7.4 %) et l'Afrique un risque FN de 7.80 %. |
+| **AMLGM** | Conformité LCB-FT / AML | 5 078 345 virements (IBM AML) | GraphSAGE Causal + Motifs | **0.7848 Circuit PR-AUC · -92.0% FAR** | Les motifs topologiques causaux et GraphSAGE réduisent jusqu'à 92 % les fausses alertes conformité sur circuits complets hors-temps. |
+| **LGDIF** | Risque Crédit / IFRS 9 | 5 627 prêts en défaut (LC) | ZOIB + Two-Stage Hurdle + Vasicek | **0.0649 MAE · +77.0% ECL Shock** | ZOIB capture le pic bimodal à LGD=1 (39.99 % vs 0.06 % OLS) ; un choc récessif +450 bps accroît les provisions IFRS 9 de +77 %. |
+| **BNBOR** | Retail / Cross-Sell | 13 647 309 lignes (Santander) | LambdaRank + Markov + ALS | **0.8309 MAP@7 · +66.2 K€ Swing** | LambdaRank hybride surclasse ALS pur (0.8309 vs 0.1186) ; le cap anti-spam Top 10 % double la conversion et rend la campagne rentable. |
+| **ATMLO** | Trésorerie / Réseau DAB | 111 DAB × 791 jours (NN5 UK) | MinT-Shrink / Bottom-Up + (s, S) | **18.52% wMAPE · 99.89% SLA** | La réconciliation exacte (0.0000) + Newsvendor (s, S) divise par deux le coût d'immobilisation de cash (-50.7 %) à 99.89 % de disponibilité. |
+| **BSSTE** | ALM & Risque Systémique | 5 284 Call Reports + 588 faillites | VAR(4) IRF + CAMELS + IRRBB | **0.8603 EWS AUC · SVB -0.81% T1** | Le stress-test +300 bps sur bilans 2022Q4 chiffre $573.9B de pertes MTM et identifie l'insolvabilité de SVB un trimestre avant sa chute. |
 
 ---
 
@@ -675,7 +786,7 @@ L'orchestration des dépôts satellites et la cohérence de livraison entre le h
 
 ## Clonage & Reproduction Intégrale
 
-Pour cloner l'ensemble du hub et l'intégralité de ses 15 sous-modules en une seule commande :
+Pour cloner l'ensemble du hub et l'intégralité de ses 20 sous-modules en une seule commande :
 
 ```bash
 git clone --recurse-submodules https://github.com/elm-as/DataScience.git
