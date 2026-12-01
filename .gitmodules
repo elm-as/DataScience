@@ -55,3 +55,6 @@
 [submodule "ATMLO"]
 	path = ATMLO
 	url = https://github.com/elm-as/ATMLO.git
+[submodule "BSSTE"]
+	path = BSSTE
+	url = https://github.com/elm-as/BSSTE.git
