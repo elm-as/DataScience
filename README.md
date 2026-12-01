@@ -660,15 +660,32 @@ Sur le panel FAO/Banque Mondiale (`patelris/crop-yield-prediction-dataset`, `28 
 > **Dépôt officiel** : [`elm-as/AMLGM`](https://github.com/elm-as/AMLGM) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/AMLGM/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Conformité LCB-FT, Graphes Dirigés Temporels & GraphSAGE`
 
 #### A. Problématique & Enjeux LCB-FT
-Sur **5 078 345 virements inter-comptes** (`IBM AML HI-Small`, `518 581` comptes, `370` circuits de blanchiment documentés), les règles seuils classiques déclenchent un taux de faux positifs massif (`60 %` de FPR). Comment détecter les circuits multi-sauts (*smurfing*, *fan-in/fan-out*, *scatter-gather*, *cycles*) sans fuite temporelle ni biais de la queue synthétique `09/11–09/18` ?
+Sur **5 078 345 virements inter-comptes** (`IBM AML HI-Small`, `518 581` comptes, `5 177` transactions illicites et `370` circuits de blanchiment documentés), les règles seuils classiques déclenchent un taux de faux positifs massif (`60.02 %` de FPR) qui submerge les équipes conformité. Comment détecter les circuits multi-sauts (*smurfing*, *fan-in/fan-out*, *scatter-gather*, *cycles de layering*) en garantissant l'absence de fuite temporelle, la résolution des collisions de numéros de compte inter-banques et l'isolation de la queue synthétique `09/11–09/18` ?
 
-#### B. Résultats Métriques Clés
-- **Détection de circuits complets (88 circuits hors-temps denses vs 440 sous-graphes négatifs BFS bidirectionnels)** : **`0.7848` PR-AUC (mean)** et **`0.7592` PR-AUC (max)** pour `Directed GraphSAGE + Motifs` (vs `0.4473` pour les règles seuils).
-- **Réduction des fausses alertes conformité (@ 65 % Rappel)** : **`-87.8 %`** (`GraphSAGE`) à **`-92.0 %`** (`Topological Motif MLP`), multipliant par **7.0× à 9.9×** la précision des analystes.
+#### B. Démarche : Graphe Dirigé Temporel, Motifs Causaux & GraphSAGE
+1. **Audit & Échantillonnage Fermé (`ibm_aml_loader.py`, `pattern_circuit_parser.py`)** : Résolution des `8` collisions inter-banques par clé composite `(Bank ID, Account Number)`, exclusion du raccourci générateur `is_cross_currency`, normalisation en USD sur 15 devises et préservation intégrale des `370/370` circuits (`3 209` arêtes).
+2. **Extraction de Motifs Causaux (`aml_motif_extractor.py`)** : Calcul strictement causal (`t' ≤ t`, invariance vérifiée à `atol = 0`) du *smurfing* 24h, de la vélocité de transit, des cycles courts 2–4 sauts et des structures *scatter-gather* sur 96h.
+3. **Ablation 4 Niveaux & Évaluation Circuits Complets (`ablation_trainer.py`, `circuit_metrics.py`)** : Comparaison `Règles Seuils` → `Raw Edge MLP` → `Topological Motif MLP` → `Directed GraphSAGE + Motifs` évalués sur `88` circuits complets strictement dans la fenêtre dense `[09/06, 09/11)` face à `440` sous-graphes négatifs construits par BFS bidirectionnelle.
+
+#### C. Résultats Métriques Clés
+- **Circuits Complets Hors-Temps (`88` circuits vs `440` sous-graphes négatifs)** : **`0.7848` PR-AUC (mean)** et **`0.7592` PR-AUC (max)** pour `Directed GraphSAGE + Motifs` (vs `0.5294` / `0.4473` pour les règles seuils).
+- **Performance Arête & Topologies (ratio 1:5)** : `Topological Motif MLP` atteint **`0.2761` Edge PR-AUC** et **`0.9266` ROC-AUC** ; par topologie, `GraphSAGE` atteint `0.8032` sur `CYCLE`, `0.9139` sur `BIPARTITE`, `0.8692` sur `FAN-OUT` et `0.8520` sur `FAN-IN`.
+- **Réduction des Fausses Alertes (@ 65 % Rappel)** : **`-87.8 %`** (`GraphSAGE`, précision ×7.0) jusqu'à **`-92.0 %`** (`Topological Motif MLP`, précision ×9.9 : `2.28 % → 22.56 %`).
 
 <p align="center">
   <img src="images/amlgm_ablation_pr_curves.png" alt="AMLGM Ablation PR Curves" width="88%" /><br/>
-  <sub><b>Figure 1. Ablation Graphe & Motifs AML.</b> Supériorité nette sur les circuits complets hors-temps.</sub>
+  <sub><b>Figure 1. Ablation Graphe & Motifs AML.</b> Gain net des motifs causaux et de GraphSAGE sur les circuits complets.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Regarder le parcours de l'argent repère le blanchiment que les seuils ratent** : Au lieu d'alerter sur chaque gros virement isolé, suivre les allers-retours en boucle (*cycles*) et l'éclatement rapide des fonds (*fan-out / scatter-gather*) permet d'identifier des réseaux complets de blanchiment.
+> 2. **Jusqu'à 9 fausses alertes sur 10 supprimées pour les analystes** : À niveau de détection identique (65 % des opérations suspectes interceptées), le système réduit de **87.8 % à 92.0 %** le volume de faux positifs par rapport aux règles bancaires classiques.
+
+<p align="center">
+  <img src="images/amlgm_false_alert_reduction.png" alt="AMLGM False Alert Reduction" width="88%" /><br/>
+  <sub><b>Figure 2. Réduction des Fausses Alertes Conformité.</b> Frontière de charge analyste à rappel équivalent.</sub>
 </p>
 
 ---
@@ -677,16 +694,32 @@ Sur **5 078 345 virements inter-comptes** (`IBM AML HI-Small`, `518 581` comptes
 > **Dépôt officiel** : [`elm-as/LGDIF`](https://github.com/elm-as/LGDIF) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/LGDIF/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Risque Crédit Post-Défaut, Régression Bimodale ZOIB & IFRS 9`
 
 #### A. Problématique Post-Défaut & Provisionnement IFRS 9
-Sur `5 627` prêts réels en défaut (`LendingClub 2007–2011`), la **LGD** suit une distribution bornée sur $[0, 1]$ à fort pic de perte totale (`34.71 %` à $\text{LGD}=1$). Les régressions simples manquent ce régime bimodal (`0.06 %–0.49 %` prédit).
+Une fois qu'un emprunteur est déjà en défaut (`Charged Off`), quelle part de l'exposition (`EAD`) la banque va-t-elle réellement perdre ? Sur les **5 627 prêts en défaut** de `LendingClub (2007–2011)`, la **LGD** (*Loss Given Default*) est bornée sur $[0, 1]$ avec un fort pic de perte totale (`34.71 %` à $\text{LGD} = 1$, moyenne `92.16 %`). Les régressions classiques ignorent ces masses aux bornes et de nombreuses études fuient involontairement les montants déjà remboursés après défaut (`total_pymnt`, `recoveries`).
 
-#### B. Résultats Métriques Clés
-- **Calibration Bimodale Hors-Temps (`2011`, `$28.19M` EAD)** : **`Zero-One Inflated Beta (ZOIB)`** obtient la meilleure **MAE (`0.0649`)**, le meilleur **Pinball q10 (`0.0262`)** et capture le pic à 1 (`39.99 %` vs `31.79 %` observé) ; `Clipped OLS` atteint **`0.0507` CRPS**.
-- **Stress-Testing Downturn LGD (Frye-Jacobs)** : Sous choc récessif `+450 bps` de chômage, la LGD moyenne grimpe de `92.02 % → 99.37 %` et les provisions **IFRS 9 ECL** bondissent de **`+76.96 %`** (`+$4.20M`).
-- **Priorisation du Recouvrement (Top 20 %)** : **`+182.7 %`** de récupération nette réalisée vs ciblage aléatoire (`$969.7K` vs `$343.0K`).
+#### B. Démarche : Purge Post-Défaut, Modèles Bimodaux & Stress-Test IFRS 9
+1. **Purge Stricte & Découpage Hors-Temps (`origination_feature_builder.py`)** : Liste noire automatisée des 14 variables post-défaut, imputation strictement intra-train et découpage chronologique `2007–2010` (`2 371` défauts incluant la crise 2008–2009) → test hors-temps `2011` (`3 256` défauts, `$28.19M` d'EAD).
+2. **Benchmark Distributionnel Bimodal (`zoib_hurdle_models.py`)** : Comparaison `Clipped OLS` vs `Single-Stage LightGBM` vs `Two-Stage Hurdle (LGBM + Beta)` vs **`Zero-One Inflated Beta (ZOIB)`** évalués par **CRPS**, **Pinball Loss (`q10/q50/q90`)**, **1-Wasserstein** et calibration de la masse $P(\text{LGD}=1)$.
+3. **Provisionnement Downturn LGD & Recouvrement (`ifrs9_downturn_ecl.py`)** : Projection **Frye-Jacobs / Vasicek** sous chocs de chômage (`+100 / +200 / +450 bps`) pour calculer l'ECL IFRS 9, et classement des dossiers par récupération nette attendue après `$150` de frais d'agence.
+
+#### C. Résultats Métriques Clés
+- **Calibration Bimodale Hors-Temps (`2011`)** : **`ZOIB`** obtient la meilleure **MAE (`0.0649`)**, le meilleur **Pinball q10 (`0.0262`)** et reproduit le pic à 1 (`39.99 %` prédit vs `31.79 %` observé, contre `0.06 %` pour OLS et `0.49 %` pour LightGBM simple) ; `Clipped OLS` obtient **`0.0507` CRPS** et **`0.0208` 1-Wasserstein**.
+- **Stress-Test IFRS 9 (Choc Récessif `+450 bps` UNRATE)** : La LGD moyenne passe de `92.02 % → 99.37 %` et les provisions **ECL** bondissent de **`+76.96 %`** (`$5.45M → $9.65M`, soit `+$4.20M` de provisions additionnelles).
+- **Priorisation du Recouvrement (Top 20 %)** : **`$969 694`** de recouvrement net réalisé vs `$342 999` en aléatoire (**`+182.71 %` de lift**).
+
+<p align="center">
+  <img src="images/lgdif_bimodal_distribution.png" alt="LGDIF Bimodal Distribution" width="88%" /><br/>
+  <sub><b>Figure 1. Distribution Bimodale [0, 1] & Calibration QQ.</b> Capture du pic de perte totale par ZOIB vs régression linéaire.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Un modèle standard oublie qu'un défaut sur trois ne rapporte rien** : Les régressions classiques prédisent presque toujours une perte moyenne autour de 92 % et ratent le pic à 100 % de perte. Les modèles bimodaux (`ZOIB`, `Two-Stage Hurdle`) modélisent explicitement cette réalité comptable.
+> 2. **En récession, les provisions bancaires explosent presque du simple au double** : Sous un choc sévère de chômage (`+450 bps`), le montant que la banque doit mettre de côté en provisions IFRS 9 augmente de **+77 %** (`+$4.20M` sur le portefeuille test), tandis qu'un ciblage intelligent du recouvrement multiplie presque par 3 les sommes récupérées (`+182.7 %`).
 
 <p align="center">
   <img src="images/lgdif_ifrs9_stress_ecl.png" alt="LGDIF IFRS 9 Downturn ECL" width="88%" /><br/>
-  <sub><b>Figure 1. Stress-Test IFRS 9 & Downturn LGD.</b> Hausse de +76.96 % des provisions ECL sous choc macro sévère.</sub>
+  <sub><b>Figure 2. Stress-Test IFRS 9 & Downturn LGD.</b> Escalade des provisions ECL sous chocs macroéconomiques Bâle III.</sub>
 </p>
 
 ---
@@ -694,16 +727,32 @@ Sur `5 627` prêts réels en défaut (`LendingClub 2007–2011`), la **LGD** sui
 ### 18. [BNBOR - Banking Next-Best-Offer & Cross-Sell Ranking (Santander 24 Products)](https://github.com/elm-as/BNBOR)
 > **Dépôt officiel** : [`elm-as/BNBOR`](https://github.com/elm-as/BNBOR) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/BNBOR/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Recommandation Multi-Produits, Learning-to-Rank & Anti-Spam`
 
-#### A. Problématique Cross-Sell Bancaire
-Sur **13 647 309 lignes mensuelles Santander** (`24` produits bancaires, `115 806` clients OOT non biaisés en mai 2016), recommander le prochain produit **non détenu** en évitant la pression commerciale excessive.
+#### A. Problématique Cross-Sell Bancaire & Pression Commerciale
+Sur **13 647 309 lignes mensuelles** de la banque Santander (`24` produits bancaires : comptes, épargne, cartes, crédits, fonds, pensions), comment recommander chaque mois le prochain produit **non encore détenu** par le client sans détruire la marge ni irriter la clientèle par des campagnes de masse (*mass blast*) ?
 
-#### B. Résultats Métriques Clés
-- **Benchmark Ranking Hors-Temps** : **`LightGBM LambdaRank`** domine largement avec **`0.8309` MAP@7**, **`0.8731` NDCG@7**, **`91.28 %` Recall@3** et **`72.15 %` HitRate@1** (vs `0.6435` Popularité, `0.7054` Markov, `0.1186` ALS pur).
-- **Simulation Anti-Spam** : Plafonner les envois au **Top 10 %** double le taux de conversion (`2.18 % → 4.54 %`), élimine **90 %** du spam et retourne la marge commerciale de **`-59 904 €`** à **`+6 298 €`** (`+66 202 €` d'écart net).
+#### B. Démarche : Transition Markov, ALS Implicite, LambdaRank & Politique Anti-Spam
+1. **Panel Chronologique Sans Fuite (`adoption_panel_builder.py`)** : Échantillonnage non biaisé par hachage déterministe client (`ncodpers % 8 == 0`), entraînement strict sur `2016-03 → 2016-04` (`115 388` clients, `3 372` adopteurs) et test hors-temps sur `2016-04 → 2016-05` (`115 806` clients, `3 505` adopteurs), avec masquage systématique (`-1e9`) des produits déjà détenus.
+2. **Benchmark 4 Familles de Recommandation (`collaborative_als_and_markov.py`, `lambdarank_cross_sell.py`)** : `Popularity Prior` → `Markov Transition Matrix` $P(j \mid i)$ → `Implicit ALS` (factorisation matricielle latente) → **`LightGBM LambdaRank`** combinant profil client, transitions Markov et affinité ALS.
+3. **Simulation Commerciale Anti-Spam (`ranking_and_antispam_metrics.py`)** : Évaluation de 4 plafonds de contact (`100 %`, `40 %`, `20 %`, `10 %`) sous économie unitaire réelle (`45 €` de marge / conversion vs `1.50 €` / contact).
+
+#### C. Résultats Métriques Clés
+- **Benchmark Ranking Hors-Temps (Mai 2016)** : **`LightGBM LambdaRank`** domine avec **`0.8309` MAP@7**, **`0.8731` NDCG@7**, **`91.28 %` Recall@3** et **`72.15 %` HitRate@1** (vs `0.7054` Markov, `0.6435` Popularité et `0.1186` ALS pur).
+- **Simulation Anti-Spam** : Le `Mass Blast (100 %)` convertit à `2.18 %` pour une perte nette de **`-59 904 €`** ; le cap **`VIP Precision (Top 10 %)`** double la conversion à **`4.54 %`** (`526` conversions pour `11 581` envois) et génère **`+6 298.50 €`** de marge nette (**`+66 202 €`** d'amélioration).
+
+<p align="center">
+  <img src="images/bnbor_ranking_benchmark.png" alt="BNBOR Ranking Benchmark" width="88%" /><br/>
+  <sub><b>Figure 1. Benchmark Learning-to-Rank (24 Produits).</b> Domination de LightGBM LambdaRank sur MAP@7 (0.8309) et NDCG@7 (0.8731).</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **En banque de détail, la trajectoire d'équipement bat le filtrage collaboratif pur** : Savoir quels produits le client détient déjà (transitions Markov) combiné à son profil dans un classeur `LambdaRank` prédit le bon prochain produit dans le Top 3 dans **91.3 %** des cas, là où l'ALS pur échoue sur un catalogue de 24 produits (`0.1186` MAP@7).
+> 2. **Contacter 10 fois moins de clients fait passer la campagne de déficitaire à rentable** : Arroser toute la base fait perdre **59 904 €** en frais de contact ; ne cibler que les **10 %** les plus réceptifs supprime **90 % du spam**, double le taux d'achat (**4.54 %**) et dégage un bénéfice net de **+6 298 €**.
 
 <p align="center">
   <img src="images/bnbor_antispam_conversion_frontier.png" alt="BNBOR Anti-Spam Frontier" width="88%" /><br/>
-  <sub><b>Figure 1. Frontière Anti-Spam & Marge Commerciale.</b> Retournement de +66.2 K€ en ciblant le Top 10 %.</sub>
+  <sub><b>Figure 2. Frontière Anti-Spam & Marge Commerciale.</b> Retournement de +66.2 K€ en plafonnant la pression commerciale.</sub>
 </p>
 
 ---
@@ -711,16 +760,32 @@ Sur **13 647 309 lignes mensuelles Santander** (`24` produits bancaires, `115 80
 ### 19. [ATMLO - ATM Cash Liquidity & Replenishment Optimization (NN5 111 UK ATMs)](https://github.com/elm-as/ATMLO)
 > **Dépôt officiel** : [`elm-as/ATMLO`](https://github.com/elm-as/ATMLO) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/ATMLO/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Séries Hiérarchiques (MinT / Bottom-Up) & Optimisation CIT (s, S)`
 
-#### A. Problématique Trésorerie DAB
-Prévoir simultanément `111` DAB britanniques (`NN5`, `791` jours) réconciliés sur une hiérarchie à **3 niveaux (`118` nœuds)** et optimiser les tournées de convoyeurs de fonds (CIT) sous arbitrage coût d'immobilisation vs rupture SLA.
+#### A. Problématique Trésorerie DAB & Logistique Convoyeurs (CIT)
+Sur les **111 distributeurs automatiques britanniques réels** du benchmark `NN5` (`791` jours consécutifs), la banque doit résoudre deux problèmes couplés : produire des prévisions de retraits **strictement cohérentes** du DAB individuel jusqu'au coffre national, et décider quand envoyer un fourgon blindé (`£180/passage`) en arbitrant entre le coût d'immobilisation du cash (`5.5 %/an`) et les pénalités de rupture de billets (`£250/£1K` + `£350` SLA).
 
-#### B. Résultats Métriques Clés
-- **Réconciliation Hiérarchique (`56` jours OOT)** : Erreur de cohérence ramenée de `£358.9K/j` à **`0.00000000` exact** (`Bottom-Up`, `OLS`, `MinT-Shrink`), avec **`18.52 %` wMAPE** bas-niveau et RMSE réseau abaissée à **`372.88`**.
-- **Politique Stochastique Newsvendor `(s, S)`** : Réduit le coût d'immobilisation de cash de **`-50.7 %`** (`£114.1K → £56.2K`) et les pénalités de rupture de **`-61.8 %`**, tout en maintenant **`99.89 %` de disponibilité DAB** sur `6 216` DAB-jours.
+#### B. Démarche : Hiérarchie 3 Niveaux, Réconciliation MinT & Politique `(s, S)`
+1. **Hiérarchie Bancaire 118 Nœuds (`nn5_atm_loader.py`)** : Construction de la matrice de sommation $S \in \mathbb{R}^{118 \times 111}$ (`1` réseau national → `6` dépôts régionaux CIT → `111` DAB) avec découpage strict `679` j train / `56` j validation covariance / **`56` j test hors-temps**.
+2. **Réconciliation Hiérarchique (`hierarchical_mint_forecaster.py`)** : Prévisions causales saisonnières (lags `1, 7, 14, 21, 28`, moyennes glissantes, sin/cos calendrier) réconciliées par `Bottom-Up`, `OLS` et **`MinT-Shrink`** (covariance rétrécie de Wickramasuriya estimée sur les résidus pré-test).
+3. **Optimisation Stochastique d'Inventaire (`cit_inventory_optimizer.py`)** : Simulation sur `6 216` DAB-jours comparant calendrier hebdomadaire fixe, seuil réactif et politique dynamique **Newsvendor `(s, S)`** avec export du calendrier optimal des tournées CIT (`cit_optimal_schedule.csv`).
+
+#### C. Résultats Métriques Clés
+- **Réconciliation Hiérarchique (`56` jours OOT)** : Erreur de cohérence réduite de `£358.9K/j` (base incohérente) à **`0.00000000` exact** (`Bottom-Up`, `OLS`, `MinT-Shrink`), avec **`18.52 %` wMAPE** bas-niveau et RMSE réseau abaissée de `386.27 → 372.88`.
+- **Économie de Gestion de Cash (`6 216` DAB-jours)** : La politique **Newsvendor `(s, S)`** abaisse le coût d'immobilisation de **`-50.7 %`** (`£114 057 → £56 206`), coupe les pénalités de rupture de **`-61.8 %`** (`£15 603 → £5 955`) et obtient le coût total minimal (**`£265 021`** vs `£269 520` fixe et `£413 759` réactif) à **`99.89 %` de disponibilité DAB**.
+
+<p align="center">
+  <img src="images/atmlo_hierarchical_forecast.png" alt="ATMLO Hierarchical Forecast" width="88%" /><br/>
+  <sub><b>Figure 1. Prévision Hiérarchique 56 Jours (111 DAB).</b> Cohérence exacte 0.0000 sur les 118 nœuds du réseau.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Prévoir chaque DAB séparément crée des écarts de trésorerie de £359 000 par jour** : Sans réconciliation hiérarchique, la somme des prévisions individuelles ne correspond jamais au besoin du coffre national. La réconciliation garantit un équilibre exact au centime près tout en améliorant la précision globale.
+> 2. **Charger au bon moment divise par deux l'argent qui dort dans les machines** : Remplacer les tournées hebdomadaires rigides par une politique Newsvendor `(s, S)` pilotée par la prévision réduit de **50.7 %** le cash immobilisé et de **61.8 %** les pénalités de rupture, tout en gardant les distributeurs disponibles **99.89 %** du temps.
 
 <p align="center">
   <img src="images/atmlo_cit_cost_optimization.png" alt="ATMLO CIT Cost Optimization" width="88%" /><br/>
-  <sub><b>Figure 1. Optimisation des Coûts CIT & SLA DAB.</b> -50.7 % de cash immobilisé à 99.89 % de disponibilité.</sub>
+  <sub><b>Figure 2. Optimisation des Coûts CIT & SLA DAB.</b> -50.7 % de coût d'immobilisation à 99.89 % de disponibilité.</sub>
 </p>
 
 ---
@@ -728,16 +793,35 @@ Prévoir simultanément `111` DAB britanniques (`NN5`, `791` jours) réconcilié
 ### 20. [BSSTE - Banking Systemic Stress-Testing & Insolvency Early Warning (FDIC + FRED)](https://github.com/elm-as/BSSTE)
 > **Dépôt officiel** : [`elm-as/BSSTE`](https://github.com/elm-as/BSSTE) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/BSSTE/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Supervision Bancaire, VAR/IRF, CAMELS 4–8Q & Stress-Test IRRBB`
 
-#### A. Problématique ALM & Crise Régionale SVB 2023
-Croiser les bilans réglementaires réels **FDIC Call Reports** (`5 284` banques-trimestres), les **588 faillites bancaires US (2000–2024)** et les taux **FRED** (`119` trimestres) pour modéliser la transmission macro (`VAR(4)` + IRF), détecter l'insolvabilité à 4–8 trimestres et simuler un choc de taux `+100/+300 bps`.
+#### A. Problématique ALM & Risque Systémique (Scénario SVB 2023)
+La faillite éclair de *Silicon Valley Bank*, *Signature Bank* et *First Republic* en 2023 a révélé la vulnérabilité des bilans bancaires à la conjonction d'une hausse rapide des taux d'intérêt (moins-values latentes sur obligations longues/MBS) et d'une forte part de dépôts non assurés. Comment quantifier la transmission macro-financière des taux, détecter les banques en détresse **4 à 8 trimestres avant faillite** et stress-tester les fonds propres Tier 1 du secteur ?
 
-#### B. Résultats Métriques Clés
-- **Alerte Avancée 4–8 Trimestres (OOT `2015–2024`)** : `Banking Z-Score` atteint **`0.8603` ROC-AUC**, `Logistic CAMELS` **`0.6777` PR-AUC**, et `LightGBM CAMELS+IRRBB` capture **`53.92 %`** des faillites dans le Top décile.
-- **Stress-Test Bilan `2022Q4` (`+300 bps`)** : **`$573.9B`** de pertes MTM obligataires, **`40` banques sous le seuil PCA 4 %** (`$2.59T` d'actifs), et le ratio Tier 1 de **Silicon Valley Bank (`CERT 24735`)** chute à **`-0.81 %` (insolvable)** dès le bilan pré-crise.
+#### B. Démarche : Données Réglementaires FDIC + FRED, VAR/IRF & Chocs IRRBB
+1. **Collecte Réglementaire Directe (`fdic_fred_loader.py`)** : Ingestion en direct via l'API publique **FDIC BankFind** (`588` faillites 2000–2024, `5 284` bilans trimestriels Call Reports incluant SVB `CERT 24735`) croisée avec `119` trimestres **FRED** (`FEDFUNDS`, `DGS10`, `DGS2`, `UNRATE`).
+2. **Économétrie Macro `VAR(4)` & Alerte Avancée 4–8Q (`macro_var_and_ews.py`)** : Estimation d'un `VAR(4)` avec fonctions de réponse impulsionnelle orthogonales (`12` trimestres) et benchmark hors-temps (`2008–2014` train → `2015–2024` test, purge stricte des trimestres post-faillite) entre `Banking Z-Score`, `Logistic CAMELS` et `LightGBM CAMELS+IRRBB`.
+3. **Stress-Test Bilan IRRBB (`balance_sheet_stress_test.py`)** : Réévaluation *mark-to-market* des portefeuilles obligataires `2022Q4` (duration modifiée `5.5` ans MBS / `4.0` ans autres titres) sous chocs parallèles de **`+100 / +200 / +300 bps`**.
+
+#### C. Résultats Métriques Clés
+- **Alerte Avancée 4–8 Trimestres (OOT `2015–2024`)** : `Banking Z-Score` atteint **`0.8603` ROC-AUC**, `Logistic CAMELS` obtient la meilleure **PR-AUC (`0.6777`)**, et `LightGBM CAMELS+IRRBB` capture **`53.92 %`** des faillites dans le Top décile.
+- **Stress-Test Bilan `2022Q4` (`+100 / +200 / +300 bps`)** :
+  - `+100 bps` : `$191.3B` de pertes MTM, `12` banques `< 4 %` Tier 1, SVB Tier 1 `7.96 % → 5.21 %`.
+  - `+200 bps` : `$382.6B` de pertes MTM, `23` banques `< 4 %` Tier 1, SVB passe sous le seuil réglementaire (`2.29 %`).
+  - **`+300 bps`** : **`$573.9B`** de pertes MTM, **`40` banques sous 4 % Tier 1 (`$2.59T` d'actifs)**, et **Silicon Valley Bank tombe à `-0.81 %` (techniquement insolvable)**.
+
+<p align="center">
+  <img src="images/bsste_tier1_rate_shock_stress.png" alt="BSSTE Tier 1 Rate Shock Stress" width="88%" /><br/>
+  <sub><b>Figure 1. Stress-Test Taux (+100/+200/+300 bps).</b> $573.9B de pertes MTM sectorielles et insolvabilité de SVB (-0.81 % Tier 1).</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **La faillite de Silicon Valley Bank était lisible dans son bilan un trimestre avant la crise** : Dès fin décembre 2022, appliquer un choc de taux de `+300 bps` sur son portefeuille d'obligations efface l'intégralité de ses fonds propres (`-0.81 %` de Tier 1), alors que **86.4 %** de ses dépôts n'étaient pas assurés.
+> 2. **Les ratios prudentiels simples restent un radar fiable d'une crise à l'autre** : Entraînés uniquement avant 2015, le Z-Score bancaire (`0.860` AUC) et les modèles CAMELS (`53.9 %` des faillites captées dans le Top 10 %) repèrent efficacement les établissements fragiles 1 à 2 ans avant leur chute.
 
 <p align="center">
   <img src="images/bsste_sector_fragility_map.png" alt="BSSTE 2022Q4 Sector Fragility Map" width="88%" /><br/>
-  <sub><b>Figure 1. Carte de Fragilité Bancaire US (2022Q4).</b> SVB, Signature et First Republic isolées avant la crise de mars 2023.</sub>
+  <sub><b>Figure 2. Carte de Fragilité Bancaire US (2022Q4).</b> SVB, Signature et First Republic isolées dans la zone de danger pré-crise.</sub>
 </p>
 
 ---
