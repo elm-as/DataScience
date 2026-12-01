@@ -46,3 +46,6 @@
 [submodule "AMLGM"]
 	path = AMLGM
 	url = https://github.com/elm-as/AMLGM.git
+[submodule "LGDIF"]
+	path = LGDIF
+	url = https://github.com/elm-as/LGDIF.git
