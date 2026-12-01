@@ -43,3 +43,6 @@
 [submodule "AGCRS"]
 	path = AGCRS
 	url = https://github.com/elm-as/AGCRS.git
+[submodule "AMLGM"]
+	path = AMLGM
+	url = https://github.com/elm-as/AMLGM.git
