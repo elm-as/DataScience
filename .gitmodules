@@ -49,3 +49,6 @@
 [submodule "LGDIF"]
 	path = LGDIF
 	url = https://github.com/elm-as/LGDIF.git
+[submodule "BNBOR"]
+	path = BNBOR
+	url = https://github.com/elm-as/BNBOR.git
