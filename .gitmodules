@@ -52,3 +52,6 @@
 [submodule "BNBOR"]
 	path = BNBOR
 	url = https://github.com/elm-as/BNBOR.git
+[submodule "ATMLO"]
+	path = ATMLO
+	url = https://github.com/elm-as/ATMLO.git
