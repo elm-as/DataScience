@@ -6,15 +6,15 @@
 <br/>
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git Submodules](https://img.shields.io/badge/Git-20%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
+![Git Submodules](https://img.shields.io/badge/Git-25%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
 ![Architectural Charter](https://img.shields.io/badge/Architecture-ElmasCore%20Charter-blue?style=flat-square)
-![Status](https://img.shields.io/badge/Status-20%20Active%20Systems-6366F1?style=flat-square)
+![Status](https://img.shields.io/badge/Status-25%20Active%20Systems-6366F1?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)
 
 <br/>
 
 **"From Data to Systems"**  
-Le hub d'orchestration souverain regroupant **vingt systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED), épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
+Le hub d'orchestration souverain regroupant **vingt-cinq systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible), épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
 
 </div>
 
@@ -22,12 +22,13 @@ Le hub d'orchestration souverain regroupant **vingt systèmes** de data science 
 
 <table align="center">
 <tr>
-<td align="center"><h2>20</h2><sub>systèmes souverains</sub></td>
-<td align="center"><h2>20,300,000+</h2><sub>observations auditées</sub></td>
+<td align="center"><h2>25</h2><sub>systèmes souverains</sub></td>
+<td align="center"><h2>38,000,000+</h2><sub>observations auditées</sub></td>
 <td align="center"><h2>0.95331</h2><sub>PCCF Public (#26 Top 2.0%)</sub></td>
 <td align="center"><h2>0.8309</h2><sub>BNBOR LambdaRank MAP@7</sub></td>
 <td align="center"><h2>99.89%</h2><sub>ATMLO SLA Réseau 111 DAB</sub></td>
 <td align="center"><h2>-0.81%</h2><sub>BSSTE SVB Tier 1 @ +300bps</sub></td>
+<td align="center"><h2>-10.1%</h2><sub>MRVAR capital BRW vs HS</sub></td>
 </tr>
 </table>
 
@@ -58,6 +59,11 @@ Le hub d'orchestration souverain regroupant **vingt systèmes** de data science 
    - [18. BNBOR - Banking Next-Best-Offer & Cross-Sell Ranking (Santander 24 Products)](#18-bnbor---banking-next-best-offer--cross-sell-ranking-santander-24-products)
    - [19. ATMLO - ATM Cash Liquidity & Replenishment Optimization (NN5 111 UK ATMs)](#19-atmlo---atm-cash-liquidity--replenishment-optimization-nn5-111-uk-atms)
    - [20. BSSTE - Banking Systemic Stress-Testing & Insolvency Early Warning (FDIC + FRED)](#20-bsste---banking-systemic-stress-testing--insolvency-early-warning-fdic--fred)
+   - [21. MRVAR - Market Risk VaR/ES & Basel FRTB Backtesting (Multi-Asset Book 2003-2025)](#21-mrvar---market-risk-vares--basel-frtb-backtesting-multi-asset-book-2003-2025)
+   - [22. CRDPD - Probability of Default Scorecard & IFRS 9 Staging (Home Credit 307k Applicants)](#22-crdpd---probability-of-default-scorecard--ifrs-9-staging-home-credit-307k-applicants)
+   - [23. DEPRN - Deposit Runoff & Non-Maturity Deposit Behavioural Modelling (FDIC 4,912 Banks + FRED)](#23-deprn---deposit-runoff--non-maturity-deposit-behavioural-modelling-fdic-4912-banks--fred)
+   - [24. YCFMD - Yield-Curve Factor Modelling, Forecasting & IRRBB Gap Analysis (US Treasury 2001-2025)](#24-ycfmd---yield-curve-factor-modelling-forecasting--irrbb-gap-analysis-us-treasury-2001-2025)
+   - [25. CRDFX - Card Fraud Sequences, Leakage Audit & Cost-Sensitive Alerting (IEEE-CIS 590k)](#25-crdfx---card-fraud-sequences-leakage-audit--cost-sensitive-alerting-ieee-cis-590k)
 4. [Synthèse Comparative des Enseignements & Conclusions Déclaratives](#synthèse-comparative-des-enseignements--conclusions-déclaratives)
 5. [Protocole de Gouvernance & Synchronisation Multi-Dépôts](#protocole-de-gouvernance--synchronisation-multi-dépôts)
 6. [Clonage & Reproduction Intégrale](#clonage--reproduction-intégrale)
@@ -103,6 +109,11 @@ flowchart TD
     ROOT --> SUB18["BNBOR (elm-as/BNBOR)"]
     ROOT --> SUB19["ATMLO (elm-as/ATMLO)"]
     ROOT --> SUB20["BSSTE (elm-as/BSSTE)"]
+    ROOT --> SUB21["MRVAR (elm-as/MRVAR)"]
+    ROOT --> SUB22["CRDPD (elm-as/CRDPD)"]
+    ROOT --> SUB23["DEPRN (elm-as/DEPRN)"]
+    ROOT --> SUB24["YCFMD (elm-as/YCFMD)"]
+    ROOT --> SUB25["CRDFX (elm-as/CRDFX)"]
 
     SUB1 --> P_SRC["src/ Domain Architecture"]
     SUB1 --> P_SUB["submissions/ Nelder-Mead Rank-Logit Blend"]
@@ -134,6 +145,11 @@ flowchart TD
     SUB18 --> BN_SRC["src/ 24-Product LambdaRank, Markov, Implicit ALS & Anti-Spam"]
     SUB19 --> AT_SRC["src/ 3-Level MinT/Bottom-Up Reconciliation & Newsvendor CIT"]
     SUB20 --> BS_SRC["src/ FDIC/FRED VAR-IRF, 4-8Q CAMELS EWS & IRRBB Stress-Test"]
+    SUB21 --> MR_SRC["src/ HS/BRW/EWMA/GARCH-t/FHS VaR-ES, Kupiec-Christoffersen & FRTB Capital"]
+    SUB22 --> CP_SRC["src/ WoE Scorecards, Isotonic LightGBM, IFRS 9 SICR & IRB Capital"]
+    SUB23 --> DP_SRC["src/ FDIC Deposit Betas, OOT Runoff 2023 & BCBS 368 NMD EVE"]
+    SUB24 --> YC_SRC["src/ Nelson-Siegel-Svensson, Diebold-Li vs RW & Six IRRBB Shocks"]
+    SUB25 --> FX_SRC["src/ Card-Holder Sequences, Live-Replay Leakage & Cost-Optimal Alerts"]
 
     style ROOT fill:#EEF2FF,stroke:#6366F1,color:#1e1b4b
     style SUB1 fill:#ECFDF5,stroke:#10B981,color:#064e3b
@@ -156,6 +172,11 @@ flowchart TD
     style SUB18 fill:#EFF6FF,stroke:#0F2942,color:#0f172a
     style SUB19 fill:#FFFBEB,stroke:#B45309,color:#78350f
     style SUB20 fill:#FEF2F2,stroke:#991B1B,color:#7f1d1d
+    style SUB21 fill:#EFF6FF,stroke:#1D4ED8,color:#1e3a8a
+    style SUB22 fill:#F0FDF4,stroke:#16A34A,color:#14532d
+    style SUB23 fill:#FFFBEB,stroke:#B45309,color:#78350f
+    style SUB24 fill:#ECFDF5,stroke:#0F766E,color:#134e4a
+    style SUB25 fill:#FEF2F2,stroke:#B91C1C,color:#7f1d1d
 ```
 
 ---
@@ -826,6 +847,182 @@ La faillite éclair de *Silicon Valley Bank*, *Signature Bank* et *First Republi
 
 ---
 
+### 21. [MRVAR - Market Risk VaR/ES & Basel FRTB Backtesting (Multi-Asset Book 2003-2025)](https://github.com/elm-as/MRVAR)
+> **Dépôt officiel** : [`elm-as/MRVAR`](https://github.com/elm-as/MRVAR) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/MRVAR/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Risque de Marché, VaR/ES, Backtesting Bâle & Capital FRTB`
+
+#### A. Problématique Risque de Marché & Capital Réglementaire
+Une salle de marché doit chaque jour annoncer une perte maximale probable (VaR 99 %) et, depuis la FRTB, une perte moyenne au-delà de ce seuil (Expected Shortfall 97.5 %). Le régulateur vérifie ensuite le nombre de jours où la perte réelle a dépassé la VaR : trop d'exceptions et le multiplicateur de capital augmente (zone jaune/rouge). Quel modèle de VaR choisir sur un portefeuille multi-actifs de `$100M` pour être juste en crise sans immobiliser trop de capital ?
+
+#### B. Démarche : 5 Modèles de VaR, Backtesting Statistique & Capital Bâle 2.5 / FRTB
+1. **Portefeuille Multi-Actifs Réel (`yahoo_market_loader.py`)** : `8` instruments Yahoo Finance (actions US/Europe/émergents, Treasuries 7–10 ans et 20 ans+, crédit IG, or, EUR/USD) de `2003` à `2025`, soit **`5 748` jours de P&L**.
+2. **Cinq Modèles Concurrents (`var_es_forecasters.py`)** : Historique 250 j, *Age-Weighted* BRW (`λ = 0.98`), EWMA Normal RiskMetrics, `GARCH(1,1)`-Student t (fenêtre 750 j, ré-estimé tous les 21 j) et *Filtered Historical Simulation*.
+3. **Backtesting Hors-Échantillon `2008–2025` (`basel_backtesting.py`)** : `4 683` jours, tests de Kupiec (couverture) et Christoffersen (indépendance), feux tricolores Bâle sur fenêtre glissante de 250 j, test ES d'Acerbi-Székely `Z2`, puis capital Bâle 2.5 (`VaR + sVaR`) et FRTB (`ES` √10).
+
+#### C. Résultats Métriques Clés
+- **Modèle Retenu : BRW Age-Weighted** : `61` exceptions (`1.30 %` vs `1 %` attendu, Kupiec `p = 0.047`), **`0 %` de jours en zone rouge**, capital Bâle 2.5 **`$14.31M`** soit **`-10.1 %`** vs l'historique simple (`$15.93M`).
+- **EWMA Normal sous-estime les queues** : `85` exceptions (`1.82 %`), `3.68 %` des jours en zone rouge et pire test ES (`Z2 = -0.569`).
+- **Crises** : sur GFC / Euro / COVID / 2022, l'historique simple accumule `8 / 7 / 8 / 8` exceptions contre `3 / 3 / 5 / 6` pour BRW et `4 / 5 / 4 / 3` pour FHS ; pire perte journalière **`$5.48M`** (COVID).
+
+<p align="center">
+  <img src="images/mrvar_pnl_var_exceptions.png" alt="MRVAR P&L, VaR and Exceptions" width="88%" /><br/>
+  <sub><b>Figure 1. P&L Quotidien vs VaR 99 % (2008–2025).</b> Exceptions par modèle concentrées sur GFC, COVID et 2022.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Aucun modèle n'est parfait, mais certains réagissent mieux aux crises** : Tous les modèles dépassent légèrement le taux d'exceptions attendu et regroupent leurs erreurs en période de stress (aucun ne passe le test d'indépendance). Pondérer davantage les jours récents (BRW) suffit pourtant à ne jamais passer en zone rouge Bâle.
+> 2. **Mieux modéliser coûte moins cher en capital** : Le modèle BRW réduit le capital de marché de `10.1 %` par rapport à l'historique simple tout en faisant moins d'erreurs, alors que la loi normale (EWMA) semble économe mais se fait pénaliser en zone rouge `3.7 %` du temps.
+
+<p align="center">
+  <img src="images/mrvar_basel_traffic_light.png" alt="MRVAR Basel Traffic Light" width="88%" /><br/>
+  <sub><b>Figure 2. Feux Tricolores Bâle sur 250 Jours Glissants.</b> BRW et FHS ne touchent jamais la zone rouge.</sub>
+</p>
+
+---
+
+### 22. [CRDPD - Probability of Default Scorecard & IFRS 9 Staging (Home Credit 307k Applicants)](https://github.com/elm-as/CRDPD)
+> **Dépôt officiel** : [`elm-as/CRDPD`](https://github.com/elm-as/CRDPD) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/CRDPD/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Risque de Crédit, Scorecard WoE, IFRS 9 SICR & Capital IRB`
+
+#### A. Problématique Scoring Réglementaire & Provisionnement IFRS 9
+Une banque doit estimer la probabilité de défaut (PD) de chaque emprunteur avec un modèle **explicable** (scorecard à points validable par le régulateur), puis classer ses prêts en stages IFRS 9 : Stage 1 (provision à 12 mois), Stage 2 (dégradation significative du risque, provision sur toute la durée de vie) et Stage 3 (défaut). Un modèle explicable perd-il beaucoup face au machine learning, et la règle de dégradation repère-t-elle vraiment les futurs défauts ?
+
+#### B. Démarche : Scorecard WoE/IV, Challenger LightGBM & Moteur de Staging IFRS 9
+1. **Données Multi-Tables (`home_credit_loader.py`)** : **`307 511`** demandes Home Credit (taux de défaut `8.07 %`) enrichies de `~17.0M` lignes auxiliaires (bureau de crédit, demandes précédentes, historique d'échéances).
+2. **Scorecards Explicables (`woe_scorecard.py`)** : binning monotone Weight-of-Evidence, sélection par Information Value, régression logistique convertie en points (PDO), version « octroi » et version « comportementale ».
+3. **Challenger & Calibration (`pd_model_suite.py`)** : LightGBM calibré par régression isotone, contrôle de stabilité PSI.
+4. **IFRS 9 & Bâle (`ifrs9_staging_ecl.py`)** : dégradation significative (SICR) par déciles de PD et filet de sécurité 30 jours de retard, ECL 12 mois vs durée de vie, capital IRB retail.
+
+#### C. Résultats Métriques Clés
+- **Discrimination (Gini / KS)** : scorecard octroi **`0.497 / 0.371`**, scorecard comportementale **`0.518 / 0.390`**, LightGBM isotone **`0.558 / 0.416`** ; calibration ECE `< 0.0033` pour les trois, PSI `0.00016`.
+- **Bandes de Score** : le taux de défaut passe de **`26.9 %`** (pire bande) à **`1.3 %`** (meilleure bande).
+- **Staging IFRS 9** : Stage 2 = `4.73 %` des prêts avec un taux de défaut de **`17.41 %`** (**×2.29** vs Stage 1 à `7.60 %`) ; l'ECL passe de `1 237.8M` (12 mois) à **`1 392.2M`** en staging complet (**`+12.5 %`**). Capital IRB `2 006.4M` pour `25 079.5M` de RWA.
+
+<p align="center">
+  <img src="images/crdpd_roc_calibration.png" alt="CRDPD ROC and Calibration" width="88%" /><br/>
+  <sub><b>Figure 1. Discrimination & Calibration.</b> Scorecards explicables vs challenger LightGBM isotone.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Un modèle explicable reste compétitif** : La scorecard à points, lisible ligne par ligne par un auditeur, ne cède que `0.04` point de Gini au LightGBM. Pour un modèle réglementaire, cet écart justifie rarement de sacrifier la transparence.
+> 2. **La règle de dégradation IFRS 9 fait son travail, mais seulement en partie** : Les prêts basculés en Stage 2 font défaut `2.3` fois plus que les autres et la provision augmente de `12.5 %`. Pourtant, seuls `10.7 %` des défauts futurs sont signalés à l'avance en Stage 2 ou 3 : l'essentiel des défauts vient de prêts qui semblaient sains.
+
+<p align="center">
+  <img src="images/crdpd_ifrs9_staging_ecl.png" alt="CRDPD IFRS 9 Staging and ECL" width="88%" /><br/>
+  <sub><b>Figure 2. Staging IFRS 9 & Pertes Attendues.</b> Taux de défaut par stage et ECL 12 mois vs durée de vie.</sub>
+</p>
+
+---
+
+### 23. [DEPRN - Deposit Runoff & Non-Maturity Deposit Behavioural Modelling (FDIC 4,912 Banks + FRED)](https://github.com/elm-as/DEPRN)
+> **Dépôt officiel** : [`elm-as/DEPRN`](https://github.com/elm-as/DEPRN) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/DEPRN/blob/main/artifacts/dashboard.html) &bull; **Cible** : `ALM, Bêtas de Dépôts, Fuite de Dépôts 2023 & NMD Bâle (BCBS 368)`
+
+#### A. Problématique ALM : Que Valent Vraiment les Dépôts à Vue ?
+Les dépôts sans échéance (comptes courants, épargne) financent l'essentiel des banques. Leur comportement détermine la marge d'intérêt (quelle part des hausses de taux faut-il reverser aux déposants ?) et le risque de liquidité (combien peuvent partir en un trimestre, comme en mars 2023 ?). Les régulateurs (BCBS 368) imposent de découper ces dépôts en une part stable « cœur » et une part volatile. Comment mesurer ces comportements sur données réelles, banque par banque ?
+
+#### B. Démarche : Panel FDIC 2019–2025, Bêtas de Cycle & Alerte de Fuite Hors-Temps
+1. **Panel Réglementaire (`fdic_fred_deposit_loader.py`)** : API FDIC BankFind, **`109 127`** bilans trimestriels de **`4 912`** banques (`2019Q4–2025Q4`) : dépôts non assurés, à vue, MMDA, épargne, à terme, titres, fonds propres ; croisés avec FRED (Fed Funds, taux d'épargne et CD nationaux).
+2. **Bêtas de Dépôts (`deposit_beta_models.py`)** : bêta de cycle `2022–2023` (Fed Funds `+5.25 pts`) par banque, bêtas cumulés à retards distribués et régression pondérée des déterminants.
+3. **Alerte de Fuite (`deposit_runoff_models.py`)** : prédiction d'une fuite de dépôts `> 5 %` en un trimestre, entraînement 2021–2022 puis test hors-temps 2023–2025 (logistique vs LightGBM).
+4. **NMD Bâle (`nmd_irrbb_evaluation.py`)** : segmentation retail / mixte / wholesale, part cœur plafonnée BCBS 368, maturité comportementale et sensibilité EVE à `+200 bps`.
+
+#### C. Résultats Métriques Clés
+- **Bêtas de Cycle** : secteur **`0.441`**, médiane bancaire **`0.325`** (taux d'épargne national seulement `0.074`) ; la part de dépôts à terme (`+0.477`) et la part non assurée (`+0.189`) font monter le bêta, les titres le font baisser (`-0.315`) ; `R² = 0.41`.
+- **Alerte Hors-Temps** : LightGBM **`0.658` AUC** et **`24.1 %`** des fuites captées dans le Top décile (logistique `0.661` AUC, naïf `0.607`).
+- **Choc 2023Q1** : le taux de fuite passe de **`5.9 %`** (banques les moins exposées aux non-assurés) à **`18.3 %`** (les plus exposées), soit **×3.1**.
+- **EVE `+200 bps`** : `$591.3B` au total ; le segment wholesale (`$14.9T`) n'a que `50 %` de dépôts cœur.
+
+<p align="center">
+  <img src="images/deprn_deposit_beta_cycle.png" alt="DEPRN Deposit Beta Cycle" width="88%" /><br/>
+  <sub><b>Figure 1. Bêtas de Dépôts sur le Cycle 2022–2023.</b> Transmission partielle et différée des hausses de la Fed.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Les banques ont reversé moins de la moitié des hausses de taux** : Quand la Fed a monté ses taux de `5.25` points, le coût moyen des dépôts n'a suivi qu'à `44 %`, et à peine `7 %` pour un livret d'épargne type. C'est cette inertie qui fait la valeur des dépôts pour une banque, mais elle s'érode quand la clientèle est professionnelle ou non assurée.
+> 2. **Les dépôts non assurés sont le carburant des paniques bancaires** : Au premier trimestre 2023, les banques les plus dépendantes des dépôts non assurés ont subi trois fois plus de fuites que les autres. Un modèle simple entraîné avant 2023 repère un quart des fuites en surveillant seulement 10 % des banques.
+
+<p align="center">
+  <img src="images/deprn_runoff_2023.png" alt="DEPRN Deposit Runoff 2023" width="88%" /><br/>
+  <sub><b>Figure 2. Fuite des Dépôts 2023.</b> Incidence par quintile de dépôts non assurés et performance hors-temps.</sub>
+</p>
+
+---
+
+### 24. [YCFMD - Yield-Curve Factor Modelling, Forecasting & IRRBB Gap Analysis (US Treasury 2001-2025)](https://github.com/elm-as/YCFMD)
+> **Dépôt officiel** : [`elm-as/YCFMD`](https://github.com/elm-as/YCFMD) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/YCFMD/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Taux d'Intérêt, Nelson-Siegel-Svensson, Diebold-Li & Scénarios IRRBB BCBS 368`
+
+#### A. Problématique Courbe des Taux & Risque de Taux du Banking Book
+Trésoriers et équipes ALM utilisent la courbe des taux pour trois choses : actualiser les flux (il faut une courbe lisse), prévoir les taux (budget, couverture) et stress-tester la valeur économique des fonds propres (EVE) face aux six chocs réglementaires de Bâle. Peut-on prévoir la courbe mieux que « rien ne bouge » ? Et la sensibilité d'une banque dépend-elle du niveau de départ des taux ?
+
+#### B. Démarche : Ajustements Mensuels, Tournoi de Prévision & Six Chocs BCBS 368
+1. **Courbes Réelles (`fred_treasury_loader.py`)** : **`293`** courbes de fin de mois du Trésor américain (`11` maturités, 1 mois à 30 ans, `2001–2025`, FRED).
+2. **Modèles de Courbe (`nelson_siegel_models.py`)** : Nelson-Siegel à la Diebold-Li (`λ = 0.7308`/an) par MCO, Svensson par moindres carrés non linéaires bornés, ACP des variations mensuelles.
+3. **Tournoi de Prévision sans Fuite (`diebold_li_forecaster.py`)** : fenêtre croissante depuis décembre 2010, horizons `1 / 6 / 12` mois, AR(1) par facteur et VAR(1) joint contre la marche aléatoire.
+4. **IRRBB (`irrbb_gap_scenarios.py`)** : banque stylisée (dépôts cœur de bêta `0.33` repris de DEPRN), gap de refixation, six scénarios BCBS 368 avec plancher post-choc, ΔEVE et ΔNII à décembre 2021 (taux quasi nuls) et décembre 2025.
+
+#### C. Résultats Métriques Clés
+- **Ajustement** : erreur médiane **`9.5 bps`** en Nelson-Siegel, **`3.3 bps`** en Svensson ; trois facteurs expliquent **`96.3 %`** des variations (`69.9 / 20.5 / 5.8 %`).
+- **Prévision (RMSE moyen, bps)** : à 12 mois, marche aléatoire `108.7`, Diebold-Li `114.8`, **VAR(1) `104.5`** ; à 1 mois la marche aléatoire gagne (`20.9` vs `23.6`). Le gain du VAR se concentre sur le court terme (1 mois à 12 mois : `106` vs `134` bps).
+- **ΔEVE / Tier 1 sous `+200 bps`** : **`-19.9 %`** sur la courbe de décembre 2021 (au-delà du seuil de surveillance de `15 %`) contre **`-14.3 %`** sur celle de décembre 2025, pour un bilan identique ; ΔNII seulement `-5 bps` d'actifs.
+
+<p align="center">
+  <img src="images/ycfmd_curve_factors.png" alt="YCFMD Curve Surface and Factors" width="88%" /><br/>
+  <sub><b>Figure 1. Surface des Taux US 2001–2025.</b> Facteurs niveau / pente / courbure et erreur d'ajustement NS vs Svensson.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **« Les taux ne bougeront pas » reste une prévision redoutable** : Le modèle de Diebold-Li, référence académique, fait moins bien que la simple reconduction des taux actuels à tous les horizons sur 2011–2025, une période dominée par les changements de régime de la Fed. Seul le VAR joint gagne un peu, et seulement sur les taux courts à 6–12 mois.
+> 2. **La même banque passe ou échoue le test réglementaire selon le niveau des taux** : Avec un bilan identique, une hausse de `+200 bps` détruit `19.9 %` des fonds propres quand les taux partent de zéro (fin 2021) mais `14.3 %` quand ils partent de 4 % (fin 2025). Les banques qui ont allongé leur duration à taux nuls étaient les plus exposées précisément au moment où la Fed a monté ses taux.
+
+<p align="center">
+  <img src="images/ycfmd_irrbb_scenarios.png" alt="YCFMD IRRBB Scenarios" width="88%" /><br/>
+  <sub><b>Figure 2. Scénarios IRRBB BCBS 368.</b> Courbes choquées, gap de refixation et ΔEVE à taux bas (2021) vs taux normaux (2025).</sub>
+</p>
+
+---
+
+### 25. [CRDFX - Card Fraud Sequences, Leakage Audit & Cost-Sensitive Alerting (IEEE-CIS 590k)](https://github.com/elm-as/CRDFX)
+> **Dépôt officiel** : [`elm-as/CRDFX`](https://github.com/elm-as/CRDFX) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/CRDFX/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Fraude Carte E-Commerce, Séquences Porteur, Audit de Fuite & Seuil Économique`
+
+#### A. Problématique Fraude Carte & Illusion des Scores Hors-Ligne
+Une transaction carte en ligne doit être acceptée, refusée ou envoyée en revue en quelques millisecondes. Les modèles gagnants de la compétition IEEE-CIS reposaient sur des « agrégats porteur » (montant moyen, nombre de transactions, nombre d'e-mails par client) calculés sur **tout** le fichier, y compris les transactions postérieures. Ces gains tiennent-ils en production, où seul le passé est connu ? Et combien d'alertes une équipe fraude doit-elle traiter, sachant qu'une revue et un faux refus ont un coût ?
+
+#### B. Démarche : Reconstruction Porteur, Features Causales & Rejeu Temps Réel
+1. **Données Réelles (`ieee_cis_loader.py`)** : **`590 540`** transactions Vesta sur `182` jours (`3.50 %` de fraude), jointes aux attributs d'identité et d'appareil.
+2. **Reconstruction Porteur & Séquences Causales (`card_sequence_features.py`)** : identifiant `card1 + addr1 + (jour − D1)` (**`217 850`** porteurs), vélocité 1 h / 24 h / 7 j, délai depuis la transaction précédente, écart au montant moyen passé, calculés par recherche dichotomique vectorisée sans aucune information future.
+3. **Trois LightGBM Hors-Temps (`fraud_gbdt_models.py`)** : transaction seule, + séquences causales, + agrégats « full-history » ; entraînement jours `0–119`, arrêt précoce `120–144`, une semaine d'écart, test `152–182`. Le modèle full-history est ensuite **rejoué en temps réel** avec les agrégats tels qu'ils étaient connus à l'instant de chaque transaction.
+4. **Politique d'Alerte Économique (`cost_sensitive_policy.py`)** : seuil maximisant l'économie nette sur la validation (montant fraudé stoppé − `$4` par revue − `$6` de friction par fausse alerte), comparé à des budgets fixes de `0.5 %` à `5 %` d'alertes.
+
+#### C. Résultats Métriques Clés
+- **Détection Hors-Temps (PR-AUC / ROC-AUC)** : transaction seule **`0.537 / 0.908`**, + séquences causales `0.526 / 0.904`, + full-history hors-ligne `0.556 / 0.917`, **même modèle rejoué en temps réel `0.531 / 0.910`**.
+- **Fuite Mesurée** : le rejeu temps réel coûte `0.011` (validation) et `0.007` (test) de ROC-AUC au modèle full-history, qui repasse sous le modèle transactionnel en PR-AUC.
+- **Seuil Économique `0.025`** : `12.2 %` des transactions revues, **`72.7 %`** des montants fraudés stoppés (`74.0 %` des fraudes), économie nette **`$251 893`** sur 31 jours (`$477.4k` de fraude). Le budget `5 %` conserve `88 %` de cette économie avec `59 %` de revues en moins ; le budget `1 %` atteint `86.9 %` de précision mais ne stoppe que `15.1 %` des montants.
+
+<p align="center">
+  <img src="images/crdfx_pr_curves_leakage.png" alt="CRDFX PR Curves and Leakage" width="88%" /><br/>
+  <sub><b>Figure 1. Courbes Précision-Rappel Hors-Temps.</b> Le gain des agrégats full-history disparaît une fois rejoué en temps réel.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Les « features magiques » de Kaggle trichaient en partie sur le futur** : Résumer tout l'historique d'un client améliore le score hors-ligne, mais une banque ne connaît pas les achats que le client fera demain. Rejoué avec ce qu'un système réel aurait su, le modèle fait moins bien que le modèle simple basé sur la transaction seule.
+> 2. **L'historique du porteur est déjà dans les données** : Construire honnêtement la vélocité et les écarts de montant n'apporte rien de plus, car les colonnes de comptage et de délais fournies par Vesta résument déjà l'historique de chaque carte.
+> 3. **Le bon nombre d'alertes se décide en dollars, pas en précision** : Revoir 12 % des paiements stoppe près des trois quarts de l'argent fraudé ; se limiter à 1 % donne des alertes presque toujours justes mais laisse passer 85 % des montants.
+
+<p align="center">
+  <img src="images/crdfx_alert_economics.png" alt="CRDFX Alert Economics" width="88%" /><br/>
+  <sub><b>Figure 2. Économie des Alertes.</b> Courbe d'économie nette en validation et bilan de chaque politique sur le mois de test.</sub>
+</p>
+
+---
+
 ## Synthèse Comparative des Enseignements & Conclusions Déclaratives
 
 Le tableau suivant récapitule les enseignements empiriques fondamentaux dégagés par chaque système :
@@ -852,6 +1049,11 @@ Le tableau suivant récapitule les enseignements empiriques fondamentaux dégag�
 | **BNBOR** | Retail / Cross-Sell | 13 647 309 lignes (Santander) | LambdaRank + Markov + ALS | **0.8309 MAP@7 · +66.2 K€ Swing** | LambdaRank hybride surclasse ALS pur (0.8309 vs 0.1186) ; le cap anti-spam Top 10 % double la conversion et rend la campagne rentable. |
 | **ATMLO** | Trésorerie / Réseau DAB | 111 DAB × 791 jours (NN5 UK) | MinT-Shrink / Bottom-Up + (s, S) | **18.52% wMAPE · 99.89% SLA** | La réconciliation exacte (0.0000) + Newsvendor (s, S) divise par deux le coût d'immobilisation de cash (-50.7 %) à 99.89 % de disponibilité. |
 | **BSSTE** | ALM & Risque Systémique | 5 284 Call Reports + 588 faillites | VAR(4) IRF + CAMELS + IRRBB | **0.8603 EWS AUC · SVB -0.81% T1** | Le stress-test +300 bps sur bilans 2022Q4 chiffre $573.9B de pertes MTM et identifie l'insolvabilité de SVB un trimestre avant sa chute. |
+| **MRVAR** | Risque de Marché / FRTB | 5 748 jours × 8 actifs | HS, BRW, EWMA, GARCH-t, FHS | **0% zone rouge · -10.1% capital** | Pondérer les jours récents (BRW) évite la zone rouge Bâle et réduit le capital de 10.1 % ; aucun modèle ne passe le test d'indépendance des exceptions. |
+| **CRDPD** | Risque Crédit / IFRS 9 | 307 511 dossiers + 17.0M lignes | Scorecard WoE + LightGBM isotone | **0.518 Gini · Stage 2 ×2.29** | La scorecard explicable ne cède que 0.04 de Gini au ML ; le Stage 2 concentre un risque ×2.29 mais ne signale que 10.7 % des défauts futurs. |
+| **DEPRN** | ALM / Dépôts NMD | 109 127 bilans (4 912 banques) | Bêtas de cycle + LightGBM OOT | **β 0.441 · Fuite ×3.1 (2023)** | Les banques n'ont reversé que 44 % des hausses de la Fed ; les déposants non assurés ont triplé le taux de fuite en 2023Q1. |
+| **YCFMD** | Taux & IRRBB | 293 courbes × 11 maturités | NSS + Diebold-Li / VAR(1) + BCBS 368 | **3.3 bps NSS · -19.9% vs -14.3% T1** | La marche aléatoire bat Diebold-Li ; à bilan identique, +200 bps franchit le seuil de 15 % du Tier 1 à taux nuls (2021) mais pas en 2025. |
+| **CRDFX** | Fraude Carte / Alerting | 590 540 transactions (IEEE-CIS) | LightGBM OOT + rejeu live | **0.537 PR-AUC · 72.7% $ stoppés** | Les agrégats « full-history » gagnants de Kaggle perdent leur avantage une fois rejoués en temps réel ; le seuil économique stoppe 72.7 % des montants fraudés. |
 
 ---
 
@@ -870,7 +1072,7 @@ L'orchestration des dépôts satellites et la cohérence de livraison entre le h
 
 ## Clonage & Reproduction Intégrale
 
-Pour cloner l'ensemble du hub et l'intégralité de ses 20 sous-modules en une seule commande :
+Pour cloner l'ensemble du hub et l'intégralité de ses 25 sous-modules en une seule commande :
 
 ```bash
 git clone --recurse-submodules https://github.com/elm-as/DataScience.git
@@ -893,7 +1095,20 @@ Consultez **[`ELMAS.md`](./ELMAS.md)** pour le manifeste complet des règles de 
 
 ---
 
+## Auteur & Contact
+
+| | |
+|---|---|
+| **Auteur** | Elmas Tresor Oulobo, ElmasCore Research & Engineering |
+| **GitHub** | [@elm-as](https://github.com/elm-as) |
+| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 25 systèmes sous forme de sous-modules Git |
+| **Sous-dépôts** | `https://github.com/elm-as/<CODE>` (ex. [`elm-as/CRDFX`](https://github.com/elm-as/CRDFX), [`elm-as/YCFMD`](https://github.com/elm-as/YCFMD)) |
+
+Questions, retours ou propositions de collaboration : ouvrez une *issue* sur le dépôt parent [`elm-as/DataScience`](https://github.com/elm-as/DataScience/issues) ou sur le sous-dépôt concerné.
+
+---
+
 <div align="center">
 <sub>Hub souverain développé par <b>ElmasCore Research & Engineering</b> - "From Data to Systems"</sub><br/>
-<sub>Auteur : <b>Elmas Tresor Oulobo</b> ([@elm-as](https://github.com/elm-as))</sub>
+<sub>Auteur : <b>Elmas Tresor Oulobo</b> (<a href="https://github.com/elm-as">@elm-as</a>) &bull; Dépôt parent : <a href="https://github.com/elm-as/DataScience">elm-as/DataScience</a></sub>
 </div>

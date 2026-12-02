@@ -58,3 +58,18 @@
 [submodule "BSSTE"]
 	path = BSSTE
 	url = https://github.com/elm-as/BSSTE.git
+[submodule "MRVAR"]
+	path = MRVAR
+	url = https://github.com/elm-as/MRVAR.git
+[submodule "CRDPD"]
+	path = CRDPD
+	url = https://github.com/elm-as/CRDPD.git
+[submodule "DEPRN"]
+	path = DEPRN
+	url = https://github.com/elm-as/DEPRN.git
+[submodule "YCFMD"]
+	path = YCFMD
+	url = https://github.com/elm-as/YCFMD.git
+[submodule "CRDFX"]
+	path = CRDFX
+	url = https://github.com/elm-as/CRDFX.git
