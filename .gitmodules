@@ -73,3 +73,12 @@
 [submodule "CRDFX"]
 	path = CRDFX
 	url = https://github.com/elm-as/CRDFX.git
+[submodule "MTPLP"]
+	path = MTPLP
+	url = https://github.com/elm-as/MTPLP.git
+[submodule "PTFOS"]
+	path = PTFOS
+	url = https://github.com/elm-as/PTFOS.git
+[submodule "CBKEW"]
+	path = CBKEW
+	url = https://github.com/elm-as/CBKEW.git

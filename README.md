@@ -6,15 +6,15 @@
 <br/>
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git Submodules](https://img.shields.io/badge/Git-25%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
+![Git Submodules](https://img.shields.io/badge/Git-28%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
 ![Architectural Charter](https://img.shields.io/badge/Architecture-ElmasCore%20Charter-blue?style=flat-square)
-![Status](https://img.shields.io/badge/Status-25%20Active%20Systems-6366F1?style=flat-square)
+![Status](https://img.shields.io/badge/Status-28%20Active%20Systems-6366F1?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)
 
 <br/>
 
 **"From Data to Systems"**  
-Le hub d'orchestration souverain regroupant **vingt-cinq systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible), épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
+Le hub d'orchestration souverain regroupant **vingt-huit systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
 
 </div>
 
@@ -22,13 +22,15 @@ Le hub d'orchestration souverain regroupant **vingt-cinq systèmes** de data sci
 
 <table align="center">
 <tr>
-<td align="center"><h2>25</h2><sub>systèmes souverains</sub></td>
+<td align="center"><h2>28</h2><sub>systèmes souverains</sub></td>
 <td align="center"><h2>38,000,000+</h2><sub>observations auditées</sub></td>
 <td align="center"><h2>0.95331</h2><sub>PCCF Public (#26 Top 2.0%)</sub></td>
 <td align="center"><h2>0.8309</h2><sub>BNBOR LambdaRank MAP@7</sub></td>
 <td align="center"><h2>99.89%</h2><sub>ATMLO SLA Réseau 111 DAB</sub></td>
 <td align="center"><h2>-0.81%</h2><sub>BSSTE SVB Tier 1 @ +300bps</sub></td>
 <td align="center"><h2>-10.1%</h2><sub>MRVAR capital BRW vs HS</sub></td>
+<td align="center"><h2>137.8%</h2><sub>MTPLP S/P assureur GLM antisélectionné</sub></td>
+<td align="center"><h2>0.961</h2><sub>CBKEW AUC faillite à 1 an</sub></td>
 </tr>
 </table>
 
@@ -64,6 +66,9 @@ Le hub d'orchestration souverain regroupant **vingt-cinq systèmes** de data sci
    - [23. DEPRN - Deposit Runoff & Non-Maturity Deposit Behavioural Modelling (FDIC 4,912 Banks + FRED)](#23-deprn---deposit-runoff--non-maturity-deposit-behavioural-modelling-fdic-4912-banks--fred)
    - [24. YCFMD - Yield-Curve Factor Modelling, Forecasting & IRRBB Gap Analysis (US Treasury 2001-2025)](#24-ycfmd---yield-curve-factor-modelling-forecasting--irrbb-gap-analysis-us-treasury-2001-2025)
    - [25. CRDFX - Card Fraud Sequences, Leakage Audit & Cost-Sensitive Alerting (IEEE-CIS 590k)](#25-crdfx---card-fraud-sequences-leakage-audit--cost-sensitive-alerting-ieee-cis-590k)
+   - [26. MTPLP - Motor TPL Pricing, GLM vs LightGBM Tariffs & Adverse Selection (freMTPL2 678k Policies)](#26-mtplp---motor-tpl-pricing-glm-vs-lightgbm-tariffs--adverse-selection-fremtpl2-678k-policies)
+   - [27. PTFOS - Out-of-Sample Portfolio Construction: Optimizers vs 1/N (49 US Industries 1969-2026)](#27-ptfos---out-of-sample-portfolio-construction-optimizers-vs-1n-49-us-industries-1969-2026)
+   - [28. CBKEW - Corporate Bankruptcy Early Warning: Altman Z' vs ML, 1-5 Years Ahead (Polish Companies 43k)](#28-cbkew---corporate-bankruptcy-early-warning-altman-z-vs-ml-1-5-years-ahead-polish-companies-43k)
 4. [Synthèse Comparative des Enseignements & Conclusions Déclaratives](#synthèse-comparative-des-enseignements--conclusions-déclaratives)
 5. [Protocole de Gouvernance & Synchronisation Multi-Dépôts](#protocole-de-gouvernance--synchronisation-multi-dépôts)
 6. [Clonage & Reproduction Intégrale](#clonage--reproduction-intégrale)
@@ -114,6 +119,9 @@ flowchart TD
     ROOT --> SUB23["DEPRN (elm-as/DEPRN)"]
     ROOT --> SUB24["YCFMD (elm-as/YCFMD)"]
     ROOT --> SUB25["CRDFX (elm-as/CRDFX)"]
+    ROOT --> SUB26["MTPLP (elm-as/MTPLP)"]
+    ROOT --> SUB27["PTFOS (elm-as/PTFOS)"]
+    ROOT --> SUB28["CBKEW (elm-as/CBKEW)"]
 
     SUB1 --> P_SRC["src/ Domain Architecture"]
     SUB1 --> P_SUB["submissions/ Nelder-Mead Rank-Logit Blend"]
@@ -150,6 +158,9 @@ flowchart TD
     SUB23 --> DP_SRC["src/ FDIC Deposit Betas, OOT Runoff 2023 & BCBS 368 NMD EVE"]
     SUB24 --> YC_SRC["src/ Nelson-Siegel-Svensson, Diebold-Li vs RW & Six IRRBB Shocks"]
     SUB25 --> FX_SRC["src/ Card-Holder Sequences, Live-Replay Leakage & Cost-Optimal Alerts"]
+    SUB26 --> MT_SRC["src/ Claim Reconciliation, Grouped Poisson/Gamma GLM vs LightGBM & Two-Insurer Market"]
+    SUB27 --> PT_SRC["src/ Rolling 1/N vs GMV/Ledoit-Wolf/ERC/HRP, Turnover Costs & FF6 Attribution"]
+    SUB28 --> BK_SRC["src/ Altman Z vs LightGBM over 5 Horizons, Hot-Deck Missingness Ablation & Watchlists"]
 
     style ROOT fill:#EEF2FF,stroke:#6366F1,color:#1e1b4b
     style SUB1 fill:#ECFDF5,stroke:#10B981,color:#064e3b
@@ -177,6 +188,9 @@ flowchart TD
     style SUB23 fill:#FFFBEB,stroke:#B45309,color:#78350f
     style SUB24 fill:#ECFDF5,stroke:#0F766E,color:#134e4a
     style SUB25 fill:#FEF2F2,stroke:#B91C1C,color:#7f1d1d
+    style SUB26 fill:#EFF6FF,stroke:#1D4ED8,color:#1e3a8a
+    style SUB27 fill:#ECFDF5,stroke:#0F766E,color:#134e4a
+    style SUB28 fill:#FFFBEB,stroke:#B45309,color:#78350f
 ```
 
 ---
@@ -1023,6 +1037,114 @@ Une transaction carte en ligne doit être acceptée, refusée ou envoyée en rev
 
 ---
 
+### 26. [MTPLP - Motor TPL Pricing, GLM vs LightGBM Tariffs & Adverse Selection (freMTPL2 678k Policies)](https://github.com/elm-as/MTPLP)
+> **Dépôt officiel** : [`elm-as/MTPLP`](https://github.com/elm-as/MTPLP) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/MTPLP/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Tarification Assurance Auto, Fréquence x Sévérité, Gini / Double Lift & Antisélection`
+
+#### A. Problématique Tarification Actuarielle & Concurrence
+Un assureur auto fixe chaque prime comme fréquence attendue de sinistres multipliée par coût moyen attendu. Le standard du marché est un couple de GLM (Poisson pour le nombre, Gamma pour le montant) sur des facteurs de tarification découpés en classes. Le gradient boosting améliore un peu l'ajustement statistique : ce petit gain vaut-il un tarif moins lisible ? Et que se passe-t-il quand un concurrent l'adopte et que les clients choisissent le devis le moins cher ?
+
+#### B. Démarche : Réconciliation des Sinistres, Validation Groupée & Marché à Deux Assureurs
+1. **Données Réelles Réconciliées (`portfolio_reconciliation.py`)** : **`678 013`** polices françaises de RC auto et `26 639` paiements (OpenML freMTPL2). `195` paiements orphelins et **`9 117`** polices déclarant des sinistres sans aucun paiement sont retirés ; nombres de sinistres plafonnés à 4 et expositions à 1 an. Reste **`668 896`** polices et `26 404` sinistres.
+2. **Validation Sans Conducteur Dupliqué** : **`37.9 %`** des polices partagent exactement leur profil de tarification avec une autre (souvent le même conducteur dont le contrat est découpé). Le découpage train / validation / test (`65 / 15 / 20 %`) garde chaque profil d'un seul côté ; un split aléatoire naïf est mené en parallèle.
+3. **Modèles (`claim_frequency_models.py`, `pure_premium_models.py`)** : GLM Poisson et Gamma sur classes actuarielles (Noll, Salzmann & Wüthrich), LightGBM Poisson x Gamma et LightGBM Tweedie direct ; sinistres écrêtés au quantile `99.5 %` d'entraînement (`35 379 €`) avec chargement `1.413` pour redistribuer l'excédent ; chaque tarif équilibré sur la validation.
+4. **Évaluation (`tariff_evaluation.py`)** : courbes de Lorenz ordonnées et Gini, double lift, puis marché simulé où chaque assuré achète le moins cher de deux tarifs équilibrés.
+
+#### C. Résultats Métriques Clés
+- **Fréquence (déviance Poisson expliquée, test groupé)** : GLM **`4.65 %`**, LightGBM **`6.65 %`** ; même écart en split aléatoire (`4.40 %` vs `6.46 %`), mais l'arrêt précoce y garde `51 %` d'arbres en plus (`455` vs `301`).
+- **Sévérité** : aucun modèle ne bat la moyenne d'entraînement sur les sinistres de test (déviance Gamma `1.1251` pour la moyenne, `1.1346` GLM, `1.1505` LightGBM).
+- **Prime pure (Gini)** : GLM **`0.296`**, LightGBM fréquence x sévérité **`0.328`**, Tweedie direct `0.331`.
+- **Marché GLM vs LightGBM** : l'assureur GLM garde **`41.4 %`** du marché avec un ratio sinistres / primes de **`137.8 %`**, contre **`106.9 %`** pour l'assureur LightGBM (portefeuille complet `104.9 %`).
+
+<p align="center">
+  <img src="images/mtplp_lorenz_double_lift.png" alt="MTPLP Lorenz and Double Lift" width="88%" /><br/>
+  <sub><b>Figure 1. Lorenz Ordonnées & Double Lift.</b> Le tarif LightGBM suit les sinistres observés là où il s'écarte du GLM.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Le risque auto se lit dans la fréquence, pas dans le montant** : Âge du conducteur, bonus-malus ou région prédisent combien de sinistres un assuré aura, mais pas combien ils coûteront. Sur ce portefeuille, deviner le coût d'un sinistre n'est pas mieux que prendre la moyenne.
+> 2. **Un petit gain de précision devient une grosse perte face à un concurrent** : Le tarif LightGBM ne classe les risques que légèrement mieux (Gini `0.328` contre `0.296`). Mais quand chaque client choisit le devis le moins cher, l'assureur resté au GLM attire exactement les conducteurs qu'il sous-tarifie : il paie `1.38 €` de sinistres pour `1 €` de prime, contre `1.07 €` pour son concurrent.
+
+<p align="center">
+  <img src="images/mtplp_market_adverse_selection.png" alt="MTPLP Market Adverse Selection" width="88%" /><br/>
+  <sub><b>Figure 2. Marché à Deux Assureurs.</b> Ratio sinistres / primes et part de marché quand chaque assuré achète le tarif le moins cher.</sub>
+</p>
+
+---
+
+### 27. [PTFOS - Out-of-Sample Portfolio Construction: Optimizers vs 1/N (49 US Industries 1969-2026)](https://github.com/elm-as/PTFOS)
+> **Dépôt officiel** : [`elm-as/PTFOS`](https://github.com/elm-as/PTFOS) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/PTFOS/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Allocation d'Actifs, Shrinkage Ledoit-Wolf, Parité de Risque, HRP & Coûts de Transaction`
+
+#### A. Problématique Gestion de Portefeuille & Erreur d'Estimation
+L'optimisation moyenne-variance est optimale si l'on connaît les rendements espérés et les covariances. En pratique on les estime, et l'erreur d'estimation peut suffire à ce qu'une simple répartition égale (1/N) fasse aussi bien (DeMiguel, Garlappi & Uppal, 2009). Shrinkage, contraintes, parité de risque et clustering hiérarchique ont été proposés comme remèdes. Lequel bat vraiment 1/N, une fois les transactions payées ?
+
+#### B. Démarche : Backtest Glissant, Huit Règles d'Allocation & Tests Statistiques
+1. **Données Réelles (`ken_french_loader.py`)** : **`49`** portefeuilles sectoriels américains pondérés par la capitalisation, mensuels de juillet 1969 à septembre 2026 (**`687`** mois), cinq facteurs Fama-French, momentum et taux sans risque (Ken French Data Library).
+2. **Backtest Hors-Échantillon (`rolling_backtest.py`)** : chaque mois, ré-estimation sur les `120` mois précédents uniquement, poids tenus le mois suivant, **`567`** mois hors-échantillon (1979-07 à 2026-09) ; rotation mesurée après dérive des poids et facturée **`50 bps`**.
+3. **Huit Règles (`portfolio_weight_rules.py`, `hierarchical_risk_parity.py`)** : 1/N, inverse volatilité, moyenne-variance long-only, variance minimale (covariance empirique, Ledoit-Wolf, long-only), parité de risque ERC (Spinu), HRP (López de Prado).
+4. **Évaluation (`performance_statistics.py`, `factor_attribution.py`)** : Sharpe net, test de Jobson-Korkie corrigé par Memmel contre 1/N, équivalent certain, drawdown maximal, régression sur 5 facteurs + momentum avec erreurs Newey-West.
+
+#### C. Résultats Métriques Clés
+- **Sharpe net de coûts** : 1/N **`0.544`**, marché `0.570`, meilleure règle **variance minimale long-only (Ledoit-Wolf) `0.590`**, non significativement différente de 1/N (**`p = 0.60`**) ; la parité de risque fait `0.568` (`p = 0.042`, séries corrélées à `99.7 %`).
+- **Coût de la rotation** : la variance minimale empirique passe de **`0.487`** brut à **`0.133`** net, avec `83 %` du portefeuille renouvelé chaque mois ; le shrinkage ramène la rotation à `38 %`, la contrainte long-only à `7 %`.
+- **Risque** : drawdown maximal **`-38.8 %`** pour la variance minimale long-only contre **`-52.8 %`** pour 1/N, volatilité `12.2 %` contre `16.5 %`, meilleur équivalent certain (`3.48 %` contre `2.18 %`).
+- **Attribution** : aucune règle n'a d'alpha positif sur 6 facteurs ; la variance minimale long-only s'explique par un bêta de `0.72` et des expositions rentabilité (RMW `0.19`) et investissement conservateur (CMA `0.27`).
+
+<p align="center">
+  <img src="images/ptfos_sharpe_turnover_costs.png" alt="PTFOS Sharpe and Turnover" width="88%" /><br/>
+  <sub><b>Figure 1. Sharpe Avant et Après Coûts.</b> Plus une règle fait tourner le portefeuille, plus les coûts effacent son avantage.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Répartir également reste très difficile à battre** : Sur 47 ans testés sans regarder le futur, aucun optimiseur ne fait mieux que 1/N de façon convaincante. Les optimiseurs les plus « intelligents » réagissent au bruit des données passées, changent de portefeuille chaque mois et paient ces transactions.
+> 2. **Ce que l'optimisation apporte, c'est moins de pertes, pas plus de rendement** : Le portefeuille de variance minimale sans vente à découvert a perdu au pire `39 %` contre `53 %` pour 1/N. Mais ce n'est pas un talent caché : il penche vers les secteurs peu volatils, rentables et prudents, une exposition que l'on peut acheter directement.
+
+<p align="center">
+  <img src="images/ptfos_wealth_drawdowns.png" alt="PTFOS Wealth and Drawdowns" width="88%" /><br/>
+  <sub><b>Figure 2. Richesse et Drawdowns Hors-Échantillon.</b> 1 $ investi en juillet 1979, net de coûts.</sub>
+</p>
+
+---
+
+### 28. [CBKEW - Corporate Bankruptcy Early Warning: Altman Z' vs ML, 1-5 Years Ahead (Polish Companies 43k)](https://github.com/elm-as/CBKEW)
+> **Dépôt officiel** : [`elm-as/CBKEW`](https://github.com/elm-as/CBKEW) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/CBKEW/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Risque de Crédit Entreprises, Altman Z', Horizons 1-5 ans & Signal des Valeurs Manquantes`
+
+#### A. Problématique Alerte Précoce & Score de Référence
+Banques, assureurs-crédit et fournisseurs doivent repérer assez tôt les entreprises qui vont faire faillite. L'outil de référence reste le Z' d'Altman (1983), un score linéaire de cinq ratios. De combien le machine learning fait-il mieux, jusqu'à quel horizon l'alerte fonctionne-t-elle, et quelle part du signal vient de ce que les entreprises ne déclarent pas ?
+
+#### B. Démarche : Cinq Horizons, Validation Croisée Répétée & Ablation des Valeurs Manquantes
+1. **Données Réelles Dédoublonnées (`polish_bankruptcy_loader.py`)** : jeu UCI Polish Companies, `64` ratios financiers d'entreprises manufacturières observées **1 à 5 ans** avant leur statut ; **`401`** doublons exacts retirés, soit **`43 004`** observations dont `2 083` faillites (taux de `3.9 %` à `7.0 %` selon l'horizon).
+2. **Cinq Scores (`bankruptcy_classifiers.py`)** : Z' d'Altman avec ses coefficients publiés, logistique ré-estimée sur les cinq ratios d'Altman, logistique sur les 64 ratios avec indicateurs de valeurs manquantes, LightGBM ; prétraitements (winsorisation 1 % / 99 %, médianes, échelle) ajustés sur les plis d'entraînement uniquement.
+3. **Ablation des Valeurs Manquantes (`financial_ratio_preprocessing.py`)** : second LightGBM après imputation *hot-deck* aléatoire, qui remplace chaque trou par une valeur tirée chez des entreprises observées. Une imputation par la médiane ne suffit pas : un arbre isole la valeur médiane exacte.
+4. **Évaluation (`horizon_cross_validation.py`, `early_warning_evaluation.py`)** : validation croisée stratifiée 5 plis répétée deux fois par horizon, matrice de transfert entre horizons, liste de surveillance LightGBM de même taille que la zone de détresse d'Altman (`Z' < 1.23`).
+
+#### C. Résultats Métriques Clés
+- **ROC-AUC à 1 an** : Z' d'Altman **`0.706`**, logistique Altman `0.794`, logistique 64 ratios `0.917`, **LightGBM `0.961`** (PR-AUC `0.257` contre `0.802`).
+- **Liste de surveillance** : la zone de détresse d'Altman signale `14.6 %` des entreprises et capte **`46.3 %`** des faillites ; LightGBM, avec le même nombre d'alertes, en capte **`85.8 %`**.
+- **Horizon** : Altman passe de `0.706` à `0.633` entre 1 et 5 ans ; LightGBM reste entre `0.933` et `0.961` et se transfère d'un horizon à l'autre entre `0.82` et `0.98`.
+- **Valeurs manquantes** : à 5 ans, **`44.3 %`** des futures faillites n'ont pas de ratio de couverture des frais financiers (`Attr27`) contre **`2.8 %`** des entreprises saines ; détruire ce signal fait passer LightGBM de `0.955` à **`0.898`** d'AUC et de `0.771` à **`0.529`** de PR-AUC.
+
+<p align="center">
+  <img src="images/cbkew_horizon_decay.png" alt="CBKEW AUC by Horizon" width="88%" /><br/>
+  <sub><b>Figure 1. Performance par Horizon.</b> ROC-AUC et PR-AUC des cinq scores de 1 à 5 ans avant le statut.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Le score d'Altman est un filtre faible, les 64 ratios un filtre fort** : En surveillant autant d'entreprises que la zone de détresse d'Altman, le modèle repère 86 % des faillites au lieu de 46 %. Les ratios décisifs (couverture des frais financiers, croissance des ventes) ne font pas partie des cinq d'Altman.
+> 2. **Ce qu'une entreprise ne déclare pas en dit long, peut-être trop** : Cinq ans avant la faillite, les entreprises qui vont tomber laissent bien plus souvent des cases vides. C'est un vrai signal d'alerte, mais le motif est suspect : les faillites ont été collectées sur 2000-2012 et les entreprises saines sur 2007-2013. Les scores à long horizon doivent donc être lus comme une borne haute.
+
+<p align="center">
+  <img src="images/cbkew_missingness_transfer.png" alt="CBKEW Missingness and Transfer" width="88%" /><br/>
+  <sub><b>Figure 2. Valeurs Manquantes & Transfert.</b> Part des entreprises sans ratio de couverture, et AUC d'un modèle appliqué à un autre horizon.</sub>
+</p>
+
+---
+
 ## Synthèse Comparative des Enseignements & Conclusions Déclaratives
 
 Le tableau suivant récapitule les enseignements empiriques fondamentaux dégagés par chaque système :
@@ -1054,6 +1176,9 @@ Le tableau suivant récapitule les enseignements empiriques fondamentaux dégag�
 | **DEPRN** | ALM / Dépôts NMD | 109 127 bilans (4 912 banques) | Bêtas de cycle + LightGBM OOT | **β 0.441 · Fuite ×3.1 (2023)** | Les banques n'ont reversé que 44 % des hausses de la Fed ; les déposants non assurés ont triplé le taux de fuite en 2023Q1. |
 | **YCFMD** | Taux & IRRBB | 293 courbes × 11 maturités | NSS + Diebold-Li / VAR(1) + BCBS 368 | **3.3 bps NSS · -19.9% vs -14.3% T1** | La marche aléatoire bat Diebold-Li ; à bilan identique, +200 bps franchit le seuil de 15 % du Tier 1 à taux nuls (2021) mais pas en 2025. |
 | **CRDFX** | Fraude Carte / Alerting | 590 540 transactions (IEEE-CIS) | LightGBM OOT + rejeu live | **0.537 PR-AUC · 72.7% $ stoppés** | Les agrégats « full-history » gagnants de Kaggle perdent leur avantage une fois rejoués en temps réel ; le seuil économique stoppe 72.7 % des montants fraudés. |
+| **MTPLP** | Tarification Assurance Auto | 668 896 polices (freMTPL2) | GLM Poisson/Gamma vs LightGBM + Tweedie | **Gini 0.296 → 0.328 · S/P 137.8 %** | Le risque se lit dans la fréquence, pas le montant ; face à un tarif LightGBM, l'assureur GLM attire les risques sous-tarifés et finit à 137.8 % de S/P. |
+| **PTFOS** | Gestion de Portefeuille | 49 secteurs × 687 mois (Ken French) | 1/N, GMV Ledoit-Wolf, ERC, HRP | **Sharpe 0.590 vs 0.544 (p = 0.60)** | Aucun optimiseur ne bat 1/N de façon significative après coûts ; la variance minimale long-only réduit le drawdown de 14 points par simple exposition factorielle. |
+| **CBKEW** | Risque Crédit Entreprises | 43 004 bilans × 64 ratios (5 horizons) | Altman Z' vs Logistique vs LightGBM + hot-deck | **0.961 AUC 1 an · 86 % vs 46 % captés** | LightGBM double la capture de la zone de détresse d'Altman ; à 5 ans, une part du signal vient des ratios non déclarés (PR-AUC 0.77 → 0.53 sans eux). |
 
 ---
 
@@ -1072,7 +1197,7 @@ L'orchestration des dépôts satellites et la cohérence de livraison entre le h
 
 ## Clonage & Reproduction Intégrale
 
-Pour cloner l'ensemble du hub et l'intégralité de ses 25 sous-modules en une seule commande :
+Pour cloner l'ensemble du hub et l'intégralité de ses 28 sous-modules en une seule commande :
 
 ```bash
 git clone --recurse-submodules https://github.com/elm-as/DataScience.git
@@ -1101,8 +1226,8 @@ Consultez **[`ELMAS.md`](./ELMAS.md)** pour le manifeste complet des règles de 
 |---|---|
 | **Auteur** | Elmas Tresor Oulobo, ElmasCore Research & Engineering |
 | **GitHub** | [@elm-as](https://github.com/elm-as) |
-| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 25 systèmes sous forme de sous-modules Git |
-| **Sous-dépôts** | `https://github.com/elm-as/<CODE>` (ex. [`elm-as/CRDFX`](https://github.com/elm-as/CRDFX), [`elm-as/YCFMD`](https://github.com/elm-as/YCFMD)) |
+| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 28 systèmes sous forme de sous-modules Git |
+| **Sous-dépôts** | `https://github.com/elm-as/<CODE>` (ex. [`elm-as/CBKEW`](https://github.com/elm-as/CBKEW), [`elm-as/MTPLP`](https://github.com/elm-as/MTPLP)) |
 
 Questions, retours ou propositions de collaboration : ouvrez une *issue* sur le dépôt parent [`elm-as/DataScience`](https://github.com/elm-as/DataScience/issues) ou sur le sous-dépôt concerné.
 
