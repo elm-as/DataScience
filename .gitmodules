@@ -82,3 +82,9 @@
 [submodule "CBKEW"]
 	path = CBKEW
 	url = https://github.com/elm-as/CBKEW.git
+[submodule "INFMD"]
+	path = INFMD
+	url = https://github.com/elm-as/INFMD.git
+[submodule "CLVBG"]
+	path = CLVBG
+	url = https://github.com/elm-as/CLVBG.git

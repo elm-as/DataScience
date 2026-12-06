@@ -6,15 +6,15 @@
 <br/>
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git Submodules](https://img.shields.io/badge/Git-28%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
+![Git Submodules](https://img.shields.io/badge/Git-30%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
 ![Architectural Charter](https://img.shields.io/badge/Architecture-ElmasCore%20Charter-blue?style=flat-square)
-![Status](https://img.shields.io/badge/Status-28%20Active%20Systems-6366F1?style=flat-square)
+![Status](https://img.shields.io/badge/Status-30%20Active%20Systems-6366F1?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)
 
 <br/>
 
 **"From Data to Systems"**  
-Le hub d'orchestration souverain regroupant **vingt-huit systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
+Le hub d'orchestration souverain regroupant **trente systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, prévision macroéconomique de l'inflation, valeur client e-commerce, épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
 
 </div>
 
@@ -22,7 +22,7 @@ Le hub d'orchestration souverain regroupant **vingt-huit systèmes** de data sci
 
 <table align="center">
 <tr>
-<td align="center"><h2>28</h2><sub>systèmes souverains</sub></td>
+<td align="center"><h2>30</h2><sub>systèmes souverains</sub></td>
 <td align="center"><h2>38,000,000+</h2><sub>observations auditées</sub></td>
 <td align="center"><h2>0.95331</h2><sub>PCCF Public (#26 Top 2.0%)</sub></td>
 <td align="center"><h2>0.8309</h2><sub>BNBOR LambdaRank MAP@7</sub></td>
@@ -31,6 +31,8 @@ Le hub d'orchestration souverain regroupant **vingt-huit systèmes** de data sci
 <td align="center"><h2>-10.1%</h2><sub>MRVAR capital BRW vs HS</sub></td>
 <td align="center"><h2>137.8%</h2><sub>MTPLP S/P assureur GLM antisélectionné</sub></td>
 <td align="center"><h2>0.961</h2><sub>CBKEW AUC faillite à 1 an</sub></td>
+<td align="center"><h2>0.84</h2><sub>INFMD RMSE forêt / marche aléatoire (12 mois)</sub></td>
+<td align="center"><h2>0.98</h2><sub>CLVBG achats prévus / observés (BG/NBD)</sub></td>
 </tr>
 </table>
 
@@ -69,6 +71,8 @@ Le hub d'orchestration souverain regroupant **vingt-huit systèmes** de data sci
    - [26. MTPLP - Motor TPL Pricing, GLM vs LightGBM Tariffs & Adverse Selection (freMTPL2 678k Policies)](#26-mtplp---motor-tpl-pricing-glm-vs-lightgbm-tariffs--adverse-selection-fremtpl2-678k-policies)
    - [27. PTFOS - Out-of-Sample Portfolio Construction: Optimizers vs 1/N (49 US Industries 1969-2026)](#27-ptfos---out-of-sample-portfolio-construction-optimizers-vs-1n-49-us-industries-1969-2026)
    - [28. CBKEW - Corporate Bankruptcy Early Warning: Altman Z' vs ML, 1-5 Years Ahead (Polish Companies 43k)](#28-cbkew---corporate-bankruptcy-early-warning-altman-z-vs-ml-1-5-years-ahead-polish-companies-43k)
+   - [29. INFMD - US Inflation Forecasting: Random Forest vs Shrinkage vs Random Walk (FRED-MD 1959-2025)](#29-infmd---us-inflation-forecasting-random-forest-vs-shrinkage-vs-random-walk-fred-md-1959-2025)
+   - [30. CLVBG - Customer Lifetime Value: BG/NBD + Gamma-Gamma vs LightGBM and the Seasonality Trap (Online Retail II 1.07M Lines)](#30-clvbg---customer-lifetime-value-bgnbd--gamma-gamma-vs-lightgbm-and-the-seasonality-trap-online-retail-ii-107m-lines)
 4. [Synthèse Comparative des Enseignements & Conclusions Déclaratives](#synthèse-comparative-des-enseignements--conclusions-déclaratives)
 5. [Protocole de Gouvernance & Synchronisation Multi-Dépôts](#protocole-de-gouvernance--synchronisation-multi-dépôts)
 6. [Clonage & Reproduction Intégrale](#clonage--reproduction-intégrale)
@@ -122,6 +126,8 @@ flowchart TD
     ROOT --> SUB26["MTPLP (elm-as/MTPLP)"]
     ROOT --> SUB27["PTFOS (elm-as/PTFOS)"]
     ROOT --> SUB28["CBKEW (elm-as/CBKEW)"]
+    ROOT --> SUB29["INFMD (elm-as/INFMD)"]
+    ROOT --> SUB30["CLVBG (elm-as/CLVBG)"]
 
     SUB1 --> P_SRC["src/ Domain Architecture"]
     SUB1 --> P_SUB["submissions/ Nelder-Mead Rank-Logit Blend"]
@@ -161,6 +167,8 @@ flowchart TD
     SUB26 --> MT_SRC["src/ Claim Reconciliation, Grouped Poisson/Gamma GLM vs LightGBM & Two-Insurer Market"]
     SUB27 --> PT_SRC["src/ Rolling 1/N vs GMV/Ledoit-Wolf/ERC/HRP, Turnover Costs & FF6 Attribution"]
     SUB28 --> BK_SRC["src/ Altman Z vs LightGBM over 5 Horizons, Hot-Deck Missingness Ablation & Watchlists"]
+    SUB29 --> IN_SRC["src/ FRED-MD Transforms, Yearly-Refit AR/Factor/Ridge/LASSO/Random Forest & Diebold-Mariano"]
+    SUB30 --> CV_SRC["src/ Cancellation Netting, BG/NBD + Gamma-Gamma MLE vs 3 LightGBM Designs & Bootstrap"]
 
     style ROOT fill:#EEF2FF,stroke:#6366F1,color:#1e1b4b
     style SUB1 fill:#ECFDF5,stroke:#10B981,color:#064e3b
@@ -191,6 +199,8 @@ flowchart TD
     style SUB26 fill:#EFF6FF,stroke:#1D4ED8,color:#1e3a8a
     style SUB27 fill:#ECFDF5,stroke:#0F766E,color:#134e4a
     style SUB28 fill:#FFFBEB,stroke:#B45309,color:#78350f
+    style SUB29 fill:#F5F3FF,stroke:#7C3AED,color:#4c1d95
+    style SUB30 fill:#F0FDFA,stroke:#0F766E,color:#134e4a
 ```
 
 ---
@@ -1145,6 +1155,79 @@ Banques, assureurs-crédit et fournisseurs doivent repérer assez tôt les entre
 
 ---
 
+### 29. [INFMD - US Inflation Forecasting: Random Forest vs Shrinkage vs Random Walk (FRED-MD 1959-2025)](https://github.com/elm-as/INFMD)
+> **Dépôt officiel** : [`elm-as/INFMD`](https://github.com/elm-as/INFMD) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/INFMD/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Inflation CPI Américaine à 1, 3, 6 et 12 Mois, Hors-Échantillon 1990-2025 & Choc 2021-2022`
+
+#### A. Problématique Prévision d'Inflation & Référence Naïve
+Banques centrales, desks obligataires et fonds de pension ont besoin de prévoir l'inflation, et la barre est haute : depuis Atkeson et Ohanian (2001), on sait que la règle « l'inflation de l'an prochain sera celle de l'an passé » bat la plupart des modèles. Le machine learning fait-il mieux sur la base macroéconomique FRED-MD, à quels horizons, dans quelles décennies, et qu'a-t-il vu venir en 2021 ?
+
+#### B. Démarche : Panel FRED-MD Stationnarisé & Ré-estimation Annuelle Sans Regard vers l'Avenir
+1. **Données Réelles (`fred_md_loader.py`, `stationary_transforms.py`)** : base FRED-MD de la Fed de Saint-Louis, `126` séries mensuelles de 1959 à septembre 2025 ; chaque série est rendue stationnaire par son code McCracken-Ng, `5` séries lacunaires sont retirées, soit **`121` prédicteurs** plus `12` retards d'inflation et `8` facteurs ACP.
+2. **Six Modèles (`inflation_forecasters.py`)** : marche aléatoire d'Atkeson-Ohanian (moyenne des 12 derniers mois), AR direct à retards choisis par BIC, modèle à facteurs de Stock-Watson, ridge, LASSO et forêt aléatoire (Medeiros et al., 2021).
+3. **Hors-Échantillon Strict (`pseudo_out_of_sample.py`)** : chaque mois de janvier depuis 1990, les modèles sont ré-estimés sur les seuls mois dont la cible est déjà connue ; standardisation et facteurs ACP sont recalculés sur ces mois uniquement, puis les 12 mois suivants sont prévus. Au total **`1 694`** prévisions.
+4. **Évaluation (`forecast_evaluation.py`)** : RMSE relatif à la marche aléatoire sur 1990-2025 et trois sous-périodes, tests de Diebold-Mariano (variance de Newey-West, correction petits échantillons), gains cumulés, biais pendant le choc 2021-2022.
+
+#### C. Résultats Métriques Clés
+- **Forêt aléatoire** : seul modèle qui bat la marche aléatoire à **tous** les horizons, RMSE relatif `0.90` à 1 mois et **`0.84`** à 12 mois (Diebold-Mariano p = `0.0003` à `0.044`).
+- **Ridge & LASSO** : les meilleurs à 1 mois (`0.88`), mais **moins bons que la marche aléatoire à 12 mois** (`1.08` et `1.07`) ; le modèle à facteurs aussi (`1.04`).
+- **Selon la décennie** : à 12 mois, rien ne bat la marche aléatoire sur 1990-2007 (forêt `0.97`, p = `0.80`) ; fin 2008, ridge, LASSO et facteurs prévoyaient **3 à 7 % de déflation** alors que l'inflation réalisée a été de +1 à +2.6 %.
+- **Choc 2021-2022** : pour les prévisions faites entre mi-2020 et mi-2022, tous les modèles sous-estiment l'inflation de **`1.4` à `2.1` points** en moyenne ; la forêt plafonne à `7.2 %` contre un pic réalisé de `8.6 %`.
+
+<p align="center">
+  <img src="images/infmd_relative_rmse.png" alt="INFMD Relative RMSE" width="88%" /><br/>
+  <sub><b>Figure 1. Erreur Relative à la Marche Aléatoire.</b> RMSE relatif de chaque modèle par horizon (1990-2025) et, à 12 mois, par période.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **La forêt aléatoire est le seul modèle qui bat durablement la règle naïve** : elle réduit l'erreur à un an de 16 %, surtout parce qu'elle ne s'est pas emballée en 2008-2009. Une forêt fait la moyenne d'inflations déjà observées et ne peut pas extrapoler au-delà, là où les modèles linéaires ont transformé la chute du pétrole en déflation.
+> 2. **Aucun modèle n'a vu venir 2021-2022** : tous ont suivi l'inflation avec environ un an de retard. La moitié de ce qu'utilise la forêt à un an, ce sont les derniers mois d'inflation eux-mêmes ; un tel modèle suit un choc d'offre, il ne l'anticipe pas.
+
+<p align="center">
+  <img src="images/infmd_surge_cumulative.png" alt="INFMD Surge and Cumulative Gains" width="88%" /><br/>
+  <sub><b>Figure 2. Choc 2021-2022 & Gains Cumulés.</b> Prévisions à 12 mois contre l'inflation réalisée depuis 2015, et gain cumulé de chaque modèle face à la marche aléatoire.</sub>
+</p>
+
+---
+
+### 30. [CLVBG - Customer Lifetime Value: BG/NBD + Gamma-Gamma vs LightGBM and the Seasonality Trap (Online Retail II 1.07M Lines)](https://github.com/elm-as/CLVBG)
+> **Dépôt officiel** : [`elm-as/CLVBG`](https://github.com/elm-as/CLVBG) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/CLVBG/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Valeur Client, Achats et Chiffre d'Affaires du Semestre Suivant, P(alive) & Ciblage`
+
+#### A. Problématique Valeur Client & Budget Marketing
+Une équipe marketing fixe ses budgets de fidélisation et choisit ses cibles à partir d'une prévision de la valeur future de chaque client. Deux familles s'affrontent : les modèles probabilistes « buy till you die » (BG/NBD pour le nombre d'achats, Gamma-Gamma pour leur montant), qui résument chaque client en quatre chiffres, et le machine learning (LightGBM), qui peut tout utiliser mais apprend sur une fenêtre passée qui ne ressemble pas forcément au futur.
+
+#### B. Démarche : Nettoyage Audité, Coupure Calendaire & Trois Façons d'Entraîner LightGBM
+1. **Données Réelles Nettoyées (`transaction_cleaning.py`)** : `1 067 371` lignes de ventes (UCI Online Retail II, déc. 2009 à déc. 2011) ; retrait des doublons (`34 335`), des lignes sans client (`235 151`), des frais de port et ajustements ; **annulations rapprochées en deux passes** (retour complet, puis retour partiel déduit de l'achat d'origine). Résultat : `5 839` clients et `32 716` journées d'achat pour `16.4 M£` nets.
+2. **Coupure Calendaire (`rfm_summary.py`)** : les modèles voient les achats jusqu'au **10 juin 2011** et prédisent, pour les `4 936` clients déjà acquis, les journées d'achat et le chiffre d'affaires des 26 semaines suivantes, qui contiennent le pic de Noël.
+3. **Cinq Modèles (`buy_till_you_die.py`, `clv_forecasters.py`)** : extrapolation naïve, BG/NBD + Gamma-Gamma (maximum de vraisemblance codé à la main), et LightGBM entraîné sur la dernière fenêtre (déc.-juin), sur la même saison un an plus tôt, ou sur 10 fenêtres empilées. Toutes les fenêtres cibles se terminent avant la coupure.
+4. **Évaluation (`clv_evaluation.py`)** : erreurs par client, biais du total, part du chiffre d'affaires captée par les meilleurs clients prédits, calibration par décile, P(alive) contre rachat observé, bootstrap apparié.
+
+#### C. Résultats Métriques Clés
+- **Volume** : BG/NBD prédit **`0.98`** fois le nombre réel de journées d'achat du semestre ; LightGBM entre `0.66` et `1.76` selon sa fenêtre d'entraînement.
+- **Chiffre d'affaires total** : BG/NBD **`0.83`** ; LightGBM **`0.48`** (fenêtre déc.-juin), **`1.54`** (même saison l'an passé), `0.61` (10 fenêtres empilées).
+- **Erreur par client** : BG/NBD a la plus faible (`559 £` contre `610 £` à `827 £`) ; le bootstrap place l'écart avec le meilleur LightGBM à **`-51 £`** (IC 95 % `-95` à `-13`).
+- **Ciblage** : les 20 % de clients jugés les plus précieux concentrent `74 %` à **`76 %`** du chiffre d'affaires suivant pour tous les modèles, y compris l'extrapolation naïve.
+- **P(alive)** : les `1 609` clients n'ayant acheté qu'une fois sont « vivants » à 100 % pour BG/NBD ; seuls **`27 %`** rachètent.
+
+<p align="center">
+  <img src="images/clvbg_season_bias.png" alt="CLVBG Seasonality and Bias" width="88%" /><br/>
+  <sub><b>Figure 1. Saisonnalité & Biais du Total.</b> Chiffre d'affaires mensuel avec les fenêtres d'entraînement de LightGBM, et total prédit sur total observé par modèle.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Un modèle de 2005 à quatre paramètres bat le gradient boosting** : BG/NBD tombe presque pile sur le nombre d'achats du semestre suivant et fait les plus petites erreurs par client. LightGBM, avec 14 variables et 33 000 lignes d'entraînement, ne classe pas mieux les clients.
+> 2. **Classer les clients est facile, prévoir le bon niveau ne l'est pas** : 10 % des clients font 71 % du chiffre d'affaires et leur passé les trahit, donc tous les modèles les trouvent. En revanche, LightGBM recopie le niveau de la saison sur laquelle il a appris : il divise le budget par deux ou le gonfle de moitié selon la fenêtre choisie.
+
+<p align="center">
+  <img src="images/clvbg_alive_frequency.png" alt="CLVBG P(alive) and Frequency" width="88%" /><br/>
+  <sub><b>Figure 2. Diagnostics BG/NBD.</b> Achats du semestre selon le nombre d'achats passés, et P(alive) contre rachat observé.</sub>
+</p>
+
+---
+
 ## Synthèse Comparative des Enseignements & Conclusions Déclaratives
 
 Le tableau suivant récapitule les enseignements empiriques fondamentaux dégagés par chaque système :
@@ -1179,6 +1262,8 @@ Le tableau suivant récapitule les enseignements empiriques fondamentaux dégag�
 | **MTPLP** | Tarification Assurance Auto | 668 896 polices (freMTPL2) | GLM Poisson/Gamma vs LightGBM + Tweedie | **Gini 0.296 → 0.328 · S/P 137.8 %** | Le risque se lit dans la fréquence, pas le montant ; face à un tarif LightGBM, l'assureur GLM attire les risques sous-tarifés et finit à 137.8 % de S/P. |
 | **PTFOS** | Gestion de Portefeuille | 49 secteurs × 687 mois (Ken French) | 1/N, GMV Ledoit-Wolf, ERC, HRP | **Sharpe 0.590 vs 0.544 (p = 0.60)** | Aucun optimiseur ne bat 1/N de façon significative après coûts ; la variance minimale long-only réduit le drawdown de 14 points par simple exposition factorielle. |
 | **CBKEW** | Risque Crédit Entreprises | 43 004 bilans × 64 ratios (5 horizons) | Altman Z' vs Logistique vs LightGBM + hot-deck | **0.961 AUC 1 an · 86 % vs 46 % captés** | LightGBM double la capture de la zone de détresse d'Altman ; à 5 ans, une part du signal vient des ratios non déclarés (PR-AUC 0.77 → 0.53 sans eux). |
+| **INFMD** | Prévision Macroéconomique | 126 séries FRED-MD × 1959-2025 (1 694 prévisions) | Marche aléatoire vs AR, facteurs, Ridge, LASSO, forêt aléatoire | **RMSE 0.84 × marche aléatoire à 12 mois (p = 0.044)** | Seule la forêt bat la règle naïve à tous les horizons ; aucun modèle n'a anticipé le choc 2021-2022 (1.4 à 2.1 points sous l'inflation réalisée). |
+| **CLVBG** | Valeur Client E-commerce | 1 067 371 lignes → 4 936 clients (Online Retail II) | BG/NBD + Gamma-Gamma vs 3 designs LightGBM | **Achats prévus / observés 0.98 · top 20 % = 76 % du CA** | Le modèle probabiliste de 2005 bat LightGBM ; classer les clients est facile, mais LightGBM recopie le niveau de sa saison d'entraînement (0.48× à 1.54× le CA réel). |
 
 ---
 
@@ -1197,7 +1282,7 @@ L'orchestration des dépôts satellites et la cohérence de livraison entre le h
 
 ## Clonage & Reproduction Intégrale
 
-Pour cloner l'ensemble du hub et l'intégralité de ses 28 sous-modules en une seule commande :
+Pour cloner l'ensemble du hub et l'intégralité de ses 30 sous-modules en une seule commande :
 
 ```bash
 git clone --recurse-submodules https://github.com/elm-as/DataScience.git
@@ -1226,8 +1311,8 @@ Consultez **[`ELMAS.md`](./ELMAS.md)** pour le manifeste complet des règles de 
 |---|---|
 | **Auteur** | Elmas Tresor Oulobo, ElmasCore Research & Engineering |
 | **GitHub** | [@elm-as](https://github.com/elm-as) |
-| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 28 systèmes sous forme de sous-modules Git |
-| **Sous-dépôts** | `https://github.com/elm-as/<CODE>` (ex. [`elm-as/CBKEW`](https://github.com/elm-as/CBKEW), [`elm-as/MTPLP`](https://github.com/elm-as/MTPLP)) |
+| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 30 systèmes sous forme de sous-modules Git |
+| **Sous-dépôts** | `https://github.com/elm-as/<CODE>` (ex. [`elm-as/CLVBG`](https://github.com/elm-as/CLVBG), [`elm-as/INFMD`](https://github.com/elm-as/INFMD)) |
 
 Questions, retours ou propositions de collaboration : ouvrez une *issue* sur le dépôt parent [`elm-as/DataScience`](https://github.com/elm-as/DataScience/issues) ou sur le sous-dépôt concerné.
 
