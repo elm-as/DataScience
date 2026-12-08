@@ -103,3 +103,6 @@
 [submodule "HPAVM"]
 	path = HPAVM
 	url = https://github.com/elm-as/HPAVM.git
+[submodule "APSAT"]
+	path = APSAT
+	url = https://github.com/elm-as/APSAT.git

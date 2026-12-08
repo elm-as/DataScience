@@ -6,15 +6,15 @@
 <br/>
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git Submodules](https://img.shields.io/badge/Git-35%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
+![Git Submodules](https://img.shields.io/badge/Git-36%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
 ![Architectural Charter](https://img.shields.io/badge/Architecture-ElmasCore%20Charter-blue?style=flat-square)
-![Status](https://img.shields.io/badge/Status-35%20Active%20Systems-6366F1?style=flat-square)
+![Status](https://img.shields.io/badge/Status-36%20Active%20Systems-6366F1?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)
 
 <br/>
 
 **"From Data to Systems"**  
-Le hub d'orchestration souverain regroupant **trente-cinq systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, prévision macroéconomique de l'inflation, valeur client e-commerce, provisionnement IARD (Schedule P), prime de risque actions, probabilités de récession, télémarketing bancaire, évaluation immobilière automatisée, épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
+Le hub d'orchestration souverain regroupant **trente-six systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, prévision macroéconomique de l'inflation, valeur client e-commerce, provisionnement IARD (Schedule P), prime de risque actions, probabilités de récession, télémarketing bancaire, évaluation immobilière automatisée, satisfaction client aérienne, épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
 
 </div>
 
@@ -22,7 +22,7 @@ Le hub d'orchestration souverain regroupant **trente-cinq systèmes** de data sc
 
 <table align="center">
 <tr>
-<td align="center"><h2>35</h2><sub>systèmes souverains</sub></td>
+<td align="center"><h2>36</h2><sub>systèmes souverains</sub></td>
 <td align="center"><h2>38,000,000+</h2><sub>observations auditées</sub></td>
 <td align="center"><h2>0.95331</h2><sub>PCCF Public (#26 Top 2.0%)</sub></td>
 <td align="center"><h2>0.8309</h2><sub>BNBOR LambdaRank MAP@7</sub></td>
@@ -38,6 +38,7 @@ Le hub d'orchestration souverain regroupant **trente-cinq systèmes** de data sc
 <td align="center"><h2>0.78</h2><sub>RCPRB AUC probit courbe des taux (12 mois)</sub></td>
 <td align="center"><h2>0.95 → 0.74</h2><sub>BKMTL AUC avec fuite vs test temporel</sub></td>
 <td align="center"><h2>12.7% → 3.0%</h2><sub>HPAVM prêts au-delà de 90 % de LTV</sub></td>
+<td align="center"><h2>0.996 → 0.868</h2><sub>APSAT AUC avec notes vs sans questionnaire</sub></td>
 </tr>
 </table>
 
@@ -83,6 +84,7 @@ Le hub d'orchestration souverain regroupant **trente-cinq systèmes** de data sc
    - [33. RCPRB - US Recession Probabilities in Pseudo Real Time: Yield-Curve Probit vs Logit and LightGBM (1980-2026)](#33-rcprb---us-recession-probabilities-in-pseudo-real-time-yield-curve-probit-vs-logit-and-lightgbm-1980-2026)
    - [34. BKMTL - Bank Telemarketing: Call-Duration Leakage, Time Drift and Campaign Economics (UCI Bank Marketing 2008-2010)](#34-bkmtl---bank-telemarketing-call-duration-leakage-time-drift-and-campaign-economics-uci-bank-marketing-2008-2010)
    - [35. HPAVM - Automated Valuation of King County Homes: Validation Protocols, Conformal Intervals and Lending Risk (2014-2015)](#35-hpavm---automated-valuation-of-king-county-homes-validation-protocols-conformal-intervals-and-lending-risk-2014-2015)
+   - [36. APSAT - Airline Passenger Satisfaction: Data Audit, Survey vs Booking Predictors and Service Priorities (103 905 Answers)](#36-apsat---airline-passenger-satisfaction-data-audit-survey-vs-booking-predictors-and-service-priorities-103-905-answers)
 4. [Synthèse Comparative des Enseignements & Conclusions Déclaratives](#synthèse-comparative-des-enseignements--conclusions-déclaratives)
 5. [Protocole de Gouvernance & Synchronisation Multi-Dépôts](#protocole-de-gouvernance--synchronisation-multi-dépôts)
 6. [Clonage & Reproduction Intégrale](#clonage--reproduction-intégrale)
@@ -143,6 +145,7 @@ flowchart TD
     ROOT --> SUB33["RCPRB (elm-as/RCPRB)"]
     ROOT --> SUB34["BKMTL (elm-as/BKMTL)"]
     ROOT --> SUB35["HPAVM (elm-as/HPAVM)"]
+    ROOT --> SUB36["APSAT (elm-as/APSAT)"]
 
     SUB1 --> P_SRC["src/ Domain Architecture"]
     SUB1 --> P_SUB["submissions/ Nelder-Mead Rank-Logit Blend"]
@@ -189,6 +192,7 @@ flowchart TD
     SUB33 --> RC_SRC["src/ FRED Indicators, NBER Label Lag, Probit/Logit/LightGBM, Lead Times & Sahm Rule"]
     SUB34 --> BT_SRC["src/ Rebuilt Call Months, Duration Audit, Shuffled CV vs Forward Refits & Priced Policies"]
     SUB35 --> HP_SRC["src/ Hedonic, Comps & LightGBM, Leave-Zipcode-Out & Forward, Conformal Intervals & LTV"]
+    SUB36 --> AP_SRC["src/ Anomaly Audit, Survey vs Booking Predictors, Segment Drivers & Wifi-Pattern Check"]
 
     style ROOT fill:#EEF2FF,stroke:#6366F1,color:#1e1b4b
     style SUB1 fill:#ECFDF5,stroke:#10B981,color:#064e3b
@@ -226,6 +230,7 @@ flowchart TD
     style SUB33 fill:#FEF2F2,stroke:#B91C1C,color:#7f1d1d
     style SUB34 fill:#ECFDF5,stroke:#0F766E,color:#134e4a
     style SUB35 fill:#F5F3FF,stroke:#7C3AED,color:#4c1d95
+    style SUB36 fill:#FFFBEB,stroke:#B45309,color:#78350f
 ```
 
 ---
@@ -1441,6 +1446,44 @@ Un modèle d'évaluation automatisée (AVM) donne un prix à un logement sans ex
 
 ---
 
+### 36. [APSAT - Airline Passenger Satisfaction: Data Audit, Survey vs Booking Predictors and Service Priorities (103 905 Answers)](https://github.com/elm-as/APSAT)
+> **Dépôt officiel** : [`elm-as/APSAT`](https://github.com/elm-as/APSAT) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/APSAT/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Satisfaction Globale du Passager, Leviers de Service par Segment & Effet des Retards`
+
+#### A. Problématique Expérience Client Aérienne
+Une compagnie aérienne demande à ses passagers de noter 14 services de 1 à 5 et s'ils sont satisfaits. Deux questions suivent : quels services font la satisfaction, et peut-on la prédire ? Les données (enquête « Airline Passenger Satisfaction » publiée sur Kaggle) proviennent ici d'une copie pédagogique dans laquelle des erreurs ont été volontairement introduites.
+
+#### B. Démarche : Audit, Trois Jeux de Variables & Leviers par Segment
+1. **Audit des Anomalies (`survey_loader.py`)** : `103 905` réponses ; `6` lignes aux valeurs impossibles (sentinelle `100 000 000`, « MMMMM », « XXXXXXXX ») et `6` lignes incomplètes retirées, `310` retards à l'arrivée complétés par le retard au départ ; la note 0 signifie « non applicable » (`15 930` réponses) et devient une valeur manquante.
+2. **Variables & Segments (`survey_features.py`)** : indicateurs de profil, retards en log, trois segments (voyage d'affaires en classe Affaires, voyage d'affaires en économique, voyage personnel).
+3. **Prédiction (`satisfaction_models.py`)** : régression logistique et LightGBM en validation croisée stratifiée à 5 plis, avec les notes du questionnaire ou avec les seules données de réservation et de vol.
+4. **Leviers & Contrôle de Cohérence (`driver_analysis.py`, `satisfaction_evaluation.py`)** : effet de chaque note par segment, gain simulé d'un point de note, taux de satisfaction par niveau de note et par tranche de retard.
+
+#### C. Résultats Métriques Clés
+- **Audit** : une seule ligne piégée fait passer les 91 corrélations entre notes à **`1.00`** ; une fois nettoyées, elles vont de `-0.04` à `0.69` (moyenne `0.20`).
+- **Prédiction** : AUC **`0.996`** avec les notes du questionnaire ; **`0.868`** avec les seules données de réservation et de vol (motif du voyage, classe, fidélité, retards).
+- **Motif trop régulier** : aucun des `25 181` voyageurs personnels ayant noté le wifi 1 à 3 n'est satisfait, et presque tous ceux qui l'ont noté 5 ou « non applicable » le sont ; **`38 %`** des passagers sont dans une case segment × note wifi satisfaite à 1 % au plus ou 99 % au moins.
+- **Leviers** : un point de wifi en plus vaudrait `+14.8` points de satisfaction en économique (voyage d'affaires) et `+18.2` en voyage personnel ; en classe Affaires, l'embarquement en ligne passe en tête (`+5.3`).
+- **Retards** : `47.3 %` de satisfaits à l'heure contre `35.5 %` entre 16 et 60 minutes de retard, sans baisse supplémentaire au-delà.
+
+<p align="center">
+  <img src="images/apsat_audit_predictability.png" alt="APSAT Audit and Predictability" width="88%" /><br/>
+  <sub><b>Figure 1. Audit & Prédictibilité.</b> Corrélations entre notes sur le fichier brut et nettoyé, et AUC par jeu de variables.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Nettoyer avant tout calcul** : une ligne piégée suffit à fausser toute la matrice de corrélation, les VIF et les transformations.
+> 2. **Prédire la satisfaction à partir du même questionnaire est facile et peu utile** : le modèle sans les notes, qui s'applique à tous les passagers, garde une AUC de 0.87 grâce au motif du voyage et à la classe.
+> 3. **Ces données ne se comportent pas comme une vraie enquête** : des groupes entiers de dizaines de milliers de passagers sont tous satisfaits ou tous insatisfaits selon la note wifi. Le jeu est probablement synthétique, et les leviers décrivent ce jeu plus que de vrais passagers.
+
+<p align="center">
+  <img src="images/apsat_wifi_rule_delays.png" alt="APSAT Wifi Pattern and Delays" width="88%" /><br/>
+  <sub><b>Figure 2. Motif Wifi & Retards.</b> Taux de satisfaits par note wifi et par segment, et selon le retard à l'arrivée.</sub>
+</p>
+
+---
+
 ## Synthèse Comparative des Enseignements & Conclusions Déclaratives
 
 Le tableau suivant récapitule les enseignements empiriques fondamentaux dégagés par chaque système :
@@ -1482,6 +1525,7 @@ Le tableau suivant récapitule les enseignements empiriques fondamentaux dégag�
 | **RCPRB** | Cycle Économique | 9 séries FRED × 800 mois (562 prévisions) | Probit courbe des taux, probit financier, logit, LightGBM | **AUC 0.92 à 3 mois · 0.78 à 12 mois** | Le modèle riche gagne à court terme, la courbe des taux à 12 mois ; son signal le plus fort (73 % en 2023) a été sa seule fausse alerte. |
 | **BKMTL** | Marketing Bancaire | 41 176 appels (UCI Bank Marketing 2008-2010) | Logistique vs LightGBM, CV mélangée vs réestimation mensuelle | **AUC 0.95 avec fuite → 0.74 en temps réel** | La durée d'appel et le mélange des mois gonflent les scores ; le modèle honnête rapporte moins (160 782 €) qu'appeler tout le monde (166 536 €) quand la conversion est forte. |
 | **HPAVM** | Immobilier & Crédit Hypothécaire | 21 612 ventes (King County 2014-2015) | Hédonique, ventes comparables, 2 LightGBM + intervalles conformes | **7.9 % → 10.3 % MdAPE · LTV > 90 % : 12.7 % → 3.0 %** | Le code postal en catégorie échoue hors des zones vues (+24.7 % de biais) ; prêter sur la borne basse conforme divise par quatre les prêts à LTV réelle excessive. |
+| **APSAT** | Expérience Client Aérienne | 103 905 réponses → 103 893 nettoyées | Logistique vs LightGBM, 3 jeux de variables, leviers par segment | **AUC 0.996 avec notes · 0.868 sans questionnaire** | Une ligne piégée met toutes les corrélations à 1.00 ; 38 % des passagers ont une réponse quasi fixée par le segment et la note wifi, signe d'un jeu probablement synthétique. |
 
 ---
 
@@ -1500,7 +1544,7 @@ L'orchestration des dépôts satellites et la cohérence de livraison entre le h
 
 ## Clonage & Reproduction Intégrale
 
-Pour cloner l'ensemble du hub et l'intégralité de ses 35 sous-modules en une seule commande :
+Pour cloner l'ensemble du hub et l'intégralité de ses 36 sous-modules en une seule commande :
 
 ```bash
 git clone --recurse-submodules https://github.com/elm-as/DataScience.git
@@ -1529,7 +1573,7 @@ Consultez **[`ELMAS.md`](./ELMAS.md)** pour le manifeste complet des règles de 
 |---|---|
 | **Auteur** | Elmas Tresor Oulobo, ElmasCore Research & Engineering |
 | **GitHub** | [@elm-as](https://github.com/elm-as) |
-| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 35 systèmes sous forme de sous-modules Git |
+| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 36 systèmes sous forme de sous-modules Git |
 | **Sous-dépôts** | `https://github.com/elm-as/<CODE>` (ex. [`elm-as/HPAVM`](https://github.com/elm-as/HPAVM), [`elm-as/RCPRB`](https://github.com/elm-as/RCPRB)) |
 
 Questions, retours ou propositions de collaboration : ouvrez une *issue* sur le dépôt parent [`elm-as/DataScience`](https://github.com/elm-as/DataScience/issues) ou sur le sous-dépôt concerné.
