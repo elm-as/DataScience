@@ -88,3 +88,18 @@
 [submodule "CLVBG"]
 	path = CLVBG
 	url = https://github.com/elm-as/CLVBG.git
+[submodule "LRSCP"]
+	path = LRSCP
+	url = https://github.com/elm-as/LRSCP.git
+[submodule "EQPRD"]
+	path = EQPRD
+	url = https://github.com/elm-as/EQPRD.git
+[submodule "RCPRB"]
+	path = RCPRB
+	url = https://github.com/elm-as/RCPRB.git
+[submodule "BKMTL"]
+	path = BKMTL
+	url = https://github.com/elm-as/BKMTL.git
+[submodule "HPAVM"]
+	path = HPAVM
+	url = https://github.com/elm-as/HPAVM.git

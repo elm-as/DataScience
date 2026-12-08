@@ -6,15 +6,15 @@
 <br/>
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git Submodules](https://img.shields.io/badge/Git-30%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
+![Git Submodules](https://img.shields.io/badge/Git-35%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
 ![Architectural Charter](https://img.shields.io/badge/Architecture-ElmasCore%20Charter-blue?style=flat-square)
-![Status](https://img.shields.io/badge/Status-30%20Active%20Systems-6366F1?style=flat-square)
+![Status](https://img.shields.io/badge/Status-35%20Active%20Systems-6366F1?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)
 
 <br/>
 
 **"From Data to Systems"**  
-Le hub d'orchestration souverain regroupant **trente systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, prévision macroéconomique de l'inflation, valeur client e-commerce, épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
+Le hub d'orchestration souverain regroupant **trente-cinq systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, prévision macroéconomique de l'inflation, valeur client e-commerce, provisionnement IARD (Schedule P), prime de risque actions, probabilités de récession, télémarketing bancaire, évaluation immobilière automatisée, épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
 
 </div>
 
@@ -22,7 +22,7 @@ Le hub d'orchestration souverain regroupant **trente systèmes** de data science
 
 <table align="center">
 <tr>
-<td align="center"><h2>30</h2><sub>systèmes souverains</sub></td>
+<td align="center"><h2>35</h2><sub>systèmes souverains</sub></td>
 <td align="center"><h2>38,000,000+</h2><sub>observations auditées</sub></td>
 <td align="center"><h2>0.95331</h2><sub>PCCF Public (#26 Top 2.0%)</sub></td>
 <td align="center"><h2>0.8309</h2><sub>BNBOR LambdaRank MAP@7</sub></td>
@@ -33,6 +33,11 @@ Le hub d'orchestration souverain regroupant **trente systèmes** de data science
 <td align="center"><h2>0.961</h2><sub>CBKEW AUC faillite à 1 an</sub></td>
 <td align="center"><h2>0.84</h2><sub>INFMD RMSE forêt / marche aléatoire (12 mois)</sub></td>
 <td align="center"><h2>0.98</h2><sub>CLVBG achats prévus / observés (BG/NBD)</sub></td>
+<td align="center"><h2>21.6%</h2><sub>LRSCP erreur médiane chain-ladder incurred</sub></td>
+<td align="center"><h2>0.60%</h2><sub>EQPRD R² hors-échantillon combinaison CT</sub></td>
+<td align="center"><h2>0.78</h2><sub>RCPRB AUC probit courbe des taux (12 mois)</sub></td>
+<td align="center"><h2>0.95 → 0.74</h2><sub>BKMTL AUC avec fuite vs test temporel</sub></td>
+<td align="center"><h2>12.7% → 3.0%</h2><sub>HPAVM prêts au-delà de 90 % de LTV</sub></td>
 </tr>
 </table>
 
@@ -73,6 +78,11 @@ Le hub d'orchestration souverain regroupant **trente systèmes** de data science
    - [28. CBKEW - Corporate Bankruptcy Early Warning: Altman Z' vs ML, 1-5 Years Ahead (Polish Companies 43k)](#28-cbkew---corporate-bankruptcy-early-warning-altman-z-vs-ml-1-5-years-ahead-polish-companies-43k)
    - [29. INFMD - US Inflation Forecasting: Random Forest vs Shrinkage vs Random Walk (FRED-MD 1959-2025)](#29-infmd---us-inflation-forecasting-random-forest-vs-shrinkage-vs-random-walk-fred-md-1959-2025)
    - [30. CLVBG - Customer Lifetime Value: BG/NBD + Gamma-Gamma vs LightGBM and the Seasonality Trap (Online Retail II 1.07M Lines)](#30-clvbg---customer-lifetime-value-bgnbd--gamma-gamma-vs-lightgbm-and-the-seasonality-trap-online-retail-ii-107m-lines)
+   - [31. LRSCP - Loss Reserving on CAS Schedule P: Chain-Ladder, Mack, ODP Bootstrap and LightGBM vs Booked Reserves (374 Triangles)](#31-lrscp---loss-reserving-on-cas-schedule-p-chain-ladder-mack-odp-bootstrap-and-lightgbm-vs-booked-reserves-374-triangles)
+   - [32. EQPRD - Predicting the US Equity Premium Out of Sample: Goyal-Welch Predictors, Combinations and Machine Learning (1965-2023)](#32-eqprd---predicting-the-us-equity-premium-out-of-sample-goyal-welch-predictors-combinations-and-machine-learning-1965-2023)
+   - [33. RCPRB - US Recession Probabilities in Pseudo Real Time: Yield-Curve Probit vs Logit and LightGBM (1980-2026)](#33-rcprb---us-recession-probabilities-in-pseudo-real-time-yield-curve-probit-vs-logit-and-lightgbm-1980-2026)
+   - [34. BKMTL - Bank Telemarketing: Call-Duration Leakage, Time Drift and Campaign Economics (UCI Bank Marketing 2008-2010)](#34-bkmtl---bank-telemarketing-call-duration-leakage-time-drift-and-campaign-economics-uci-bank-marketing-2008-2010)
+   - [35. HPAVM - Automated Valuation of King County Homes: Validation Protocols, Conformal Intervals and Lending Risk (2014-2015)](#35-hpavm---automated-valuation-of-king-county-homes-validation-protocols-conformal-intervals-and-lending-risk-2014-2015)
 4. [Synthèse Comparative des Enseignements & Conclusions Déclaratives](#synthèse-comparative-des-enseignements--conclusions-déclaratives)
 5. [Protocole de Gouvernance & Synchronisation Multi-Dépôts](#protocole-de-gouvernance--synchronisation-multi-dépôts)
 6. [Clonage & Reproduction Intégrale](#clonage--reproduction-intégrale)
@@ -128,6 +138,11 @@ flowchart TD
     ROOT --> SUB28["CBKEW (elm-as/CBKEW)"]
     ROOT --> SUB29["INFMD (elm-as/INFMD)"]
     ROOT --> SUB30["CLVBG (elm-as/CLVBG)"]
+    ROOT --> SUB31["LRSCP (elm-as/LRSCP)"]
+    ROOT --> SUB32["EQPRD (elm-as/EQPRD)"]
+    ROOT --> SUB33["RCPRB (elm-as/RCPRB)"]
+    ROOT --> SUB34["BKMTL (elm-as/BKMTL)"]
+    ROOT --> SUB35["HPAVM (elm-as/HPAVM)"]
 
     SUB1 --> P_SRC["src/ Domain Architecture"]
     SUB1 --> P_SUB["submissions/ Nelder-Mead Rank-Logit Blend"]
@@ -169,6 +184,11 @@ flowchart TD
     SUB28 --> BK_SRC["src/ Altman Z vs LightGBM over 5 Horizons, Hot-Deck Missingness Ablation & Watchlists"]
     SUB29 --> IN_SRC["src/ FRED-MD Transforms, Yearly-Refit AR/Factor/Ridge/LASSO/Random Forest & Diebold-Mariano"]
     SUB30 --> CV_SRC["src/ Cancellation Netting, BG/NBD + Gamma-Gamma MLE vs 3 LightGBM Designs & Bootstrap"]
+    SUB31 --> LR_SRC["src/ 374 Schedule P Triangles, Chain-Ladder, Mack, ODP Bootstrap, Pooled LightGBM & Booked Reserves"]
+    SUB32 --> EQ_SRC["src/ 11 Lagged Predictors, Yearly-Refit OLS, Combinations, Ridge & Forest, Clark-West & CER"]
+    SUB33 --> RC_SRC["src/ FRED Indicators, NBER Label Lag, Probit/Logit/LightGBM, Lead Times & Sahm Rule"]
+    SUB34 --> BT_SRC["src/ Rebuilt Call Months, Duration Audit, Shuffled CV vs Forward Refits & Priced Policies"]
+    SUB35 --> HP_SRC["src/ Hedonic, Comps & LightGBM, Leave-Zipcode-Out & Forward, Conformal Intervals & LTV"]
 
     style ROOT fill:#EEF2FF,stroke:#6366F1,color:#1e1b4b
     style SUB1 fill:#ECFDF5,stroke:#10B981,color:#064e3b
@@ -201,6 +221,11 @@ flowchart TD
     style SUB28 fill:#FFFBEB,stroke:#B45309,color:#78350f
     style SUB29 fill:#F5F3FF,stroke:#7C3AED,color:#4c1d95
     style SUB30 fill:#F0FDFA,stroke:#0F766E,color:#134e4a
+    style SUB31 fill:#FFF7ED,stroke:#C2410C,color:#7c2d12
+    style SUB32 fill:#EFF6FF,stroke:#1D4ED8,color:#1e3a8a
+    style SUB33 fill:#FEF2F2,stroke:#B91C1C,color:#7f1d1d
+    style SUB34 fill:#ECFDF5,stroke:#0F766E,color:#134e4a
+    style SUB35 fill:#F5F3FF,stroke:#7C3AED,color:#4c1d95
 ```
 
 ---
@@ -1228,6 +1253,194 @@ Une équipe marketing fixe ses budgets de fidélisation et choisit ses cibles à
 
 ---
 
+### 31. [LRSCP - Loss Reserving on CAS Schedule P: Chain-Ladder, Mack, ODP Bootstrap and LightGBM vs Booked Reserves (374 Triangles)](https://github.com/elm-as/LRSCP)
+> **Dépôt officiel** : [`elm-as/LRSCP`](https://github.com/elm-as/LRSCP) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/LRSCP/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Provision pour Sinistres à Payer Estimée Fin 1997, Comparée à la Réalisation 10 Ans Plus Tard`
+
+#### A. Problématique Provisionnement IARD & Solvabilité
+Un assureur dommages doit mettre de côté de quoi payer tous les sinistres déjà survenus mais pas encore réglés. Cette provision est souvent le premier poste de son bilan, et c'est une estimation. Les actuaires la calculent avec des méthodes de développement (chain-ladder et variantes) et Solvabilité II demande aussi une fourchette (Mack, bootstrap ODP). Ces estimations sont-elles justes, et les fourchettes sont-elles honnêtes ?
+
+#### B. Démarche : Triangles Réels, Date d'Évaluation Unique & Sept Méthodes
+1. **Données Réelles (`schedule_p_loader.py`)** : base CAS Loss Reserving (Meyers et Shi, 2011), déclarations NAIC Schedule P des assureurs américains pour les années de survenance 1988 à 1997, avec dix ans de développement chacune, sur 6 branches.
+2. **Sélection Auditée (`triangle_builder.py`)** : `779` couples compagnie × branche, `405` exclus pour une raison tracée (prime nette nulle ou négative une année, aucun paiement au développement 10, triangle connu incohérent, aucune réserve réalisée sur une des trois bases) ; **`374` triangles** et `199.6 Md$` de primes nettes retenus. Seules les cellules connues au 31/12/1997 sont visibles.
+3. **Sept Méthodes (`chain_ladder_methods.py`, `odp_bootstrap.py`, `pooled_development_model.py`)** : provision comptabilisée par la compagnie, chain-ladder payé et incurred, Cape Cod, LightGBM entraîné sur toutes les compagnies de la branche, Mack et bootstrap ODP (England-Verrall) avec intervalles à 90 %. Le Mack est validé sur le triangle Taylor-Ashe.
+4. **Évaluation (`reserve_evaluation.py`)** : chaque méthode est comparée à la quantité qu'elle prévoit au développement 10 (années calendaires 1998 à 2006), erreurs relatives, test de Wilcoxon apparié, couverture des intervalles.
+
+#### C. Résultats Métriques Clés
+- **Erreur médiane** : chain-ladder incurred **`21.6 %`**, chain-ladder payé `26.6 %`, LightGBM mutualisé `27.2 %`, provision comptabilisée `26.8 %`.
+- **Incurred contre payé** : l'incurred est plus proche sur **`57.8 %`** des triangles (Wilcoxon `p = 0.00002`) ; erreur agrégée `+1.2 %` contre `+13.1 %`.
+- **Fourchettes** : les intervalles nominaux à 90 % couvrent la réalisation pour **`66.8 %`** (Mack) et `71.4 %` (ODP) des triangles ; `20.3 %` des réalisations tombent sous le 5e centile ODP.
+- **Provisions comptabilisées** : supérieures de **`+8.7 %`** en agrégé (médiane `+19.6 %`) à l'estimation de la compagnie elle-même dix ans plus tard ; insuffisantes en responsabilité produits (`-11.2 %`).
+
+<p align="center">
+  <img src="images/lrscp_error_by_line.png" alt="LRSCP Error by Line" width="88%" /><br/>
+  <sub><b>Figure 1. Erreur par Branche.</b> Distribution des erreurs relatives de chaque méthode dans les six branches.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Les provisions dossier par dossier contiennent de l'information** : le chain-ladder sur les charges déclarées bat celui sur les paiements, surtout en auto (`11.6 %` contre `20.8 %`) et en accidents du travail. Le LightGBM entraîné sur toute l'industrie ne bat pas le triangle propre de chaque compagnie.
+> 2. **Les fourchettes sont trop étroites** : un intervalle annoncé à 90 % ne contient la réalisation qu'environ deux fois sur trois. Meyers (2015) relie ce biais à l'accélération des règlements, que le chain-ladder ne voit pas.
+> 3. **Les compagnies ont provisionné plus que nécessaire** fin 1997, sauf en responsabilité produits.
+
+<p align="center">
+  <img src="images/lrscp_interval_calibration.png" alt="LRSCP Interval Calibration" width="88%" /><br/>
+  <sub><b>Figure 2. Calibration des Fourchettes.</b> Rang de la réalisation dans la distribution Mack et ODP, et couverture par branche.</sub>
+</p>
+
+---
+
+### 32. [EQPRD - Predicting the US Equity Premium Out of Sample: Goyal-Welch Predictors, Combinations and Machine Learning (1965-2023)](https://github.com/elm-as/EQPRD)
+> **Dépôt officiel** : [`elm-as/EQPRD`](https://github.com/elm-as/EQPRD) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/EQPRD/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Rendement Excédentaire Mensuel du Marché Américain, 706 Prévisions Hors-Échantillon & Utilité Investisseur`
+
+#### A. Problématique Allocation d'Actifs
+Les gérants et les fonds de pension fixent leur exposition aux actions en partie à partir d'une prévision des rendements futurs. Des dizaines d'articles trouvent que les ratios de valorisation ou les taux prédisent la prime de risque dans l'échantillon. Goyal et Welch (2008) ont montré que presque aucun n'aurait aidé un investisseur en temps réel ; Campbell et Thompson (2008) puis Rapach, Strauss et Zhou (2010) ont répondu que des restrictions simples et des combinaisons de prévisions y parviennent.
+
+#### B. Démarche : Prédicteurs Décalés, Réestimation Annuelle & Test de Clark-West
+1. **Données Réelles (`market_data_loader.py`)** : fichier de Shiller, facteurs Fama-French et séries FRED (taux à 3 mois, spreads BAA et AAA, récessions NBER).
+2. **Onze Prédicteurs avec Délais de Publication (`predictor_panel.py`)** : dividendes et bénéfices décalés de 3 mois, inflation de 1 mois ; dividend-price, earnings-price, CAPE, taux court, écart de terme, spread de défaut et autres.
+3. **Prévisions Hors-Échantillon (`expanding_forecasts.py`)** : fenêtre croissante depuis 1934, réestimation chaque janvier ; 11 régressions univariées, régression complète, moyenne des prévisions (avec et sans troncature de Campbell-Thompson), ridge et forêt aléatoire. Référence : moyenne historique.
+4. **Évaluation (`forecast_evaluation.py`)** : R² hors-échantillon, test de Clark-West, sous-périodes, mois de récession et d'expansion, rendement équivalent certain d'un investisseur moyenne-variance (gamma = 3) net de coûts.
+
+#### C. Résultats Métriques Clés
+- **Prédicteurs seuls** : 3 sur 11 seulement battent la moyenne historique (taux court `0.24 %`, écart de terme `0.16 %`, spread de défaut `0.06 %`).
+- **Combinaison** : **`0.60 %`** de R² avec troncature (Clark-West **`p = 0.005`**), `0.57 %` sans.
+- **Flexibilité** : régression complète **`-4.77 %`**, ridge `-1.48 %`, forêt aléatoire `-1.39 %`.
+- **Récessions** : dividend-price `2.16 %`, écart de terme `2.93 %`, taux court `1.89 %` de R² pendant les mois de récession NBER.
+- **Investisseur** : gain net de coûts de **`+212 bps`** par an avec l'écart de terme, `+94 bps` avec la combinaison ; `-85 bps` avec dividend-price et `-121 bps` avec le CAPE.
+
+<p align="center">
+  <img src="images/eqprd_r2_oos_regimes.png" alt="EQPRD R2 OOS and Regimes" width="88%" /><br/>
+  <sub><b>Figure 1. R² Hors-Échantillon.</b> Chaque prédicteur et modèle contre la moyenne historique, et R² en récession et en expansion.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Goyal et Welch ont toujours raison** : sur 59 ans de prévisions en temps réel, les ratios de valorisation célèbres ne battent pas la moyenne historique, et ajouter de la flexibilité (régression complète, ridge, forêt) aggrave les choses.
+> 2. **Faire la moyenne est la réponse robuste** : elle rétrécit chaque signal vers la moyenne et bat la référence dans les deux sous-périodes. La prévisibilité se concentre dans les récessions.
+> 3. **Un R² minuscule peut valoir beaucoup** : quelques dixièmes de pour cent de R² suffisent à rapporter 1 à 2 points de rendement par an à un investisseur qui ajuste son exposition.
+
+<p align="center">
+  <img src="images/eqprd_investor_value.png" alt="EQPRD Investor Value" width="88%" /><br/>
+  <sub><b>Figure 2. Valeur pour l'Investisseur.</b> Gain en rendement équivalent certain net de coûts, et poids actions choisi selon chaque prévision.</sub>
+</p>
+
+---
+
+### 33. [RCPRB - US Recession Probabilities in Pseudo Real Time: Yield-Curve Probit vs Logit and LightGBM (1980-2026)](https://github.com/elm-as/RCPRB)
+> **Dépôt officiel** : [`elm-as/RCPRB`](https://github.com/elm-as/RCPRB) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/RCPRB/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Probabilité de Récession NBER à 3, 6 et 12 Mois, Délais d'Alerte & Fausses Alertes`
+
+#### A. Problématique Scénarios Macroéconomiques
+Les banques pondèrent leurs scénarios IFRS 9, les trésoriers leurs couvertures et les banques centrales leur politique en partie selon la probabilité d'une récession. La Fed de New York publie une telle probabilité à partir de la seule courbe des taux. De 2022 à 2024, la courbe est restée inversée pendant deux ans et aucune récession n'est venue.
+
+#### B. Démarche : Indicateurs Décalés, Délai d'Annonce NBER & Quatre Modèles
+1. **Données Réelles (`fred_macro_loader.py`)** : 9 séries FRED (taux, spreads, chômage, emploi, production, mises en chantier, indicateur NBER) et le rendement du marché Fama-French ; le chômage d'octobre 2025, jamais publié (shutdown), est reporté du mois précédent.
+2. **Huit Indicateurs (`recession_features.py`)** : écart de terme, spread de crédit, variation des fed funds, rendement boursier, écart de Sahm, emploi, production, mises en chantier ; données macro décalées d'un mois.
+3. **Pseudo Temps Réel (`pseudo_real_time.py`, `recession_classifiers.py`)** : réestimation chaque janvier depuis 1980 sur les seules étiquettes que le NBER aurait déjà annoncées (délai de 12 mois) ; probit sur l'écart de terme, probit financier, logit et LightGBM sur tout.
+4. **Évaluation (`recession_evaluation.py`)** : AUC, score de Brier, délai d'alerte aux seuils 30 % et 50 % avant chaque récession, mois de fausse alerte, déclenchement de la règle de Sahm.
+
+#### C. Résultats Métriques Clés
+- **À 3 mois** : LightGBM **`0.92`** d'AUC (Brier skill `+40 %`) ; le probit sur la courbe seule `0.50`.
+- **À 12 mois** : le probit sur la courbe des taux a la meilleure AUC (**`0.78`**) et le seul Brier skill nettement positif (`+4.2 %`).
+- **Alertes à 30 %, 12 mois avant** : la courbe prévient 8 à 18 mois avant 4 des 5 récessions (manque 1990) ; elle ne dépasse jamais 50 % avant 1990, 2001, 2008 et 2020 (pics de `26 %` à `45 %`).
+- **Fausse alerte 2022-2024** : probabilité de **`73 %`** en 2023, la plus haute depuis 1982, sans récession ; LightGBM alerte avant les 5 récessions mais aussi pendant `52` mois sans récession.
+- **Règle de Sahm** : se déclenche `1` à `8` mois après le début de chaque récession depuis 1970 (`3.3` en moyenne), jamais avant.
+
+<p align="center">
+  <img src="images/rcprb_probability_timeline.png" alt="RCPRB Probability Timeline" width="88%" /><br/>
+  <sub><b>Figure 1. Probabilités à 12 Mois.</b> Probabilités de chaque modèle à la date visée, récessions NBER en gris et écart de terme.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Le bon modèle dépend de l'horizon** : à 3 mois, les modèles qui lisent l'emploi, la production et la bourse voient venir le retournement ; à 12 mois, la courbe des taux classe le mieux les mois.
+> 2. **La courbe classe bien mais parle bas** : avant les vraies récessions elle restait sous 50 %, et son signal le plus fort (2023) a été sa seule fausse alerte.
+> 3. **La règle de Sahm confirme, elle ne prévoit pas** : elle signale une récession environ trois mois après son début.
+
+<p align="center">
+  <img src="images/rcprb_warnings_false_alarms.png" alt="RCPRB Warnings and False Alarms" width="88%" /><br/>
+  <sub><b>Figure 2. Alertes & Fausses Alertes.</b> Mois d'avance au seuil de 30 % pour chaque récession, et mois de fausse alerte par modèle.</sub>
+</p>
+
+---
+
+### 34. [BKMTL - Bank Telemarketing: Call-Duration Leakage, Time Drift and Campaign Economics (UCI Bank Marketing 2008-2010)](https://github.com/elm-as/BKMTL)
+> **Dépôt officiel** : [`elm-as/BKMTL`](https://github.com/elm-as/BKMTL) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/BKMTL/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Souscription d'un Dépôt à Terme après Appel, Validation Temporelle & Rentabilité de la Campagne`
+
+#### A. Problématique Marketing Bancaire
+Une banque de détail appelle ses clients pour leur vendre un dépôt à terme. Le score qui désigne les clients à appeler doit être construit avec ce que l'on sait avant de composer le numéro, et continuer à fonctionner les mois suivants. Le jeu UCI Bank Marketing, l'un des plus utilisés en classification, viole ces deux conditions s'il est utilisé naïvement : il contient la durée de l'appel, et il couvre la crise de 2008-2010, pendant laquelle le taux de conversion est passé de 3 % à plus de 50 %.
+
+#### B. Démarche : Calendrier Reconstruit, Trois Protocoles & Politiques d'Appel Chiffrées
+1. **Données Réelles (`bank_marketing_loader.py`)** : `41 188` appels d'une banque portugaise (mai 2008 à novembre 2010), `12` doublons retirés ; l'année, absente du fichier, est reconstruite à partir de l'ordre des lignes et vérifiée sur la trajectoire de l'Euribor.
+2. **Trois Jeux de Variables (`call_features.py`)** : avec durée d'appel (fuite), avant appel, avant appel sans variables macro ; la valeur sentinelle `pdays = 999` est remplacée par un indicateur.
+3. **Trois Protocoles (`validation_protocols.py`)** : validation croisée mélangée à 5 plis, les mêmes prédictions restreintes aux appels du test temporel, et réestimation mensuelle qui prédit chaque mois à partir des seuls mois précédents (19 mois, `13 494` appels) ; régression logistique et LightGBM.
+4. **Économie de la Campagne (`campaign_evaluation.py`)** : 6 € par appel et 75 € de marge par dépôt (hypothèses), seuil de rentabilité p ≥ 0.08 ; appeler tout le monde, appeler au-dessus du seuil, appeler les 30 % meilleurs scores du mois.
+
+#### C. Résultats Métriques Clés
+- **Fuite de la durée** : LightGBM passe de `0.80` à **`0.95`** d'AUC avec la durée ; la durée seule donne `0.82` (presque aucune souscription sous une minute, `49 %` au-delà de dix minutes).
+- **Fuite du mélange des mois** : sur les mêmes appels, le LightGBM avant appel obtient `0.81` en validation mélangée et **`0.74`** en test temporel ; sans variables macro, l'écart tombe de `0.064` à `0.026`.
+- **Calibration** : conversion observée `24.5 %` sur la période de test, probabilité moyenne prédite `19.3 %` ; en mars 2009 (`44.7 %` observé), tous les modèles prédisent moins de `7 %`.
+- **Rentabilité** : appeler au-dessus du seuil rapporte **`160 782 €`** contre **`166 536 €`** en appelant tout le monde ; le modèle ne gagne qu'un mois sur 19 (mai 2009, conversion `9 %`).
+
+<p align="center">
+  <img src="images/bkmtl_leakage_protocols.png" alt="BKMTL Leakage and Protocols" width="88%" /><br/>
+  <sub><b>Figure 1. Deux Fuites.</b> AUC de chaque modèle selon le protocole, et conversion par durée d'appel.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Les scores publiés sur ce jeu sont inatteignables en pratique** : la durée d'appel n'est connue qu'après l'appel, et la validation mélangée laisse les variables macro, constantes dans un mois, révéler le taux de conversion du mois.
+> 2. **Bien classer ne suffit pas à gagner de l'argent** : avec une conversion proche de 25 %, presque tous les clients dépassent le seuil de rentabilité, et sauter les scores faibles fait perdre plus de dépôts que d'appels économisés.
+> 3. **Quand déployer le score** : lorsque la conversion est faible ou que la capacité d'appel est fixée ; les 30 % meilleurs scores du mois apportent `41 %` des dépôts.
+
+<p align="center">
+  <img src="images/bkmtl_campaign_economics.png" alt="BKMTL Campaign Economics" width="88%" /><br/>
+  <sub><b>Figure 2. Rentabilité par Politique.</b> Profit de chaque politique d'appel sur les mois de test, et écart mensuel avec « appeler tout le monde ».</sub>
+</p>
+
+---
+
+### 35. [HPAVM - Automated Valuation of King County Homes: Validation Protocols, Conformal Intervals and Lending Risk (2014-2015)](https://github.com/elm-as/HPAVM)
+> **Dépôt officiel** : [`elm-as/HPAVM`](https://github.com/elm-as/HPAVM) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/HPAVM/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Prix de Vente des Logements, Intervalles Conformes & LTV Réelle d'un Refinancement`
+
+#### A. Problématique Évaluation Immobilière & Crédit Hypothécaire
+Un modèle d'évaluation automatisée (AVM) donne un prix à un logement sans expert. Les prêteurs s'en servent pour dimensionner les refinancements et les prêts sur valeur domiciliaire. Si l'AVM surévalue, le ratio prêt/valeur (LTV) réel dépasse la cible et la perte en cas de défaut augmente. Deux questions comptent plus que le score en validation croisée : la précision sur des quartiers et des mois non vus, et la marge à prendre sur la valeur estimée.
+
+#### B. Démarche : Quatre Modèles, Trois Protocoles & Intervalles Conformes
+1. **Données Réelles (`house_sales_loader.py`)** : `21 613` ventes du comté de King (Seattle, mai 2014 à mai 2015, OpenML 42092) ; une ligne aberrante retirée (33 chambres sur 151 m²), `177` reventes d'un même logement.
+2. **Quatre Modèles (`valuation_models.py`)** : régression hédonique avec effets code postal, ventes comparables (prix au pied carré médian des 10 ventes les plus proches), LightGBM avec le code postal en catégorie, LightGBM sur coordonnées.
+3. **Trois Protocoles (`validation_protocols.py`)** : validation croisée par logement, validation en excluant des codes postaux entiers, et test temporel (apprentissage jusqu'en janvier 2015, calibration sur février, test de mars à mai, `4 752` ventes).
+4. **Intervalles & Crédit (`conformal_intervals.py`, `valuation_evaluation.py`)** : intervalles conformes à 80 % et 90 %, globaux ou par tranche de prix prédit ; refinancement à 80 % de la valeur retenue et part des prêts dont la LTV réelle dépasse 90 % et 100 %.
+
+#### C. Résultats Métriques Clés
+- **Erreur médiane** : LightGBM sur coordonnées **`7.9 %`** en validation croisée, `9.1 %` au printemps 2015, **`10.3 %`** sur des codes postaux jamais vus.
+- **Piège des catégories** : sur des codes postaux jamais vus, le modèle hédonique monte à `25.2 %` et le LightGBM avec code postal à **`29.6 %`** avec un biais de **`+24.7 %`**.
+- **Dérive du marché** : entraînés jusqu'en janvier, tous les modèles sous-évaluent le printemps (`-2.6 %` en mars à `-6.0 %` en mai pour le meilleur).
+- **Intervalles** : couverture `79.7 %` et `90.9 %` aux niveaux 80 % et 90 %, mais seulement `74.5 %` pour le cinquième le moins cher ; une largeur par tranche corrige cette tranche (`82.6 %`).
+- **Crédit** : prêter 80 % de la valeur ponctuelle laisse **`12.7 %`** des prêts au-delà de 90 % de LTV réelle et `5.5 %` au-delà de 100 % ; prêter sur la borne basse à 80 % les ramène à **`3.0 %`** et `1.5 %`, pour `18 %` de volume de prêt en moins.
+
+<p align="center">
+  <img src="images/hpavm_accuracy_protocols.png" alt="HPAVM Accuracy by Protocol" width="88%" /><br/>
+  <sub><b>Figure 1. Erreur par Protocole.</b> Erreur médiane de chaque modèle selon le protocole, et biais mensuel au printemps 2015.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **La validation croisée aléatoire est le cas optimiste** : elle mesure la capacité à combler les trous entre des ventes déjà vues, aux prix de la même période.
+> 2. **La localisation doit être codée de façon à s'étendre** : un code postal absent de l'apprentissage fait échouer les modèles qui en dépendent, alors que les coordonnées empruntent aux quartiers voisins.
+> 3. **La valeur ponctuelle n'est pas une valeur de garantie** : un prêt sur huit dépasserait 90 % de LTV réelle ; la borne basse de l'intervalle conforme réduit ce risque par quatre.
+
+<p align="center">
+  <img src="images/hpavm_error_map_lending.png" alt="HPAVM Error Map and Lending" width="88%" /><br/>
+  <sub><b>Figure 2. Carte des Erreurs & Risque de Crédit.</b> Surévaluations et sous-évaluations sur les ventes de test, et prêts au-delà de 90 % ou 100 % de LTV réelle selon la valeur retenue.</sub>
+</p>
+
+---
+
 ## Synthèse Comparative des Enseignements & Conclusions Déclaratives
 
 Le tableau suivant récapitule les enseignements empiriques fondamentaux dégagés par chaque système :
@@ -1264,6 +1477,11 @@ Le tableau suivant récapitule les enseignements empiriques fondamentaux dégag�
 | **CBKEW** | Risque Crédit Entreprises | 43 004 bilans × 64 ratios (5 horizons) | Altman Z' vs Logistique vs LightGBM + hot-deck | **0.961 AUC 1 an · 86 % vs 46 % captés** | LightGBM double la capture de la zone de détresse d'Altman ; à 5 ans, une part du signal vient des ratios non déclarés (PR-AUC 0.77 → 0.53 sans eux). |
 | **INFMD** | Prévision Macroéconomique | 126 séries FRED-MD × 1959-2025 (1 694 prévisions) | Marche aléatoire vs AR, facteurs, Ridge, LASSO, forêt aléatoire | **RMSE 0.84 × marche aléatoire à 12 mois (p = 0.044)** | Seule la forêt bat la règle naïve à tous les horizons ; aucun modèle n'a anticipé le choc 2021-2022 (1.4 à 2.1 points sous l'inflation réalisée). |
 | **CLVBG** | Valeur Client E-commerce | 1 067 371 lignes → 4 936 clients (Online Retail II) | BG/NBD + Gamma-Gamma vs 3 designs LightGBM | **Achats prévus / observés 0.98 · top 20 % = 76 % du CA** | Le modèle probabiliste de 2005 bat LightGBM ; classer les clients est facile, mais LightGBM recopie le niveau de sa saison d'entraînement (0.48× à 1.54× le CA réel). |
+| **LRSCP** | Provisionnement IARD | 374 triangles Schedule P × 6 branches (779 compagnies) | Chain-ladder, Cape Cod, Mack, bootstrap ODP, LightGBM mutualisé | **21.6 % erreur médiane · 66.8 % couverture à 90 %** | Les charges déclarées battent les paiements (57.8 % des triangles) ; les fourchettes Mack et ODP sont trop étroites et les provisions de 1997 redondantes de +8.7 %. |
+| **EQPRD** | Allocation d'Actifs | 11 prédicteurs × 706 mois (1965-2023) | OLS univariées, combinaison, ridge, forêt aléatoire | **R² 0.60 % (Clark-West p = 0.005) · +94 bps/an** | Goyal-Welch tiennent : la flexibilité dégrade (régression complète -4.77 %) ; la moyenne des prévisions bat la référence et la prévisibilité vit dans les récessions. |
+| **RCPRB** | Cycle Économique | 9 séries FRED × 800 mois (562 prévisions) | Probit courbe des taux, probit financier, logit, LightGBM | **AUC 0.92 à 3 mois · 0.78 à 12 mois** | Le modèle riche gagne à court terme, la courbe des taux à 12 mois ; son signal le plus fort (73 % en 2023) a été sa seule fausse alerte. |
+| **BKMTL** | Marketing Bancaire | 41 176 appels (UCI Bank Marketing 2008-2010) | Logistique vs LightGBM, CV mélangée vs réestimation mensuelle | **AUC 0.95 avec fuite → 0.74 en temps réel** | La durée d'appel et le mélange des mois gonflent les scores ; le modèle honnête rapporte moins (160 782 €) qu'appeler tout le monde (166 536 €) quand la conversion est forte. |
+| **HPAVM** | Immobilier & Crédit Hypothécaire | 21 612 ventes (King County 2014-2015) | Hédonique, ventes comparables, 2 LightGBM + intervalles conformes | **7.9 % → 10.3 % MdAPE · LTV > 90 % : 12.7 % → 3.0 %** | Le code postal en catégorie échoue hors des zones vues (+24.7 % de biais) ; prêter sur la borne basse conforme divise par quatre les prêts à LTV réelle excessive. |
 
 ---
 
@@ -1282,7 +1500,7 @@ L'orchestration des dépôts satellites et la cohérence de livraison entre le h
 
 ## Clonage & Reproduction Intégrale
 
-Pour cloner l'ensemble du hub et l'intégralité de ses 30 sous-modules en une seule commande :
+Pour cloner l'ensemble du hub et l'intégralité de ses 35 sous-modules en une seule commande :
 
 ```bash
 git clone --recurse-submodules https://github.com/elm-as/DataScience.git
@@ -1311,8 +1529,8 @@ Consultez **[`ELMAS.md`](./ELMAS.md)** pour le manifeste complet des règles de 
 |---|---|
 | **Auteur** | Elmas Tresor Oulobo, ElmasCore Research & Engineering |
 | **GitHub** | [@elm-as](https://github.com/elm-as) |
-| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 30 systèmes sous forme de sous-modules Git |
-| **Sous-dépôts** | `https://github.com/elm-as/<CODE>` (ex. [`elm-as/CLVBG`](https://github.com/elm-as/CLVBG), [`elm-as/INFMD`](https://github.com/elm-as/INFMD)) |
+| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 35 systèmes sous forme de sous-modules Git |
+| **Sous-dépôts** | `https://github.com/elm-as/<CODE>` (ex. [`elm-as/HPAVM`](https://github.com/elm-as/HPAVM), [`elm-as/RCPRB`](https://github.com/elm-as/RCPRB)) |
 
 Questions, retours ou propositions de collaboration : ouvrez une *issue* sur le dépôt parent [`elm-as/DataScience`](https://github.com/elm-as/DataScience/issues) ou sur le sous-dépôt concerné.
 
