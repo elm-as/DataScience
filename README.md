@@ -6,15 +6,15 @@
 <br/>
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git Submodules](https://img.shields.io/badge/Git-36%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
+![Git Submodules](https://img.shields.io/badge/Git-40%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
 ![Architectural Charter](https://img.shields.io/badge/Architecture-ElmasCore%20Charter-blue?style=flat-square)
-![Status](https://img.shields.io/badge/Status-36%20Active%20Systems-6366F1?style=flat-square)
+![Status](https://img.shields.io/badge/Status-40%20Active%20Systems-6366F1?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)
 
 <br/>
 
 **"From Data to Systems"**  
-Le hub d'orchestration souverain regroupant **trente-six systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, prévision macroéconomique de l'inflation, valeur client e-commerce, provisionnement IARD (Schedule P), prime de risque actions, probabilités de récession, télémarketing bancaire, évaluation immobilière automatisée, satisfaction client aérienne, épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
+Le hub d'orchestration souverain regroupant **quarante systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, prévision macroéconomique de l'inflation, valeur client e-commerce, provisionnement IARD (Schedule P), prime de risque actions, probabilités de récession, télémarketing bancaire, évaluation immobilière automatisée, satisfaction client aérienne, épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
 
 </div>
 
@@ -22,7 +22,7 @@ Le hub d'orchestration souverain regroupant **trente-six systèmes** de data sci
 
 <table align="center">
 <tr>
-<td align="center"><h2>36</h2><sub>systèmes souverains</sub></td>
+<td align="center"><h2>40</h2><sub>systèmes souverains</sub></td>
 <td align="center"><h2>38,000,000+</h2><sub>observations auditées</sub></td>
 <td align="center"><h2>0.95331</h2><sub>PCCF Public (#26 Top 2.0%)</sub></td>
 <td align="center"><h2>0.8309</h2><sub>BNBOR LambdaRank MAP@7</sub></td>
@@ -39,6 +39,10 @@ Le hub d'orchestration souverain regroupant **trente-six systèmes** de data sci
 <td align="center"><h2>0.95 → 0.74</h2><sub>BKMTL AUC avec fuite vs test temporel</sub></td>
 <td align="center"><h2>12.7% → 3.0%</h2><sub>HPAVM prêts au-delà de 90 % de LTV</sub></td>
 <td align="center"><h2>0.996 → 0.868</h2><sub>APSAT AUC avec notes vs sans questionnaire</sub></td>
+<td align="center"><h2>0.301 → 0.355</h2><sub>BKSHR RMSLE K-fold mélangé vs réestimation mensuelle</sub></td>
+<td align="center"><h2>0.792 → 0.555</h2><sub>WNQLT kappa sur vins dupliqués, mélangé vs groupé</sub></td>
+<td align="center"><h2>11%</h2><sub>AQPMB gain sur la persistance à 24 h</sub></td>
+<td align="center"><h2>0.77 → 0.93</h2><sub>STDPF AUC à l'inscription vs après la période 1</sub></td>
 </tr>
 </table>
 
@@ -85,6 +89,10 @@ Le hub d'orchestration souverain regroupant **trente-six systèmes** de data sci
    - [34. BKMTL - Bank Telemarketing: Call-Duration Leakage, Time Drift and Campaign Economics (UCI Bank Marketing 2008-2010)](#34-bkmtl---bank-telemarketing-call-duration-leakage-time-drift-and-campaign-economics-uci-bank-marketing-2008-2010)
    - [35. HPAVM - Automated Valuation of King County Homes: Validation Protocols, Conformal Intervals and Lending Risk (2014-2015)](#35-hpavm---automated-valuation-of-king-county-homes-validation-protocols-conformal-intervals-and-lending-risk-2014-2015)
    - [36. APSAT - Airline Passenger Satisfaction: Data Audit, Survey vs Booking Predictors and Service Priorities (103 905 Answers)](#36-apsat---airline-passenger-satisfaction-data-audit-survey-vs-booking-predictors-and-service-priorities-103-905-answers)
+   - [37. BKSHR - Bike Sharing Demand: Hourly Audit, Day-Ahead Forecasts and Weather Response (17 379 Hours)](#37-bkshr---bike-sharing-demand-hourly-audit-day-ahead-forecasts-and-weather-response-17-379-hours)
+   - [38. WNQLT - Wine Quality: Duplicate Audit, Ordinal Grade Models and Colour Transfer (6 497 Wines)](#38-wnqlt---wine-quality-duplicate-audit-ordinal-grade-models-and-colour-transfer-6-497-wines)
+   - [39. AQPMB - Beijing PM2.5: Gap Audit, 1-24 h Forecasts, Exceedance Alerts and Wind Cleaning (43 824 Hours)](#39-aqpmb---beijing-pm25-gap-audit-1-24-h-forecasts-exceedance-alerts-and-wind-cleaning-43-824-hours)
+   - [40. STDPF - Student Performance: Zero-Grade Audit, Staged Early Warning and Tutoring Capacity (1 044 Enrolments)](#40-stdpf---student-performance-zero-grade-audit-staged-early-warning-and-tutoring-capacity-1-044-enrolments)
 4. [Synthèse Comparative des Enseignements & Conclusions Déclaratives](#synthèse-comparative-des-enseignements--conclusions-déclaratives)
 5. [Protocole de Gouvernance & Synchronisation Multi-Dépôts](#protocole-de-gouvernance--synchronisation-multi-dépôts)
 6. [Clonage & Reproduction Intégrale](#clonage--reproduction-intégrale)
@@ -146,6 +154,10 @@ flowchart TD
     ROOT --> SUB34["BKMTL (elm-as/BKMTL)"]
     ROOT --> SUB35["HPAVM (elm-as/HPAVM)"]
     ROOT --> SUB36["APSAT (elm-as/APSAT)"]
+    ROOT --> SUB37["BKSHR (elm-as/BKSHR)"]
+    ROOT --> SUB38["WNQLT (elm-as/WNQLT)"]
+    ROOT --> SUB39["AQPMB (elm-as/AQPMB)"]
+    ROOT --> SUB40["STDPF (elm-as/STDPF)"]
 
     SUB1 --> P_SRC["src/ Domain Architecture"]
     SUB1 --> P_SUB["submissions/ Nelder-Mead Rank-Logit Blend"]
@@ -193,6 +205,10 @@ flowchart TD
     SUB34 --> BT_SRC["src/ Rebuilt Call Months, Duration Audit, Shuffled CV vs Forward Refits & Priced Policies"]
     SUB35 --> HP_SRC["src/ Hedonic, Comps & LightGBM, Leave-Zipcode-Out & Forward, Conformal Intervals & LTV"]
     SUB36 --> AP_SRC["src/ Anomaly Audit, Survey vs Booking Predictors, Segment Drivers & Wifi-Pattern Check"]
+    SUB37 --> BS_SRC["src/ Hourly-Grid Audit, Gap-Aware Lags, Naive/Poisson GLM/LightGBM, Forward vs Shuffled & Weather What-If"]
+    SUB38 --> WQ_SRC["src/ Duplicate Groups, Ridge/Ordinal Logit/LightGBM, Shuffled vs Grouped K-Fold & Colour Transfer"]
+    SUB39 --> AQ_SRC["src/ Gap Audit, Issue-Time Features, Persistence/Climatology/Ridge/LightGBM 1-24 h & Exceedance Alerts"]
+    SUB40 --> SP_SRC["src/ Zero-Grade Audit, Cross-Subject Student Groups, Staged Logit/LightGBM & Tutoring Capacity"]
 
     style ROOT fill:#EEF2FF,stroke:#6366F1,color:#1e1b4b
     style SUB1 fill:#ECFDF5,stroke:#10B981,color:#064e3b
@@ -231,6 +247,10 @@ flowchart TD
     style SUB34 fill:#ECFDF5,stroke:#0F766E,color:#134e4a
     style SUB35 fill:#F5F3FF,stroke:#7C3AED,color:#4c1d95
     style SUB36 fill:#FFFBEB,stroke:#B45309,color:#78350f
+    style SUB37 fill:#EFF6FF,stroke:#1D4ED8,color:#1e3a8a
+    style SUB38 fill:#FEF2F2,stroke:#991B1B,color:#7f1d1d
+    style SUB39 fill:#F5F3FF,stroke:#7C3AED,color:#4c1d95
+    style SUB40 fill:#ECFDF5,stroke:#0F766E,color:#134e4a
 ```
 
 ---
@@ -1484,6 +1504,151 @@ Une compagnie aérienne demande à ses passagers de noter 14 services de 1 à 5 
 
 ---
 
+### 37. [BKSHR - Bike Sharing Demand: Hourly Audit, Day-Ahead Forecasts and Weather Response (17 379 Hours)](https://github.com/elm-as/BKSHR)
+> **Dépôt officiel** : [`elm-as/BKSHR`](https://github.com/elm-as/BKSHR) &bull; **Cible** : `Locations Horaires à J+1, Occasionnels vs Abonnés`
+
+#### A. Problématique Mobilité Urbaine
+Un opérateur de vélos en libre-service rééquilibre ses stations et planifie ses équipes la veille. Il lui faut une prévision heure par heure pour le lendemain et une idée de l'effet de la météo. Données : UCI Bike Sharing (Capital Bikeshare, Washington D.C., 2011-2012), locations horaires séparées entre occasionnels et abonnés.
+
+#### B. Démarche : Grille Horaire, Trois Modèles & Deux Protocoles
+1. **Audit (`rental_loader.py`)** : occasionnels + abonnés = total sur toutes les lignes ; la grille horaire complète révèle **`165`** heures absentes (8 jours de panne de 6 h ou plus) ; `22` relevés d'humidité à 0 % (un capteur bloqué une journée) passent en valeur manquante.
+2. **Retards sans erreur de décalage (`demand_features.py`)** : demande 24 h et 168 h plus tôt, lue sur la grille et non sur l'ordre des lignes.
+3. **Modèles (`demand_models.py`)** : même heure la semaine passée, GLM de Poisson (heure × jour ouvré), LightGBM Poisson, pour les occasionnels, les abonnés et le total.
+4. **Protocoles** : réestimation mensuelle de juillet à décembre 2012 contre K-fold mélangé, notés sur les mêmes `4 337` heures ; scénarios météo appliqués à toutes les heures.
+
+#### C. Résultats Métriques Clés
+- **RMSLE sur le total** : naïf **`0.559`**, GLM **`0.379`**, LightGBM **`0.355`**, somme LightGBM occasionnels + abonnés **`0.346`**.
+- **Protocole** : le K-fold mélangé annonce **`0.301`** pour LightGBM, une erreur sous-estimée de **15 %** ; le GLM n'y gagne que 3 %.
+- **Météo** : à 6 °C, les occasionnels tombent à **`27 %`** de leur pic contre **`74 %`** pour les abonnés ; la pluie légère retire **`34 %`** et **`31 %`** des locations.
+
+<p align="center">
+  <img src="images/bkshr_validation_gap.png" alt="BKSHR Validation Gap" width="80%" /><br/>
+  <sub><b>Figure 1. Écart de Validation.</b> RMSLE par modèle, K-fold mélangé vs réestimation mensuelle, sur les mêmes heures.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Valider dans l'ordre du temps** : le K-fold mélangé ignore la croissance de 2012 et flatte le meilleur modèle de 15 %.
+> 2. **Modéliser séparément les deux clientèles** : leurs profils horaires et leur sensibilité au temps n'ont rien à voir.
+> 3. **Les effets météo sont une borne haute** : ils utilisent la météo observée comme si c'était une prévision parfaite.
+
+<p align="center">
+  <img src="images/bkshr_weather_response.png" alt="BKSHR Weather Response" width="88%" /><br/>
+  <sub><b>Figure 2. Réponse à la Météo.</b> Demande simulée selon la température et le type de temps, occasionnels vs abonnés.</sub>
+</p>
+
+---
+
+### 38. [WNQLT - Wine Quality: Duplicate Audit, Ordinal Grade Models and Colour Transfer (6 497 Wines)](https://github.com/elm-as/WNQLT)
+> **Dépôt officiel** : [`elm-as/WNQLT`](https://github.com/elm-as/WNQLT) &bull; **Cible** : `Note Sensorielle (3 à 9) à partir de 11 Mesures de Laboratoire`
+
+#### A. Problématique Qualité Agroalimentaire
+Les mesures de laboratoire suffisent-elles à prédire la note des dégustateurs ? Le jeu UCI Wine Quality (1 599 vins rouges, 4 898 blancs, Vinho Verde) est l'un des plus utilisés en enseignement, presque toujours avec un découpage aléatoire.
+
+#### B. Démarche : Groupes de Doublons, Modèles Ordinaux & Transfert
+1. **Audit (`wine_loader.py`)** : **`240`** rouges et **`937`** blancs répètent exactement une ligne précédente, note comprise ; aucun groupe de doublons n'a deux notes différentes. Les 6 497 lignes sont 5 320 vins distincts.
+2. **Deux protocoles (`quality_models.py`)** : K-fold mélangé (les copies tombent des deux côtés) contre K-fold groupé (toutes les copies d'un vin dans le même pli), toutes les lignes notées dans les deux cas.
+3. **Modèles ordonnés** : classe majoritaire, ridge arrondie, logit ordinal à cotes proportionnelles, LightGBM arrondi ; métrique principale le kappa pondéré quadratique.
+4. **Transfert & leviers** : entraînement sur une couleur, notation de l'autre ; coefficients du logit ordinal par couleur.
+
+#### C. Résultats Métriques Clés
+- **LightGBM groupé** : kappa **`0.548`**, `56.9 %` de notes exactes, **`96.5 %`** à un point près (ridge et logit ordinal : `0.42`).
+- **Fuite** : en mélangé, LightGBM passe à `0.628` sur tous les vins et **`0.792`** sur les vins dupliqués (contre `0.555` groupé) ; les modèles linéaires ne bougent pas.
+- **Transfert** : LightGBM entraîné sur le blanc ne note pas le rouge (kappa **`0.18`**) ; les leviers diffèrent (alcool, acidité volatile, sulfates pour le rouge ; alcool, densité, sucre pour le blanc).
+
+<p align="center">
+  <img src="images/wnqlt_protocol_gap.png" alt="WNQLT Protocol Gap" width="88%" /><br/>
+  <sub><b>Figure 1. Écart de Protocole.</b> Kappa par modèle, K-fold mélangé vs groupé, sur tous les vins et sur les vins dupliqués.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Chercher les doublons avant de découper** : un tiers du fichier est copié et le modèle flexible les mémorise.
+> 2. **La chimie prédit la note de façon modérée** : presque toutes les erreurs sont à un point, mais les notes extrêmes sont ramenées vers le milieu.
+> 3. **Un modèle par couleur** : la relation chimie-note ne se transpose pas du blanc au rouge.
+
+<p align="center">
+  <img src="images/wnqlt_chemical_drivers.png" alt="WNQLT Chemical Drivers" width="75%" /><br/>
+  <sub><b>Figure 2. Leviers Chimiques.</b> Log-cotes d'une meilleure note par écart-type, rouge vs blanc.</sub>
+</p>
+
+---
+
+### 39. [AQPMB - Beijing PM2.5: Gap Audit, 1-24 h Forecasts, Exceedance Alerts and Wind Cleaning (43 824 Hours)](https://github.com/elm-as/AQPMB)
+> **Dépôt officiel** : [`elm-as/AQPMB`](https://github.com/elm-as/AQPMB) &bull; **Cible** : `Concentration PM2.5 à 1, 6 et 24 h & Alerte au-delà de 75 µg/m³`
+
+#### A. Problématique Qualité de l'Air
+Une alerte sanitaire ou une restriction de circulation se décide plusieurs heures à l'avance. Données : UCI Beijing PM2.5 (capteur de l'ambassade des États-Unis et météo de l'aéroport, 2010-2014). La concentration dépasse 75 µg/m³ pendant **48.5 %** des heures.
+
+#### B. Démarche : Trous, Information Disponible & Persistance
+1. **Audit (`air_loader.py`)** : `2 067` valeurs manquantes ; `176` dans des trous de 3 h ou moins (interpolées et marquées), `1 891` laissées manquantes, plus long trou **`155 h`** (septembre 2010).
+2. **Variables à l'instant d'émission (`air_features.py`)** : PM2.5 actuel et passé, météo actuelle, variations de pression et de point de rosée, direction et vent cumulé, calendrier ; aucune météo future.
+3. **Modèles (`pm_models.py`)** : persistance, climatologie mois × heure, ridge et LightGBM sur le log, réestimés fin 2012 pour tester 2013 et fin 2013 pour tester 2014.
+4. **Alertes (`pm_evaluation.py`)** : AUC, rappel, précision et fausses alertes au seuil de 75 µg/m³.
+
+#### C. Résultats Métriques Clés
+- **Gain sur la persistance (RMSE)** : **`-1 %`** à 1 h, **`6 %`** à 6 h, **`11 %`** à 24 h ; ridge et LightGBM à égalité.
+- **Alertes LightGBM** : AUC **`0.98`** à 1 h, **`0.89`** à 6 h, **`0.68`** à 24 h (rappel `56 %`, fausses alertes `32 %`).
+- **Vent** : médiane **`15 µg/m³`** sous vent de nord-ouest soutenu contre **`97 µg/m³`** par vent de sud-est faible.
+
+<p align="center">
+  <img src="images/aqpmb_horizon_errors.png" alt="AQPMB Horizon Errors" width="88%" /><br/>
+  <sub><b>Figure 1. Erreur par Horizon.</b> RMSE et AUC d'alerte des quatre modèles à 1, 6 et 24 h.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **À une heure, la persistance est le modèle** : aucun apprentissage ne la bat.
+> 2. **À 24 h, l'état actuel ne suffit pas** : les épisodes se terminent à l'arrivée d'un vent du nord, que seul un modèle météo peut annoncer.
+> 3. **Un système utile à J+1 doit intégrer des prévisions de vent** comme variables d'entrée.
+
+<p align="center">
+  <img src="images/aqpmb_wind_cleaning.png" alt="AQPMB Wind Cleaning" width="75%" /><br/>
+  <sub><b>Figure 2. Nettoyage par le Vent.</b> PM2.5 médian selon la direction et le vent cumulé.</sub>
+</p>
+
+---
+
+### 40. [STDPF - Student Performance: Zero-Grade Audit, Staged Early Warning and Tutoring Capacity (1 044 Enrolments)](https://github.com/elm-as/STDPF)
+> **Dépôt officiel** : [`elm-as/STDPF`](https://github.com/elm-as/STDPF) &bull; **Cible** : `Échec de l'Année (note finale < 10/20), Prédit à l'Inscription puis après Chaque Période`
+
+#### A. Problématique Éducation
+Quels élèves vont échouer, et à quel moment l'établissement peut-il le savoir ? Données : UCI Student Performance (deux lycées portugais, mathématiques et portugais, 1 044 inscriptions). Les modèles publiés utilisent souvent les notes de période et annoncent des scores presque parfaits.
+
+#### B. Démarche : Audit, Trois Étapes & Validation Groupée
+1. **Audit (`student_loader.py`)** : les **`53`** notes finales à 0 ont toutes 0 absence et 33 avaient une note de période 2 positive : ce sont des examens non passés. **`744`** inscriptions appartiennent à **`366`** élèves présents dans les deux matières.
+2. **Trois étapes (`student_features.py`)** : à l'inscription (profil seul), après la période 1 (+ G1 et absences), après la période 2 (+ G1, G2 et absences).
+3. **Modèles (`failure_models.py`)** : régression logistique et LightGBM, validation stratifiée sur les lignes ou groupée par élève, 5 répétitions.
+4. **Capacité (`failure_evaluation.py`)** : part des futurs échecs atteinte en accompagnant les x % d'élèves les plus à risque.
+
+#### C. Résultats Métriques Clés
+- **AUC groupée** : **`0.77`** à l'inscription, **`0.93`** après la période 1, **`0.96`** après la période 2 ; logistique et LightGBM à égalité.
+- **Fuite entre matières** : faible ici (LightGBM `0.783` → `0.771`).
+- **Capacité 20 %** : **`45 %`** des futurs échecs atteints à l'inscription, **`66 %`** après la période 1.
+- **Facteurs à l'inscription** : les mathématiques, les échecs passés, le petit lycée MS, ne pas viser le supérieur, sortir souvent.
+
+<p align="center">
+  <img src="images/stdpf_auc_by_stage.png" alt="STDPF AUC by Stage" width="75%" /><br/>
+  <sub><b>Figure 1. AUC par Étape.</b> Ce que l'établissement sait décide du moment où il peut alerter.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Les notes de période font tout le travail** : un score « avec G1 et G2 » décrit un détecteur tardif, pas une alerte précoce.
+> 2. **Une note de 0 n'est pas une note** : c'est un examen manqué, à traiter comme un résultat à part.
+> 3. **La période 1 est le bon moment** : deux tiers des futurs échecs repérés avec un budget de 20 %, et deux tiers de l'année devant soi.
+
+<p align="center">
+  <img src="images/stdpf_recall_at_capacity.png" alt="STDPF Recall at Capacity" width="75%" /><br/>
+  <sub><b>Figure 2. Rappel à Capacité Limitée.</b> Part des futurs échecs atteinte selon le budget d'accompagnement.</sub>
+</p>
+
+---
+
 ## Synthèse Comparative des Enseignements & Conclusions Déclaratives
 
 Le tableau suivant récapitule les enseignements empiriques fondamentaux dégagés par chaque système :
@@ -1526,6 +1691,10 @@ Le tableau suivant récapitule les enseignements empiriques fondamentaux dégag�
 | **BKMTL** | Marketing Bancaire | 41 176 appels (UCI Bank Marketing 2008-2010) | Logistique vs LightGBM, CV mélangée vs réestimation mensuelle | **AUC 0.95 avec fuite → 0.74 en temps réel** | La durée d'appel et le mélange des mois gonflent les scores ; le modèle honnête rapporte moins (160 782 €) qu'appeler tout le monde (166 536 €) quand la conversion est forte. |
 | **HPAVM** | Immobilier & Crédit Hypothécaire | 21 612 ventes (King County 2014-2015) | Hédonique, ventes comparables, 2 LightGBM + intervalles conformes | **7.9 % → 10.3 % MdAPE · LTV > 90 % : 12.7 % → 3.0 %** | Le code postal en catégorie échoue hors des zones vues (+24.7 % de biais) ; prêter sur la borne basse conforme divise par quatre les prêts à LTV réelle excessive. |
 | **APSAT** | Expérience Client Aérienne | 103 905 réponses → 103 893 nettoyées | Logistique vs LightGBM, 3 jeux de variables, leviers par segment | **AUC 0.996 avec notes · 0.868 sans questionnaire** | Une ligne piégée met toutes les corrélations à 1.00 ; 38 % des passagers ont une réponse quasi fixée par le segment et la note wifi, signe d'un jeu probablement synthétique. |
+| **BKSHR** | Mobilité Urbaine | 17 379 heures (Capital Bikeshare 2011-2012) | Naïf saisonnier, GLM de Poisson, LightGBM Poisson | **RMSLE 0.346 en réestimation mensuelle** | Le K-fold mélangé sous-estime l'erreur de 15 % ; séparer abonnés et occasionnels améliore la prévision, le froid retire 3/4 des occasionnels mais 1/4 des abonnés. |
+| **WNQLT** | Agroalimentaire / Qualité | 6 497 vins (5 320 distincts) | Ridge arrondie, logit ordinal, LightGBM | **Kappa 0.548 groupé · 0.628 mélangé** | Un tiers des lignes sont des copies exactes ; seul LightGBM en profite (0.79 contre 0.55 sur les copies) et un modèle entraîné sur le blanc ne note pas le rouge (0.18). |
+| **AQPMB** | Environnement / Qualité de l'Air | 43 824 heures (Ambassade US Pékin 2010-2014) | Persistance, climatologie, ridge, LightGBM | **Gain -1 % / 6 % / 11 % sur la persistance à 1 / 6 / 24 h** | Sans prévision météo, PM2.5 reste quasi imprévisible à 24 h (AUC d'alerte 0.68) ; le vent du nord fait tomber la médiane de 97 à 15 µg/m³. |
+| **STDPF** | Éducation / Alerte Précoce | 1 044 inscriptions (662 élèves, 2 matières) | Logistique vs LightGBM par étape, CV groupée par élève | **AUC 0.77 → 0.93 → 0.96** | Les notes de période font tout le travail ; à l'inscription, tutorer 20 % des élèves n'atteint que 45 % des futurs échecs, contre 66 % après la période 1. |
 
 ---
 
@@ -1544,7 +1713,7 @@ L'orchestration des dépôts satellites et la cohérence de livraison entre le h
 
 ## Clonage & Reproduction Intégrale
 
-Pour cloner l'ensemble du hub et l'intégralité de ses 36 sous-modules en une seule commande :
+Pour cloner l'ensemble du hub et l'intégralité de ses 40 sous-modules en une seule commande :
 
 ```bash
 git clone --recurse-submodules https://github.com/elm-as/DataScience.git
@@ -1573,7 +1742,7 @@ Consultez **[`ELMAS.md`](./ELMAS.md)** pour le manifeste complet des règles de 
 |---|---|
 | **Auteur** | Elmas Tresor Oulobo, ElmasCore Research & Engineering |
 | **GitHub** | [@elm-as](https://github.com/elm-as) |
-| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 36 systèmes sous forme de sous-modules Git |
+| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 40 systèmes sous forme de sous-modules Git |
 | **Sous-dépôts** | `https://github.com/elm-as/<CODE>` (ex. [`elm-as/HPAVM`](https://github.com/elm-as/HPAVM), [`elm-as/RCPRB`](https://github.com/elm-as/RCPRB)) |
 
 Questions, retours ou propositions de collaboration : ouvrez une *issue* sur le dépôt parent [`elm-as/DataScience`](https://github.com/elm-as/DataScience/issues) ou sur le sous-dépôt concerné.

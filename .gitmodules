@@ -106,3 +106,15 @@
 [submodule "APSAT"]
 	path = APSAT
 	url = https://github.com/elm-as/APSAT.git
+[submodule "BKSHR"]
+	path = BKSHR
+	url = https://github.com/elm-as/BKSHR.git
+[submodule "WNQLT"]
+	path = WNQLT
+	url = https://github.com/elm-as/WNQLT.git
+[submodule "AQPMB"]
+	path = AQPMB
+	url = https://github.com/elm-as/AQPMB.git
+[submodule "STDPF"]
+	path = STDPF
+	url = https://github.com/elm-as/STDPF.git
