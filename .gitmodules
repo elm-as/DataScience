@@ -118,3 +118,15 @@
 [submodule "STDPF"]
 	path = STDPF
 	url = https://github.com/elm-as/STDPF.git
+[submodule "CNCST"]
+	path = CNCST
+	url = https://github.com/elm-as/CNCST.git
+[submodule "OSPIN"]
+	path = OSPIN
+	url = https://github.com/elm-as/OSPIN.git
+[submodule "ADLTF"]
+	path = ADLTF
+	url = https://github.com/elm-as/ADLTF.git
+[submodule "ENAPL"]
+	path = ENAPL
+	url = https://github.com/elm-as/ENAPL.git

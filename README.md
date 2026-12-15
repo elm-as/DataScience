@@ -6,15 +6,15 @@
 <br/>
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git Submodules](https://img.shields.io/badge/Git-40%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
+![Git Submodules](https://img.shields.io/badge/Git-44%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
 ![Architectural Charter](https://img.shields.io/badge/Architecture-ElmasCore%20Charter-blue?style=flat-square)
-![Status](https://img.shields.io/badge/Status-40%20Active%20Systems-6366F1?style=flat-square)
+![Status](https://img.shields.io/badge/Status-44%20Active%20Systems-6366F1?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)
 
 <br/>
 
 **"From Data to Systems"**  
-Le hub d'orchestration souverain regroupant **quarante systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, prévision macroéconomique de l'inflation, valeur client e-commerce, provisionnement IARD (Schedule P), prime de risque actions, probabilités de récession, télémarketing bancaire, évaluation immobilière automatisée, satisfaction client aérienne, épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
+Le hub d'orchestration souverain regroupant **quarante-quatre systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, prévision macroéconomique de l'inflation, valeur client e-commerce, provisionnement IARD (Schedule P), prime de risque actions, probabilités de récession, télémarketing bancaire, évaluation immobilière automatisée, satisfaction client aérienne, épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
 
 </div>
 
@@ -22,7 +22,7 @@ Le hub d'orchestration souverain regroupant **quarante systèmes** de data scien
 
 <table align="center">
 <tr>
-<td align="center"><h2>40</h2><sub>systèmes souverains</sub></td>
+<td align="center"><h2>44</h2><sub>systèmes souverains</sub></td>
 <td align="center"><h2>38,000,000+</h2><sub>observations auditées</sub></td>
 <td align="center"><h2>0.95331</h2><sub>PCCF Public (#26 Top 2.0%)</sub></td>
 <td align="center"><h2>0.8309</h2><sub>BNBOR LambdaRank MAP@7</sub></td>
@@ -43,6 +43,10 @@ Le hub d'orchestration souverain regroupant **quarante systèmes** de data scien
 <td align="center"><h2>0.792 → 0.555</h2><sub>WNQLT kappa sur vins dupliqués, mélangé vs groupé</sub></td>
 <td align="center"><h2>11%</h2><sub>AQPMB gain sur la persistance à 24 h</sub></td>
 <td align="center"><h2>0.77 → 0.93</h2><sub>STDPF AUC à l'inscription vs après la période 1</sub></td>
+<td align="center"><h2>4.10 → 5.16</h2><sub>CNCST RMSE (MPa) mélangé vs groupé par formulation</sub></td>
+<td align="center"><h2>0.91 → 0.68</h2><sub>OSPIN AUC cadre habituel vs sans fuite ni mélange des mois</sub></td>
+<td align="center"><h2>0.93</h2><sub>ADLTF AUC du sexe prédit par les autres colonnes</sub></td>
+<td align="center"><h2>+40% → -34%</h2><sub>ENAPL gain capteurs seuls, aléatoire vs chronologique</sub></td>
 </tr>
 </table>
 
@@ -93,6 +97,10 @@ Le hub d'orchestration souverain regroupant **quarante systèmes** de data scien
    - [38. WNQLT - Wine Quality: Duplicate Audit, Ordinal Grade Models and Colour Transfer (6 497 Wines)](#38-wnqlt---wine-quality-duplicate-audit-ordinal-grade-models-and-colour-transfer-6-497-wines)
    - [39. AQPMB - Beijing PM2.5: Gap Audit, 1-24 h Forecasts, Exceedance Alerts and Wind Cleaning (43 824 Hours)](#39-aqpmb---beijing-pm25-gap-audit-1-24-h-forecasts-exceedance-alerts-and-wind-cleaning-43-824-hours)
    - [40. STDPF - Student Performance: Zero-Grade Audit, Staged Early Warning and Tutoring Capacity (1 044 Enrolments)](#40-stdpf---student-performance-zero-grade-audit-staged-early-warning-and-tutoring-capacity-1-044-enrolments)
+   - [41. CNCST - Concrete Strength: Mix-Grouped Validation, Monotone Gradient Boosting and Age Extrapolation (1 030 Specimens)](#41-cncst---concrete-strength-mix-grouped-validation-monotone-gradient-boosting-and-age-extrapolation-1-030-specimens)
+   - [42. OSPIN - Online Shoppers: Page-Value Leakage, Holiday Shift and Buyer Targeting (12 330 Sessions)](#42-ospin---online-shoppers-page-value-leakage-holiday-shift-and-buyer-targeting-12-330-sessions)
+   - [43. ADLTF - Adult Income: Fairness Audit, Blind Features, Proxies and Threshold Policies (48 842 Records)](#43-adltf---adult-income-fairness-audit-blind-features-proxies-and-threshold-policies-48-842-records)
+   - [44. ENAPL - Appliance Energy: Random vs Forward Split, a Built-In Random Feature and Skill over Persistence (19 735 Readings)](#44-enapl---appliance-energy-random-vs-forward-split-a-built-in-random-feature-and-skill-over-persistence-19-735-readings)
 4. [Synthèse Comparative des Enseignements & Conclusions Déclaratives](#synthèse-comparative-des-enseignements--conclusions-déclaratives)
 5. [Protocole de Gouvernance & Synchronisation Multi-Dépôts](#protocole-de-gouvernance--synchronisation-multi-dépôts)
 6. [Clonage & Reproduction Intégrale](#clonage--reproduction-intégrale)
@@ -158,6 +166,10 @@ flowchart TD
     ROOT --> SUB38["WNQLT (elm-as/WNQLT)"]
     ROOT --> SUB39["AQPMB (elm-as/AQPMB)"]
     ROOT --> SUB40["STDPF (elm-as/STDPF)"]
+    ROOT --> SUB41["CNCST (elm-as/CNCST)"]
+    ROOT --> SUB42["OSPIN (elm-as/OSPIN)"]
+    ROOT --> SUB43["ADLTF (elm-as/ADLTF)"]
+    ROOT --> SUB44["ENAPL (elm-as/ENAPL)"]
 
     SUB1 --> P_SRC["src/ Domain Architecture"]
     SUB1 --> P_SUB["submissions/ Nelder-Mead Rank-Logit Blend"]
@@ -209,6 +221,10 @@ flowchart TD
     SUB38 --> WQ_SRC["src/ Duplicate Groups, Ridge/Ordinal Logit/LightGBM, Shuffled vs Grouped K-Fold & Colour Transfer"]
     SUB39 --> AQ_SRC["src/ Gap Audit, Issue-Time Features, Persistence/Climatology/Ridge/LightGBM 1-24 h & Exceedance Alerts"]
     SUB40 --> SP_SRC["src/ Zero-Grade Audit, Cross-Subject Student Groups, Staged Logit/LightGBM & Tutoring Capacity"]
+    SUB41 --> CN_SRC["src/ Mix Audit, Engineering Ratios, Abrams/Ridge/LightGBM/Monotone LightGBM, Grouped K-Fold & Late-Age Holdout"]
+    SUB42 --> OS_SRC["src/ Page-Value Leakage Audit, Logit/LightGBM, Shuffled vs Feb-Oct to Nov-Dec Split & Buyer Capture"]
+    SUB43 --> AD_SRC["src/ Census Audit, Blind Variants, Sex Proxy Model, Group Rates, Calibration & Equal-Opportunity Thresholds"]
+    SUB44 --> EN_SRC["src/ Time-Grid Audit, Persistence/Naive/LightGBM, Random vs Forward Split & Random-Column Importance"]
 
     style ROOT fill:#EEF2FF,stroke:#6366F1,color:#1e1b4b
     style SUB1 fill:#ECFDF5,stroke:#10B981,color:#064e3b
@@ -251,6 +267,10 @@ flowchart TD
     style SUB38 fill:#FEF2F2,stroke:#991B1B,color:#7f1d1d
     style SUB39 fill:#F5F3FF,stroke:#7C3AED,color:#4c1d95
     style SUB40 fill:#ECFDF5,stroke:#0F766E,color:#134e4a
+    style SUB41 fill:#F1F5F9,stroke:#334155,color:#0f172a
+    style SUB42 fill:#F5F3FF,stroke:#6D28D9,color:#4c1d95
+    style SUB43 fill:#FFF7ED,stroke:#C2410C,color:#7c2d12
+    style SUB44 fill:#F0FDF4,stroke:#15803D,color:#14532d
 ```
 
 ---
@@ -1649,6 +1669,150 @@ Quels élèves vont échouer, et à quel moment l'établissement peut-il le savo
 
 ---
 
+### 41. [CNCST - Concrete Strength: Mix-Grouped Validation, Monotone Gradient Boosting and Age Extrapolation (1 030 Specimens)](https://github.com/elm-as/CNCST)
+> **Dépôt officiel** : [`elm-as/CNCST`](https://github.com/elm-as/CNCST) &bull; **Cible** : `Résistance à la Compression (MPa) d'une Formulation Jamais Vue`
+
+#### A. Problématique Génie Civil
+Un laboratoire veut estimer la résistance d'une nouvelle formulation de béton avant de couler les éprouvettes. Données : UCI Concrete Compressive Strength (Yeh, 1998), 1 030 éprouvettes décrites par sept dosages (kg/m³), l'âge au test (1 à 365 jours) et la résistance mesurée.
+
+#### B. Démarche : Audit des Formulations, Quatre Modèles & Deux Protocoles
+1. **Audit (`concrete_loader.py`)** : les 1 030 lignes ne viennent que de **`428`** formulations ; **`784`** éprouvettes partagent leur formulation avec une autre ligne, **`182`** formulations sont testées à plusieurs âges.
+2. **Variables d'ingénieur (`mix_features.py`)** : rapports eau/ciment et eau/liant, liant total, log de l'âge.
+3. **Modèles (`strength_models.py`)** : loi d'Abrams, ridge, LightGBM et LightGBM monotone (plus de ciment et plus d'âge ne peuvent pas affaiblir le béton, plus d'eau ne peut pas le renforcer).
+4. **Protocoles** : K-fold mélangé sur les éprouvettes contre K-fold groupé par formulation (5 × 5) ; apprentissage jusqu'à 28 jours et test à 56-365 jours.
+
+#### C. Résultats Métriques Clés
+- **RMSE LightGBM** : **`4.10`** MPa en K-fold mélangé, **`5.16`** MPa sur des formulations inédites (R² **`0.90`**) ; la ridge ne bouge que de 0.1 MPa.
+- **Monotonie** : le modèle libre fait baisser la résistance avec l'âge à 4 endroits de la courbe ; le modèle contraint jamais, pour **0.16 MPa** de RMSE.
+- **Extrapolation en âge** : biais de **`-13`** MPa pour les arbres, **`+27`** MPa pour la loi d'Abrams.
+
+<p align="center">
+  <img src="images/cncst_rmse_by_protocol.png" alt="CNCST RMSE by Protocol" width="80%" /><br/>
+  <sub><b>Figure 1. Écart de Validation.</b> RMSE par modèle, K-fold mélangé vs groupé par formulation.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Grouper par formulation** : le K-fold mélangé laisse LightGBM reconnaître des recettes déjà vues et flatte son erreur de 26 %.
+> 2. **Imposer la physique coûte presque rien** : la contrainte monotone supprime les incohérences d'âge.
+> 3. **Garder les essais tardifs** : aucun modèle entraîné sur 28 jours ne prédit correctement la résistance à 90 jours.
+
+<p align="center">
+  <img src="images/cncst_late_age_error.png" alt="CNCST Late Age Error" width="80%" /><br/>
+  <sub><b>Figure 2. Extrapolation en Âge.</b> RMSE et biais à 56-365 jours pour des modèles appris jusqu'à 28 jours.</sub>
+</p>
+
+---
+
+### 42. [OSPIN - Online Shoppers: Page-Value Leakage, Holiday Shift and Buyer Targeting (12 330 Sessions)](https://github.com/elm-as/OSPIN)
+> **Dépôt officiel** : [`elm-as/OSPIN`](https://github.com/elm-as/OSPIN) &bull; **Cible** : `Achat dans la Session, Prédit sans Information Postérieure`
+
+#### A. Problématique E-Commerce
+Une boutique en ligne veut repérer les visiteurs prêts à acheter. Données : UCI Online Shoppers Purchasing Intention (Sakar et al., 2019), 12 330 sessions sur dix mois, 15.5 % d'achats.
+
+#### B. Démarche : Audit de Fuite, Deux Jeux de Variables & Deux Protocoles
+1. **Audit (`session_loader.py`)** : `PageValues` (Google Analytics) est calculée à partir des transactions réalisées ; le taux d'achat passe de **`3.9 %`** quand elle vaut 0 à **`56.3 %`** quand elle est positive.
+2. **Variables (`session_features.py`)** : avec et sans `PageValues` ; le mois n'est jamais une variable.
+3. **Modèles (`purchase_models.py`)** : régression logistique et LightGBM.
+4. **Protocoles** : K-fold stratifié sur tous les mois contre apprentissage de février à octobre et test sur novembre-décembre.
+
+#### C. Résultats Métriques Clés
+- **AUC LightGBM** : **`0.912`** dans le cadre habituel, **`0.759`** sans `PageValues`, **`0.683`** sans `PageValues` et testé sur les fêtes.
+- **Ciblage** : les 10 % de sessions les mieux notées contiennent **`18 %`** des acheteurs des fêtes (**`37 %`** avec `PageValues`).
+- **Saisonnalité** : en novembre, **`25.4 %`** des sessions achètent, le modèle en attend **`13.7 %`**.
+
+<p align="center">
+  <img src="images/ospin_auc_by_setting.png" alt="OSPIN AUC by Setting" width="82%" /><br/>
+  <sub><b>Figure 1. D'où Vient le Score.</b> AUC selon le jeu de variables et le protocole.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **`PageValues` fait l'essentiel du score publié** : elle est construite à partir de l'achat lui-même.
+> 2. **Les fêtes sont un autre marché** : un modèle qui n'a jamais vu novembre sous-estime ses acheteurs de moitié.
+> 3. **Un outil de tri modeste** : utile pour prioriser, à recalibrer avec des données récentes avant le pic.
+
+<p align="center">
+  <img src="images/ospin_monthly_calibration.png" alt="OSPIN Monthly Calibration" width="80%" /><br/>
+  <sub><b>Figure 2. Calibration Mensuelle.</b> Taux d'achat observé et prédit par mois.</sub>
+</p>
+
+---
+
+### 43. [ADLTF - Adult Income: Fairness Audit, Blind Features, Proxies and Threshold Policies (48 842 Records)](https://github.com/elm-as/ADLTF)
+> **Dépôt officiel** : [`elm-as/ADLTF`](https://github.com/elm-as/ADLTF) &bull; **Cible** : `Revenu > 50K $, Taux par Sexe et par Origine`
+
+#### A. Problématique Équité Algorithmique
+Un modèle de revenu sert de filtre. Traite-t-il les femmes et les hommes de la même façon, et suffit-il de supprimer la colonne « sexe » ? Données : UCI Adult (recensement américain de 1994), 32 561 personnes en apprentissage et 16 281 en test.
+
+#### B. Démarche : Variantes « Aveugles », Proxys & Seuils
+1. **Audit (`census_loader.py`)** : 30.4 % des hommes contre 10.9 % des femmes au-dessus de 50K ; `relationship` (« Husband »/« Wife ») code le sexe à **100 %**.
+2. **Variantes (`census_features.py`)** : toutes les variables, sans le sexe, sans le sexe ni ses proxys (relationship, statut marital).
+3. **Modèles (`income_models.py`)** : logistique et LightGBM sur le test officiel, plus un modèle qui prédit le sexe à partir des autres colonnes.
+4. **Évaluation (`fairness_evaluation.py`)** : taux de sélection, TPR, FPR, précision et calibration par groupe ; seuil unique contre seuils par sexe à TPR égal.
+
+#### C. Résultats Métriques Clés
+- **Proxy** : les autres colonnes prédisent le sexe avec une AUC de **`0.93`** ; retirer le sexe laisse l'AUC à **`0.927`**.
+- **Sans les proxys** : AUC **`0.886`**, et seuls **`59 %`** des femmes sélectionnées dépassent vraiment 50K (contre 81 % des hommes).
+- **Seuils** : TPR femmes **`0.61`** contre hommes **`0.67`** au seuil unique ; égalisés à **`0.66`** sans perte d'exactitude mesurable.
+
+<p align="center">
+  <img src="images/adltf_rates_by_sex.png" alt="ADLTF Rates by Sex" width="80%" /><br/>
+  <sub><b>Figure 1. Ratios Femmes / Hommes.</b> Sélection, TPR et FPR selon la variante.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **L'aveuglement est cosmétique** : l'information sur le sexe reste dans les autres colonnes.
+> 2. **Supprimer les proxys fait du tort** : le modèle perd en exactitude et surestime les femmes.
+> 3. **L'équité se règle au seuil, en clair** : un seuil par sexe égalise les chances de détection à coût quasi nul.
+
+<p align="center">
+  <img src="images/adltf_threshold_policies.png" alt="ADLTF Threshold Policies" width="80%" /><br/>
+  <sub><b>Figure 2. Politiques de Seuil.</b> TPR, sélection et exactitude, seuil unique vs seuils par sexe.</sub>
+</p>
+
+---
+
+### 44. [ENAPL - Appliance Energy: Random vs Forward Split, a Built-In Random Feature and Skill over Persistence (19 735 Readings)](https://github.com/elm-as/ENAPL)
+> **Dépôt officiel** : [`elm-as/ENAPL`](https://github.com/elm-as/ENAPL) &bull; **Cible** : `Consommation des Appareils à 10 min et 1 h`
+
+#### A. Problématique Énergie
+Les capteurs de température et d'humidité d'une maison peuvent-ils prévoir la consommation de ses appareils ? Données : UCI Appliances Energy Prediction (Candanedo et al., 2017), une maison belge relevée toutes les 10 minutes pendant 137 jours, avec deux colonnes aléatoires ajoutées par les auteurs.
+
+#### B. Démarche : Persistance, Découpage dans le Temps & Colonne Aléatoire
+1. **Audit (`energy_loader.py`)** : grille de 10 min sans trou ; `rv1` = `rv2` sur 100 % des lignes ; **`37 %`** de l'énergie tient dans 10 % des relevés.
+2. **Prévisions (`load_models.py`)** : persistance, même heure la veille, LightGBM capteurs seuls (configuration publiée), LightGBM historique + calendrier + capteurs.
+3. **Protocoles** : découpage aléatoire 75/25 contre découpage chronologique (25 % finaux en test).
+4. **Contrôle** : importance par permutation, colonne aléatoire comprise.
+
+#### C. Résultats Métriques Clés
+- **Capteurs seuls à 1 h** : **`+40 %`** sur la persistance en découpage aléatoire, **`-34 %`** en découpage chronologique.
+- **Historique de charge** : seul modèle utile dans le temps, **`+7 %`** à 10 min et **`+17 %`** à 1 h.
+- **Colonne aléatoire** : classée **dernière sur 27** ; l'information des capteurs est réelle mais locale dans le temps.
+
+<p align="center">
+  <img src="images/enapl_mae_by_protocol.png" alt="ENAPL MAE by Protocol" width="80%" /><br/>
+  <sub><b>Figure 1. Aléatoire vs Chronologique.</b> MAE à 1 h par modèle et par protocole.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Un découpage aléatoire mesure de l'interpolation** : les capteurs datent la mesure, ils ne prévoient pas.
+> 2. **Toujours se comparer à la persistance** : sinon un modèle pire que « rien ne change » semble bon.
+> 3. **Les pics restent imprévisibles** : les démarrages d'appareils font l'essentiel de l'erreur.
+
+<p align="center">
+  <img src="images/enapl_forecast_trace.png" alt="ENAPL Forecast Trace" width="85%" /><br/>
+  <sub><b>Figure 2. Trois Jours de Prévision.</b> Charge observée et prévisions à 1 h, découpage chronologique.</sub>
+</p>
+
+---
+
 ## Synthèse Comparative des Enseignements & Conclusions Déclaratives
 
 Le tableau suivant récapitule les enseignements empiriques fondamentaux dégagés par chaque système :
@@ -1695,6 +1859,10 @@ Le tableau suivant récapitule les enseignements empiriques fondamentaux dégag�
 | **WNQLT** | Agroalimentaire / Qualité | 6 497 vins (5 320 distincts) | Ridge arrondie, logit ordinal, LightGBM | **Kappa 0.548 groupé · 0.628 mélangé** | Un tiers des lignes sont des copies exactes ; seul LightGBM en profite (0.79 contre 0.55 sur les copies) et un modèle entraîné sur le blanc ne note pas le rouge (0.18). |
 | **AQPMB** | Environnement / Qualité de l'Air | 43 824 heures (Ambassade US Pékin 2010-2014) | Persistance, climatologie, ridge, LightGBM | **Gain -1 % / 6 % / 11 % sur la persistance à 1 / 6 / 24 h** | Sans prévision météo, PM2.5 reste quasi imprévisible à 24 h (AUC d'alerte 0.68) ; le vent du nord fait tomber la médiane de 97 à 15 µg/m³. |
 | **STDPF** | Éducation / Alerte Précoce | 1 044 inscriptions (662 élèves, 2 matières) | Logistique vs LightGBM par étape, CV groupée par élève | **AUC 0.77 → 0.93 → 0.96** | Les notes de période font tout le travail ; à l'inscription, tutorer 20 % des élèves n'atteint que 45 % des futurs échecs, contre 66 % après la période 1. |
+| **CNCST** | Génie Civil / Matériaux | 1 030 éprouvettes (428 formulations) | Loi d'Abrams, ridge, LightGBM, LightGBM monotone | **RMSE 5.16 MPa · R² 0.90 sur formulations inédites** | Le K-fold mélangé flatte LightGBM de 26 % ; la contrainte monotone supprime les incohérences d'âge, mais aucun modèle n'extrapole à 90 jours (biais -13 MPa). |
+| **OSPIN** | E-Commerce / Conversion | 12 330 sessions (10 mois) | Logistique vs LightGBM, avec/sans PageValues | **AUC 0.912 → 0.683** | `PageValues` vient des achats eux-mêmes ; sans elle et testé sur les fêtes, le modèle capte 18 % des acheteurs dans son top 10 % et sous-estime novembre de moitié. |
+| **ADLTF** | Équité Algorithmique | 48 842 personnes (recensement 1994) | Logistique vs LightGBM, 3 variantes, seuils par sexe | **AUC 0.927 · proxy du sexe 0.93** | Retirer le sexe ne change rien, retirer ses proxys dérègle la calibration des femmes ; un seuil par sexe égalise le TPR (0.66) sans perte d'exactitude. |
+| **ENAPL** | Énergie / Bâtiment | 19 735 relevés de 10 min (137 jours) | Persistance, veille, LightGBM capteurs vs historique | **+17 % sur la persistance à 1 h (chronologique)** | Les capteurs seuls passent de +40 % à -34 % quand on teste dans le futur ; la colonne aléatoire finit dernière, seul l'historique de charge prévoit. |
 
 ---
 
@@ -1713,7 +1881,7 @@ L'orchestration des dépôts satellites et la cohérence de livraison entre le h
 
 ## Clonage & Reproduction Intégrale
 
-Pour cloner l'ensemble du hub et l'intégralité de ses 40 sous-modules en une seule commande :
+Pour cloner l'ensemble du hub et l'intégralité de ses 44 sous-modules en une seule commande :
 
 ```bash
 git clone --recurse-submodules https://github.com/elm-as/DataScience.git
@@ -1742,7 +1910,7 @@ Consultez **[`ELMAS.md`](./ELMAS.md)** pour le manifeste complet des règles de 
 |---|---|
 | **Auteur** | Elmas Tresor Oulobo, ElmasCore Research & Engineering |
 | **GitHub** | [@elm-as](https://github.com/elm-as) |
-| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 40 systèmes sous forme de sous-modules Git |
+| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 44 systèmes sous forme de sous-modules Git |
 | **Sous-dépôts** | `https://github.com/elm-as/<CODE>` (ex. [`elm-as/HPAVM`](https://github.com/elm-as/HPAVM), [`elm-as/RCPRB`](https://github.com/elm-as/RCPRB)) |
 
 Questions, retours ou propositions de collaboration : ouvrez une *issue* sur le dépôt parent [`elm-as/DataScience`](https://github.com/elm-as/DataScience/issues) ou sur le sous-dépôt concerné.
