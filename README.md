@@ -6,15 +6,15 @@
 <br/>
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git Submodules](https://img.shields.io/badge/Git-44%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
+![Git Submodules](https://img.shields.io/badge/Git-47%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
 ![Architectural Charter](https://img.shields.io/badge/Architecture-ElmasCore%20Charter-blue?style=flat-square)
-![Status](https://img.shields.io/badge/Status-44%20Active%20Systems-6366F1?style=flat-square)
+![Status](https://img.shields.io/badge/Status-47%20Active%20Systems-6366F1?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)
 
 <br/>
 
 **"From Data to Systems"**  
-Le hub d'orchestration souverain regroupant **quarante-quatre systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, prévision macroéconomique de l'inflation, valeur client e-commerce, provisionnement IARD (Schedule P), prime de risque actions, probabilités de récession, télémarketing bancaire, évaluation immobilière automatisée, satisfaction client aérienne, épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
+Le hub d'orchestration souverain regroupant **quarante-sept systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, prévision macroéconomique de l'inflation, valeur client e-commerce, provisionnement IARD (Schedule P), prime de risque actions, probabilités de récession, télémarketing bancaire, évaluation immobilière automatisée, satisfaction client aérienne, épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
 
 </div>
 
@@ -22,7 +22,7 @@ Le hub d'orchestration souverain regroupant **quarante-quatre systèmes** de dat
 
 <table align="center">
 <tr>
-<td align="center"><h2>44</h2><sub>systèmes souverains</sub></td>
+<td align="center"><h2>47</h2><sub>systèmes souverains</sub></td>
 <td align="center"><h2>38,000,000+</h2><sub>observations auditées</sub></td>
 <td align="center"><h2>0.95331</h2><sub>PCCF Public (#26 Top 2.0%)</sub></td>
 <td align="center"><h2>0.8309</h2><sub>BNBOR LambdaRank MAP@7</sub></td>
@@ -47,6 +47,9 @@ Le hub d'orchestration souverain regroupant **quarante-quatre systèmes** de dat
 <td align="center"><h2>0.91 → 0.68</h2><sub>OSPIN AUC cadre habituel vs sans fuite ni mélange des mois</sub></td>
 <td align="center"><h2>0.93</h2><sub>ADLTF AUC du sexe prédit par les autres colonnes</sub></td>
 <td align="center"><h2>+40% → -34%</h2><sub>ENAPL gain capteurs seuls, aléatoire vs chronologique</sub></td>
+<td align="center"><h2>0.95 → 0.72</h2><sub>TLMKT AUC avec durée d'appel vs avant l'appel et dans le futur</sub></td>
+<td align="center"><h2>0.89 → -0.57</h2><sub>PKTLM R² enregistrements mélangés vs patients inédits</sub></td>
+<td align="center"><h2>98.7% → 29.9%</h2><sub>OCCDT LightGBM sans lumière, mélangé vs semaine suivante</sub></td>
 </tr>
 </table>
 
@@ -101,6 +104,9 @@ Le hub d'orchestration souverain regroupant **quarante-quatre systèmes** de dat
    - [42. OSPIN - Online Shoppers: Page-Value Leakage, Holiday Shift and Buyer Targeting (12 330 Sessions)](#42-ospin---online-shoppers-page-value-leakage-holiday-shift-and-buyer-targeting-12-330-sessions)
    - [43. ADLTF - Adult Income: Fairness Audit, Blind Features, Proxies and Threshold Policies (48 842 Records)](#43-adltf---adult-income-fairness-audit-blind-features-proxies-and-threshold-policies-48-842-records)
    - [44. ENAPL - Appliance Energy: Random vs Forward Split, a Built-In Random Feature and Skill over Persistence (19 735 Readings)](#44-enapl---appliance-energy-random-vs-forward-split-a-built-in-random-feature-and-skill-over-persistence-19-735-readings)
+   - [45. TLMKT - Bank Telemarketing: Call-Duration Leakage, the 2009 Market Shift and Who to Call Next (41 188 Calls)](#45-tlmkt---bank-telemarketing-call-duration-leakage-the-2009-market-shift-and-who-to-call-next-41-188-calls)
+   - [46. PKTLM - Parkinson's Telemonitoring: Patient Leakage, Unseen-Patient Error and Within-Patient Tracking (5 875 Recordings)](#46-pktlm---parkinsons-telemonitoring-patient-leakage-unseen-patient-error-and-within-patient-tracking-5-875-recordings)
+   - [47. OCCDT - Room Occupancy: the Light Sensor, Week-to-Week Drift and Why Shuffled Folds Lie (20 560 Minutes)](#47-occdt---room-occupancy-the-light-sensor-week-to-week-drift-and-why-shuffled-folds-lie-20-560-minutes)
 4. [Synthèse Comparative des Enseignements & Conclusions Déclaratives](#synthèse-comparative-des-enseignements--conclusions-déclaratives)
 5. [Protocole de Gouvernance & Synchronisation Multi-Dépôts](#protocole-de-gouvernance--synchronisation-multi-dépôts)
 6. [Clonage & Reproduction Intégrale](#clonage--reproduction-intégrale)
@@ -170,6 +176,9 @@ flowchart TD
     ROOT --> SUB42["OSPIN (elm-as/OSPIN)"]
     ROOT --> SUB43["ADLTF (elm-as/ADLTF)"]
     ROOT --> SUB44["ENAPL (elm-as/ENAPL)"]
+    ROOT --> SUB45["TLMKT (elm-as/TLMKT)"]
+    ROOT --> SUB46["PKTLM (elm-as/PKTLM)"]
+    ROOT --> SUB47["OCCDT (elm-as/OCCDT)"]
 
     SUB1 --> P_SRC["src/ Domain Architecture"]
     SUB1 --> P_SUB["submissions/ Nelder-Mead Rank-Logit Blend"]
@@ -225,6 +234,9 @@ flowchart TD
     SUB42 --> OS_SRC["src/ Page-Value Leakage Audit, Logit/LightGBM, Shuffled vs Feb-Oct to Nov-Dec Split & Buyer Capture"]
     SUB43 --> AD_SRC["src/ Census Audit, Blind Variants, Sex Proxy Model, Group Rates, Calibration & Equal-Opportunity Thresholds"]
     SUB44 --> EN_SRC["src/ Time-Grid Audit, Persistence/Naive/LightGBM, Random vs Forward Split & Random-Column Importance"]
+    SUB45 --> TM_SRC["src/ Call-Duration Audit, Three Feature Sets, Logit/LightGBM, Stratified vs Forward Split & Subscriber Capture"]
+    SUB46 --> PK_SRC["src/ Patient Variance Audit, Mean/Ridge/LightGBM, Recording vs Patient-Grouped K-Fold & Within-Patient Tracking"]
+    SUB47 --> OC_SRC["src/ Light-Rule Audit, Sensor Ablation, Logit/LightGBM, Shuffled vs Official Test Weeks & Sensor Drift"]
 
     style ROOT fill:#EEF2FF,stroke:#6366F1,color:#1e1b4b
     style SUB1 fill:#ECFDF5,stroke:#10B981,color:#064e3b
@@ -271,6 +283,9 @@ flowchart TD
     style SUB42 fill:#F5F3FF,stroke:#6D28D9,color:#4c1d95
     style SUB43 fill:#FFF7ED,stroke:#C2410C,color:#7c2d12
     style SUB44 fill:#F0FDF4,stroke:#15803D,color:#14532d
+    style SUB45 fill:#EFF6FF,stroke:#1D4ED8,color:#1e3a8a
+    style SUB46 fill:#FFF1F2,stroke:#BE123C,color:#881337
+    style SUB47 fill:#FFFBEB,stroke:#D97706,color:#78350f
 ```
 
 ---
@@ -1813,6 +1828,110 @@ Les capteurs de température et d'humidité d'une maison peuvent-ils prévoir la
 
 ---
 
+### 45. [TLMKT - Bank Telemarketing: Call-Duration Leakage, the 2009 Market Shift and Who to Call Next (41 188 Calls)](https://github.com/elm-as/TLMKT)
+> **Dépôt officiel** : [`elm-as/TLMKT`](https://github.com/elm-as/TLMKT) &bull; **Cible** : `Souscription d'un Dépôt à Terme, Prédite Avant l'Appel`
+
+#### A. Problématique Marketing Bancaire
+Une banque portugaise appelle ses clients pour placer un dépôt à terme. Qui appeler en priorité ? Données : UCI Bank Marketing (Moro et al., 2014), 41 188 appels de mai 2008 à novembre 2010, dans l'ordre chronologique, 11.3 % de souscriptions.
+
+#### B. Démarche : Fuite par la Durée, Rupture de 2009 & Deux Protocoles
+1. **Audit (`call_loader.py`)** : la durée d'appel n'est connue qu'après l'appel (médiane **`449`** s pour les souscripteurs contre **`164`** s) ; le taux de souscription passe de **`6.4 %`** à **`25.8 %`** entre les 75 % premiers et les 25 % derniers appels, quand l'Euribor s'effondre.
+2. **Variables (`call_features.py`)** : avec la durée, avant l'appel, avant l'appel sans indicateurs macro.
+3. **Modèles (`subscription_models.py`)** : logistique et LightGBM ; K-fold stratifié contre apprentissage sur le passé et test sur le dernier trimestre d'appels.
+
+#### C. Résultats Métriques Clés
+- **AUC LightGBM** : **`0.951`** dans le cadre habituel, **`0.800`** sans la durée, **`0.722`** sans la durée et testé dans le futur.
+- **Ciblage** : appeler les 20 % de clients les mieux notés touche **`41 %`** des souscripteurs du trimestre suivant, soit une souscription tous les **`1.9`** appels (3.9 au hasard).
+
+<p align="center">
+  <img src="images/tlmkt_auc_by_setting.png" alt="TLMKT AUC by Setting" width="85%" /><br/>
+  <sub><b>Figure 1. D'où Vient le Score.</b> AUC selon le jeu de variables et le protocole.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **La durée d'appel fait l'essentiel du score publié** : elle n'existe pas au moment de décider qui appeler.
+> 2. **Le marché de 2010 n'est pas celui de 2008** : il faut valider dans l'ordre du temps et réentraîner souvent.
+> 3. **Le modèle reste rentable** : il divise par deux le nombre d'appels par souscription.
+
+<p align="center">
+  <img src="images/tlmkt_rate_over_time.png" alt="TLMKT Rate over Time" width="80%" /><br/>
+  <sub><b>Figure 2. Rupture de 2009.</b> Taux de souscription par bloc de 1 000 appels.</sub>
+</p>
+
+---
+
+### 46. [PKTLM - Parkinson's Telemonitoring: Patient Leakage, Unseen-Patient Error and Within-Patient Tracking (5 875 Recordings)](https://github.com/elm-as/PKTLM)
+> **Dépôt officiel** : [`elm-as/PKTLM`](https://github.com/elm-as/PKTLM) &bull; **Cible** : `Score Moteur UPDRS à Partir de la Voix, pour un Patient Jamais Vu`
+
+#### A. Problématique Santé Connectée
+Un enregistrement de voix à domicile peut-il mesurer la sévérité de la maladie de Parkinson ? Données : UCI Parkinsons Telemonitoring (Tsanas et al., 2010), 5 875 enregistrements de 42 patients sur six mois.
+
+#### B. Démarche : Audit Patient, Deux Protocoles & Suivi Intra-Patient
+1. **Audit (`recording_loader.py`)** : **`92 %`** de la variance du score vient du niveau propre à chaque patient ; l'âge et le sexe identifient seuls la moitié des patients.
+2. **Modèles (`updrs_models.py`)** : moyenne d'apprentissage, ridge, LightGBM ; voix + âge + sexe ou voix seule.
+3. **Protocoles** : K-fold sur les enregistrements contre K-fold par patient ; corrélation des variations prédites et observées autour de la moyenne de chaque patient.
+
+#### C. Résultats Métriques Clés
+- **R² LightGBM** : **`0.89`** en mélangeant les enregistrements, **`-0.57`** sur des patients inédits.
+- **Voix seule, patient inédit** : MAE **`7.58`** contre **`7.20`** pour la simple moyenne.
+- **Suivi** : corrélation intra-patient médiane **`0.02`**.
+
+<p align="center">
+  <img src="images/pktlm_mae_by_setting.png" alt="PKTLM MAE by Setting" width="82%" /><br/>
+  <sub><b>Figure 1. Fuite par Patient.</b> MAE selon les variables et le protocole.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Le score « quasi parfait » est de la reconnaissance de patient** : le même patient est des deux côtés du découpage.
+> 2. **Pour un nouveau patient, la voix ne fait pas mieux que la moyenne.**
+> 3. **Une piste réaliste** : calibrer sur les visites cliniques de chaque patient avant de suivre son évolution.
+
+<p align="center">
+  <img src="images/pktlm_patient_predictions.png" alt="PKTLM Patient Predictions" width="60%" /><br/>
+  <sub><b>Figure 2. Patients Inédits.</b> Prédiction moyenne contre score moyen observé, par patient.</sub>
+</p>
+
+---
+
+### 47. [OCCDT - Room Occupancy: the Light Sensor, Week-to-Week Drift and Why Shuffled Folds Lie (20 560 Minutes)](https://github.com/elm-as/OCCDT)
+> **Dépôt officiel** : [`elm-as/OCCDT`](https://github.com/elm-as/OCCDT) &bull; **Cible** : `Présence dans un Bureau, Minute par Minute`
+
+#### A. Problématique Bâtiment Intelligent
+Détecter la présence dans un bureau pour piloter chauffage et éclairage. Données : UCI Occupancy Detection (Candanedo & Feldheim, 2016), un bureau relevé chaque minute en février 2015, en trois fichiers officiels : apprentissage (4-10 février), test avant (2-4) et test après (11-18).
+
+#### B. Démarche : Règle de Lumière, Ablation & Périodes Officielles
+1. **Audit (`room_loader.py`)** : un seul seuil « lumière > 300 lux » atteint **`97.1`** à **`98.6 %`** d'exactitude selon la période.
+2. **Modèles (`occupancy_models.py`)** : règle de lumière, logistique, LightGBM ; tous capteurs, sans lumière, CO2 et sa variation.
+3. **Protocoles** : K-fold mélangé dans la semaine d'apprentissage contre les deux périodes de test ; niveaux médians des capteurs par période.
+
+#### C. Résultats Métriques Clés
+- **Règle de lumière** : **`98.6 %`** sur la semaine suivante, autant que le meilleur modèle.
+- **LightGBM sans lumière** : **`98.7 %`** en K-fold mélangé, **`29.9 %`** la semaine suivante, pire que répondre toujours « vide » (79 %).
+- **Dérive** : CO2 médian de la pièce vide **`446`** ppm à l'apprentissage, **`588`** ppm la semaine suivante.
+
+<p align="center">
+  <img src="images/occdt_accuracy_by_period.png" alt="OCCDT Accuracy by Period" width="82%" /><br/>
+  <sub><b>Figure 1. Exactitude par Période.</b> LightGBM selon les capteurs, et règle de lumière.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Un seuil bat l'apprentissage automatique** quand un capteur dit presque tout.
+> 2. **Des minutes voisines sont presque identiques** : le K-fold mélangé mesure la mémoire, pas la détection.
+> 3. **Sans lumière, il faut des variables relatives** au niveau récent de la pièce et une validation sur des semaines inédites.
+
+<p align="center">
+  <img src="images/occdt_sensor_shift.png" alt="OCCDT Sensor Shift" width="85%" /><br/>
+  <sub><b>Figure 2. Dérive des Capteurs.</b> CO2 et humidité médians par période, pièce vide vs occupée.</sub>
+</p>
+
+---
+
 ## Synthèse Comparative des Enseignements & Conclusions Déclaratives
 
 Le tableau suivant récapitule les enseignements empiriques fondamentaux dégagés par chaque système :
@@ -1863,6 +1982,9 @@ Le tableau suivant récapitule les enseignements empiriques fondamentaux dégag�
 | **OSPIN** | E-Commerce / Conversion | 12 330 sessions (10 mois) | Logistique vs LightGBM, avec/sans PageValues | **AUC 0.912 → 0.683** | `PageValues` vient des achats eux-mêmes ; sans elle et testé sur les fêtes, le modèle capte 18 % des acheteurs dans son top 10 % et sous-estime novembre de moitié. |
 | **ADLTF** | Équité Algorithmique | 48 842 personnes (recensement 1994) | Logistique vs LightGBM, 3 variantes, seuils par sexe | **AUC 0.927 · proxy du sexe 0.93** | Retirer le sexe ne change rien, retirer ses proxys dérègle la calibration des femmes ; un seuil par sexe égalise le TPR (0.66) sans perte d'exactitude. |
 | **ENAPL** | Énergie / Bâtiment | 19 735 relevés de 10 min (137 jours) | Persistance, veille, LightGBM capteurs vs historique | **+17 % sur la persistance à 1 h (chronologique)** | Les capteurs seuls passent de +40 % à -34 % quand on teste dans le futur ; la colonne aléatoire finit dernière, seul l'historique de charge prévoit. |
+| **TLMKT** | Marketing Bancaire | 41 188 appels (2008-2010) | Logistique vs LightGBM, 3 jeux de variables | **AUC 0.951 → 0.722** | La durée d'appel n'existe qu'après l'appel et 2009 change le marché ; avant l'appel, le top 20 % touche 41 % des souscripteurs (1.9 appel par souscription). |
+| **PKTLM** | Santé Connectée / Neurologie | 5 875 enregistrements (42 patients) | Moyenne, ridge, LightGBM, CV par patient | **R² 0.89 → -0.57** | Le score publié reconnaît le patient ; sur un patient inédit, la voix ne bat pas la moyenne et ne suit pas son évolution (r 0.02). |
+| **OCCDT** | Bâtiment Intelligent | 20 560 minutes (3 périodes) | Règle de lumière, logistique, LightGBM | **98.6 % pour un seuil de lumière** | Sans lumière, LightGBM passe de 98.7 % (mélangé) à 29.9 % la semaine suivante : la pièce vide dérive vers les niveaux d'une pièce occupée. |
 
 ---
 
@@ -1881,7 +2003,7 @@ L'orchestration des dépôts satellites et la cohérence de livraison entre le h
 
 ## Clonage & Reproduction Intégrale
 
-Pour cloner l'ensemble du hub et l'intégralité de ses 44 sous-modules en une seule commande :
+Pour cloner l'ensemble du hub et l'intégralité de ses 47 sous-modules en une seule commande :
 
 ```bash
 git clone --recurse-submodules https://github.com/elm-as/DataScience.git
@@ -1910,7 +2032,7 @@ Consultez **[`ELMAS.md`](./ELMAS.md)** pour le manifeste complet des règles de 
 |---|---|
 | **Auteur** | Elmas Tresor Oulobo, ElmasCore Research & Engineering |
 | **GitHub** | [@elm-as](https://github.com/elm-as) |
-| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 44 systèmes sous forme de sous-modules Git |
+| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 47 systèmes sous forme de sous-modules Git |
 | **Sous-dépôts** | `https://github.com/elm-as/<CODE>` (ex. [`elm-as/HPAVM`](https://github.com/elm-as/HPAVM), [`elm-as/RCPRB`](https://github.com/elm-as/RCPRB)) |
 
 Questions, retours ou propositions de collaboration : ouvrez une *issue* sur le dépôt parent [`elm-as/DataScience`](https://github.com/elm-as/DataScience/issues) ou sur le sous-dépôt concerné.

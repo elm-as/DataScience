@@ -130,3 +130,12 @@
 [submodule "ENAPL"]
 	path = ENAPL
 	url = https://github.com/elm-as/ENAPL.git
+[submodule "TLMKT"]
+	path = TLMKT
+	url = https://github.com/elm-as/TLMKT.git
+[submodule "PKTLM"]
+	path = PKTLM
+	url = https://github.com/elm-as/PKTLM.git
+[submodule "OCCDT"]
+	path = OCCDT
+	url = https://github.com/elm-as/OCCDT.git
