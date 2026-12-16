@@ -6,15 +6,15 @@
 <br/>
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git Submodules](https://img.shields.io/badge/Git-50%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
+![Git Submodules](https://img.shields.io/badge/Git-53%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
 ![Architectural Charter](https://img.shields.io/badge/Architecture-ElmasCore%20Charter-blue?style=flat-square)
-![Status](https://img.shields.io/badge/Status-50%20Active%20Systems-6366F1?style=flat-square)
+![Status](https://img.shields.io/badge/Status-53%20Active%20Systems-6366F1?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)
 
 <br/>
 
 **"From Data to Systems"**  
-Le hub d'orchestration souverain regroupant **cinquante systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, prévision macroéconomique de l'inflation, valeur client e-commerce, provisionnement IARD (Schedule P), prime de risque actions, probabilités de récession, télémarketing bancaire, évaluation immobilière automatisée, satisfaction client aérienne, annulations hôtelières, trafic routier, capteurs de qualité de l'air, épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
+Le hub d'orchestration souverain regroupant **cinquante-trois systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, prévision macroéconomique de l'inflation, valeur client e-commerce, provisionnement IARD (Schedule P), prime de risque actions, probabilités de récession, télémarketing bancaire, évaluation immobilière automatisée, satisfaction client aérienne, annulations hôtelières, trafic routier, capteurs de qualité de l'air, ingénierie de données et reporting BI (ETL DuckDB + dbt), épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
 
 </div>
 
@@ -22,7 +22,7 @@ Le hub d'orchestration souverain regroupant **cinquante systèmes** de data scie
 
 <table align="center">
 <tr>
-<td align="center"><h2>50</h2><sub>systèmes souverains</sub></td>
+<td align="center"><h2>53</h2><sub>systèmes souverains</sub></td>
 <td align="center"><h2>38,000,000+</h2><sub>observations auditées</sub></td>
 <td align="center"><h2>0.95331</h2><sub>PCCF Public (#26 Top 2.0%)</sub></td>
 <td align="center"><h2>0.8309</h2><sub>BNBOR LambdaRank MAP@7</sub></td>
@@ -53,6 +53,9 @@ Le hub d'orchestration souverain regroupant **cinquante systèmes** de data scie
 <td align="center"><h2>0.957 → 0.834</h2><sub>HTLBK AUC toutes colonnes mélangé vs colonnes de réservation en 2017</sub></td>
 <td align="center"><h2>403 → 347</h2><sub>MTTRF erreur les jours fériés, drapeau à minuit vs journée entière</sub></td>
 <td align="center"><h2>0.62 → 0.38</h2><sub>AIRQL MAE CO (mg/m³), calibré une fois vs chaque semaine</sub></td>
+<td align="center"><h2>$2.99 M</h2><sub>NYTLC chiffre d'affaires surestimé si l'on supprime les remboursements</sub></td>
+<td align="center"><h2>79 %</h2><sub>UKPPD ventes au-delà de 5 M£ en catégorie B</sub></td>
+<td align="center"><h2>79.5 → 8.06 Md</h2><sub>WBDEV population mondiale avec agrégats vs officielle</sub></td>
 </tr>
 </table>
 
@@ -113,11 +116,15 @@ Le hub d'orchestration souverain regroupant **cinquante systèmes** de data scie
    - [48. HTLBK - Hotel Cancellations: Check-in Leaks, Duplicate Bookings and an Honest 2017 Test (119 390 Bookings)](#48-htlbk---hotel-cancellations-check-in-leaks-duplicate-bookings-and-an-honest-2017-test-119-390-bookings)
    - [49. MTTRF - Interstate Traffic: Repeated Hours, a Midnight-Only Holiday Flag and Day-Ahead Forecasts (48 204 Rows)](#49-mttrf---interstate-traffic-repeated-hours-a-midnight-only-holiday-flag-and-day-ahead-forecasts-48-204-rows)
    - [50. AIRQL - Low-Cost Gas Sensors: Missing Codes, a Computed Reference and Calibration Drift (9 357 Hours)](#50-airql---low-cost-gas-sensors-missing-codes-a-computed-reference-and-calibration-drift-9-357-hours)
-4. [Synthèse Comparative des Enseignements & Conclusions Déclaratives](#synthèse-comparative-des-enseignements--conclusions-déclaratives)
-5. [Protocole de Gouvernance & Synchronisation Multi-Dépôts](#protocole-de-gouvernance--synchronisation-multi-dépôts)
-6. [Clonage & Reproduction Intégrale](#clonage--reproduction-intégrale)
-7. [La Charte de Développement ElmasCore](#la-charte-de-développement-elmascore)
-8. [Auteur & Contact](#auteur--contact)
+4. [Business Intelligence & Data Engineering](#business-intelligence--data-engineering)
+   - [51. NYTLC - NYC Yellow Taxi ETL: Idempotent Landing, Quality Quarantine, a dbt Star Schema and a Revenue Report (9.55 M Trips)](#51-nytlc---nyc-yellow-taxi-etl-idempotent-landing-quality-quarantine-a-dbt-star-schema-and-a-revenue-report-955-m-trips)
+   - [52. UKPPD - England & Wales House Prices: Price Paid ETL, Update Records, Category B and a Mix-Adjusted Market Report (1.79 M Sales)](#52-ukppd---england--wales-house-prices-price-paid-etl-update-records-category-b-and-a-mix-adjusted-market-report-179-m-sales)
+   - [53. WBDEV - World Bank API ETL: Paginated Snapshots, Aggregates Mixed with Countries, Coverage and a Country Scorecard (217 Economies)](#53-wbdev---world-bank-api-etl-paginated-snapshots-aggregates-mixed-with-countries-coverage-and-a-country-scorecard-217-economies)
+5. [Synthèse Comparative des Enseignements & Conclusions Déclaratives](#synthèse-comparative-des-enseignements--conclusions-déclaratives)
+6. [Protocole de Gouvernance & Synchronisation Multi-Dépôts](#protocole-de-gouvernance--synchronisation-multi-dépôts)
+7. [Clonage & Reproduction Intégrale](#clonage--reproduction-intégrale)
+8. [La Charte de Développement ElmasCore](#la-charte-de-développement-elmascore)
+9. [Auteur & Contact](#auteur--contact)
 
 ---
 
@@ -188,6 +195,9 @@ flowchart TD
     ROOT --> SUB48["HTLBK (elm-as/HTLBK)"]
     ROOT --> SUB49["MTTRF (elm-as/MTTRF)"]
     ROOT --> SUB50["AIRQL (elm-as/AIRQL)"]
+    ROOT --> SUB51["NYTLC (elm-as/NYTLC)"]
+    ROOT --> SUB52["UKPPD (elm-as/UKPPD)"]
+    ROOT --> SUB53["WBDEV (elm-as/WBDEV)"]
 
     SUB1 --> P_SRC["src/ Domain Architecture"]
     SUB1 --> P_SUB["submissions/ Nelder-Mead Rank-Logit Blend"]
@@ -249,6 +259,9 @@ flowchart TD
     SUB48 --> HT_SRC["src/ Status & Check-in Leak Audit, Three Feature Sets, Logit/LightGBM, Shuffled vs 2017 Arrivals"]
     SUB49 --> MT_SRC["src/ Hourly Grid Repair, Whole-Day Holidays, Naive/LightGBM Day-Ahead, Shuffled vs Final Year"]
     SUB50 --> AQ_SRC["src/ -200 & Benzene Audit, Linear/LightGBM CO Calibration, Shuffled vs Once vs Weekly"]
+    SUB51 --> NY_SRC["ETL Hashed Landing, dbt Star Schema on DuckDB, Quality Flags, Reversal Pairing & HTML Report"]
+    SUB52 --> UK_SRC["ETL Typed CSV Landing, Update Records, dbt Marts, Category B & Mix-Adjusted Report"]
+    SUB53 --> WB_SRC["ETL Paginated API Snapshots, Aggregates vs Countries, Coverage & Country Scorecard"]
 
     style ROOT fill:#EEF2FF,stroke:#6366F1,color:#1e1b4b
     style SUB1 fill:#ECFDF5,stroke:#10B981,color:#064e3b
@@ -301,6 +314,9 @@ flowchart TD
     style SUB48 fill:#EFF6FF,stroke:#1D4ED8,color:#1e3a8a
     style SUB49 fill:#F0FDF4,stroke:#15803D,color:#14532d
     style SUB50 fill:#FFF1F2,stroke:#BE123C,color:#881337
+    style SUB51 fill:#FEFCE8,stroke:#A16207,color:#713f12
+    style SUB52 fill:#F5F3FF,stroke:#6D28D9,color:#4c1d95
+    style SUB53 fill:#ECFEFF,stroke:#0E7490,color:#164e63
 ```
 
 ---
@@ -2052,6 +2068,85 @@ Remplacer un analyseur certifié par cinq capteurs à oxyde métallique. Donnée
 
 ---
 
+## Business Intelligence & Data Engineering
+
+Trois systèmes de données de bout en bout, sans modèle prédictif : extraction, chargement idempotent, entrepôt **DuckDB**, transformations et tests **dbt**, rapport HTML autonome. Chaque dépôt suit la même charte `ELMAS.md` (couches `core`, `ingestion`, `transformation`, `reporting`).
+
+| Projet | Source | Volume | Entrepôt | Tests | Point clé |
+|---|---|---|---|---|---|
+| **NYTLC** | Fichiers mensuels TLC (Parquet) | 9 554 778 courses | Schéma en étoile, 9 modèles | 18 dbt + 9 pytest | Les remboursements se compensent, ils ne se suppriment pas : 2.99 M$ d'écart sur le trimestre. |
+| **UKPPD** | Land Registry Price Paid (CSV) | 1 794 981 ventes | 6 modèles | 15 dbt + 10 pytest | La catégorie B (17.9 % des ventes) fausse la moyenne ; prix et évolutions sur ventes standard. |
+| **WBDEV** | API Banque mondiale (JSON paginé) | 296 entités x 4 indicateurs x 25 ans | 8 modèles | 13 dbt + 10 pytest | 79 agrégats mêlés aux pays : sans filtre, la population mondiale est comptée dix fois. |
+
+### 51. [NYTLC - NYC Yellow Taxi ETL: Idempotent Landing, Quality Quarantine, a dbt Star Schema and a Revenue Report (9.55 M Trips)](https://github.com/elm-as/NYTLC)
+> **Dépôt officiel** : [`elm-as/NYTLC`](https://github.com/elm-as/NYTLC) &bull; **Livrable** : `Rapport Mensuel Qualité & Chiffre d'Affaires`
+
+#### A. Problématique
+Combien la flotte de taxis jaunes a-t-elle encaissé au premier trimestre 2024 ? Les fichiers bruts contiennent des remboursements écrits comme des copies négatives, des distances nulles et des horodatages hors du mois.
+
+#### B. Démarche ETL
+1. **Chargement (`landing_loader.py`)** : chaque fichier est haché (SHA-256) et inscrit dans un manifeste ; une seconde exécution ne recharge rien, un fichier modifié bloque la chaîne.
+2. **Transformation (dbt)** : `stg_yellow_trips` ajoute une colonne booléenne par règle de qualité ; `fct_trips` garde toutes les lignes avec `is_clean` ; dimensions zone, paiement, date ; quatre marts.
+3. **Tests** : clés, relations, valeurs admises, une ligne de fait par ligne brute, chiffre d'affaires réconcilié au centime.
+
+#### C. Résultats Clés
+- **`95.6 %`** des lignes passent toutes les règles ; **`215 764`** distances nulles, **`115 895`** remboursements appariés à **`100 247`** courses d'origine.
+- **Chiffre d'affaires net `256.7 M$`** ; supprimer les lignes négatives le surestime de **`2.99 M$`**.
+- **Pourboire** : `22.5 %` du tarif par carte contre `18.1 %` en moyenne tous paiements confondus, car les pourboires en espèces ne sont pas saisis.
+
+<p align="center">
+  <img src="images/nytlc_revenue_reconciliation.png" alt="NYTLC Revenue Reconciliation" width="75%" /><br/>
+  <sub><b>Figure 1. Trois Façons de Compter le Chiffre d'Affaires.</b> Compensé, lignes négatives supprimées, courses propres.</sub>
+</p>
+
+---
+
+### 52. [UKPPD - England & Wales House Prices: Price Paid ETL, Update Records, Category B and a Mix-Adjusted Market Report (1.79 M Sales)](https://github.com/elm-as/UKPPD)
+> **Dépôt officiel** : [`elm-as/UKPPD`](https://github.com/elm-as/UKPPD) &bull; **Livrable** : `Rapport Marché Immobilier Angleterre & Pays de Galles`
+
+#### A. Problématique
+Le registre foncier publie toutes les ventes résidentielles, mais mélange ventes standard (A) et autres (B : saisies, achats par des sociétés, transferts de portefeuille), et diffuse ses corrections comme des enregistrements de mise à jour.
+
+#### B. Démarche ETL
+1. **Chargement typé** : les 16 colonnes reçoivent un type explicite (DuckDB lirait la tenure `F` comme un booléen) ; manifeste haché et idempotence.
+2. **Staging** : la dernière version de chaque transaction l'emporte, les suppressions (`D`) disparaissent.
+3. **Marts** : effet de catégorie, marché mensuel, évolution ajustée du mix de biens, évolution par comté.
+
+#### C. Résultats Clés
+- **Catégorie B** : `17.9 %` des ventes, moyenne **`563 731 £`** contre `368 948 £` en A, et **`79 %`** des ventes au-delà de 5 M£.
+- **Médiane 2024** : **`+1.57 %`** brute, `+1.58 %` à mix constant (le mix n'a presque pas bougé).
+- **Le Nord progresse plus vite** : Merseyside `+6.2 %`, Grand Manchester `+5.6 %`, Londres `+1.0 %`.
+
+<p align="center">
+  <img src="images/ukppd_category_effect.png" alt="UKPPD Category Effect" width="75%" /><br/>
+  <sub><b>Figure 1. Effet de Catégorie.</b> Médiane et moyenne par catégorie et par année.</sub>
+</p>
+
+---
+
+### 53. [WBDEV - World Bank API ETL: Paginated Snapshots, Aggregates Mixed with Countries, Coverage and a Country Scorecard (217 Economies)](https://github.com/elm-as/WBDEV)
+> **Dépôt officiel** : [`elm-as/WBDEV`](https://github.com/elm-as/WBDEV) &bull; **Livrable** : `Tableau de Bord Pays (Dernière Valeur Disponible)`
+
+#### A. Problématique
+L'API de la Banque mondiale renvoie pays et agrégats (régions, groupes de revenu, « World ») dans la même liste, et les dernières années sont incomplètes.
+
+#### B. Démarche ETL
+1. **Extraction (`api_extractor.py`)** : pagination, trois tentatives par appel, instantané écrit dans un dossier temporaire puis renommé ; instantané daté versionné pour reproduire sans réseau.
+2. **Staging** : drapeau `is_aggregate` depuis `/country` ; seuls les 217 pays entrent dans les faits.
+3. **Tests** : la somme des pays doit égaler la ligne « World » officielle à 0.5 % près chaque année.
+
+#### C. Résultats Clés
+- **Population 2023** : **`79.5`** milliards en sommant tout, **`8.06`** officiellement.
+- **PIB par habitant 2023** : **`22 296 $`** en moyenne des pays, **`13 424 $`** pondéré par la population.
+- **Couverture** : `92.2 %` des pays publient le PIB par habitant 2024 ; dernière valeur en 2011 pour l'Érythrée.
+
+<p align="center">
+  <img src="images/wbdev_world_population_check.png" alt="WBDEV World Population Check" width="75%" /><br/>
+  <sub><b>Figure 1. Agrégats.</b> Population mondiale selon trois méthodes.</sub>
+</p>
+
+---
+
 ## Synthèse Comparative des Enseignements & Conclusions Déclaratives
 
 Le tableau suivant récapitule les enseignements empiriques fondamentaux dégagés par chaque système :
@@ -2126,7 +2221,7 @@ L'orchestration des dépôts satellites et la cohérence de livraison entre le h
 
 ## Clonage & Reproduction Intégrale
 
-Pour cloner l'ensemble du hub et l'intégralité de ses 50 sous-modules en une seule commande :
+Pour cloner l'ensemble du hub et l'intégralité de ses 53 sous-modules en une seule commande :
 
 ```bash
 git clone --recurse-submodules https://github.com/elm-as/DataScience.git
@@ -2155,7 +2250,7 @@ Consultez **[`ELMAS.md`](./ELMAS.md)** pour le manifeste complet des règles de 
 |---|---|
 | **Auteur** | Elmas Tresor Oulobo, ElmasCore Research & Engineering |
 | **GitHub** | [@elm-as](https://github.com/elm-as) |
-| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 50 systèmes sous forme de sous-modules Git |
+| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 53 systèmes sous forme de sous-modules Git |
 | **Sous-dépôts** | `https://github.com/elm-as/<CODE>` (ex. [`elm-as/HPAVM`](https://github.com/elm-as/HPAVM), [`elm-as/RCPRB`](https://github.com/elm-as/RCPRB)) |
 
 Questions, retours ou propositions de collaboration : ouvrez une *issue* sur le dépôt parent [`elm-as/DataScience`](https://github.com/elm-as/DataScience/issues) ou sur le sous-dépôt concerné.

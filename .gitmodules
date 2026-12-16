@@ -148,3 +148,12 @@
 [submodule "AIRQL"]
 	path = AIRQL
 	url = https://github.com/elm-as/AIRQL.git
+[submodule "NYTLC"]
+	path = NYTLC
+	url = https://github.com/elm-as/NYTLC.git
+[submodule "UKPPD"]
+	path = UKPPD
+	url = https://github.com/elm-as/UKPPD.git
+[submodule "WBDEV"]
+	path = WBDEV
+	url = https://github.com/elm-as/WBDEV.git
