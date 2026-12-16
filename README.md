@@ -6,15 +6,15 @@
 <br/>
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git Submodules](https://img.shields.io/badge/Git-53%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
+![Git Submodules](https://img.shields.io/badge/Git-55%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
 ![Architectural Charter](https://img.shields.io/badge/Architecture-ElmasCore%20Charter-blue?style=flat-square)
-![Status](https://img.shields.io/badge/Status-53%20Active%20Systems-6366F1?style=flat-square)
+![Status](https://img.shields.io/badge/Status-55%20Active%20Systems-6366F1?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)
 
 <br/>
 
 **"From Data to Systems"**  
-Le hub d'orchestration souverain regroupant **cinquante-trois systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, prévision macroéconomique de l'inflation, valeur client e-commerce, provisionnement IARD (Schedule P), prime de risque actions, probabilités de récession, télémarketing bancaire, évaluation immobilière automatisée, satisfaction client aérienne, annulations hôtelières, trafic routier, capteurs de qualité de l'air, ingénierie de données et reporting BI (ETL DuckDB + dbt), épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
+Le hub d'orchestration souverain regroupant **cinquante-cinq systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, prévision macroéconomique de l'inflation, valeur client e-commerce, provisionnement IARD (Schedule P), prime de risque actions, probabilités de récession, télémarketing bancaire, évaluation immobilière automatisée, satisfaction client aérienne, annulations hôtelières, trafic routier, capteurs de qualité de l'air, ingénierie de données et reporting BI (ETL DuckDB + dbt), épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
 
 </div>
 
@@ -22,7 +22,7 @@ Le hub d'orchestration souverain regroupant **cinquante-trois systèmes** de dat
 
 <table align="center">
 <tr>
-<td align="center"><h2>53</h2><sub>systèmes souverains</sub></td>
+<td align="center"><h2>55</h2><sub>systèmes souverains</sub></td>
 <td align="center"><h2>38,000,000+</h2><sub>observations auditées</sub></td>
 <td align="center"><h2>0.95331</h2><sub>PCCF Public (#26 Top 2.0%)</sub></td>
 <td align="center"><h2>0.8309</h2><sub>BNBOR LambdaRank MAP@7</sub></td>
@@ -56,6 +56,8 @@ Le hub d'orchestration souverain regroupant **cinquante-trois systèmes** de dat
 <td align="center"><h2>$2.99 M</h2><sub>NYTLC chiffre d'affaires surestimé si l'on supprime les remboursements</sub></td>
 <td align="center"><h2>79 %</h2><sub>UKPPD ventes au-delà de 5 M£ en catégorie B</sub></td>
 <td align="center"><h2>79.5 → 8.06 Md</h2><sub>WBDEV population mondiale avec agrégats vs officielle</sub></td>
+<td align="center"><h2>5 sur 8</h2><sub>DVBKE identifiants de station renommés et déplacés de 10 à 29 km</sub></td>
+<td align="center"><h2>46 / 50</h2><sub>CIGBR demi-heures les jours de changement d'heure</sub></td>
 </tr>
 </table>
 
@@ -120,6 +122,8 @@ Le hub d'orchestration souverain regroupant **cinquante-trois systèmes** de dat
    - [51. NYTLC - NYC Yellow Taxi ETL: Idempotent Landing, Quality Quarantine, a dbt Star Schema and a Revenue Report (9.55 M Trips)](#51-nytlc---nyc-yellow-taxi-etl-idempotent-landing-quality-quarantine-a-dbt-star-schema-and-a-revenue-report-955-m-trips)
    - [52. UKPPD - England & Wales House Prices: Price Paid ETL, Update Records, Category B and a Mix-Adjusted Market Report (1.79 M Sales)](#52-ukppd---england--wales-house-prices-price-paid-etl-update-records-category-b-and-a-mix-adjusted-market-report-179-m-sales)
    - [53. WBDEV - World Bank API ETL: Paginated Snapshots, Aggregates Mixed with Countries, Coverage and a Country Scorecard (217 Economies)](#53-wbdev---world-bank-api-etl-paginated-snapshots-aggregates-mixed-with-countries-coverage-and-a-country-scorecard-217-economies)
+   - [54. DVBKE - Divvy Bike Share ETL: Month-by-Month Loads, an Incremental Fact, an SCD2 Station Snapshot and a Monthly Report (2.22 M Rides)](#54-dvbke---divvy-bike-share-etl-month-by-month-loads-an-incremental-fact-an-scd2-station-snapshot-and-a-monthly-report-222-m-rides)
+   - [55. CIGBR - Great Britain Grid Carbon Intensity ETL: 14-Day API Windows, Overlaps, Clock Changes and a Grid Report (17 568 Half-Hours)](#55-cigbr---great-britain-grid-carbon-intensity-etl-14-day-api-windows-overlaps-clock-changes-and-a-grid-report-17-568-half-hours)
 5. [Synthèse Comparative des Enseignements & Conclusions Déclaratives](#synthèse-comparative-des-enseignements--conclusions-déclaratives)
 6. [Protocole de Gouvernance & Synchronisation Multi-Dépôts](#protocole-de-gouvernance--synchronisation-multi-dépôts)
 7. [Clonage & Reproduction Intégrale](#clonage--reproduction-intégrale)
@@ -198,6 +202,8 @@ flowchart TD
     ROOT --> SUB51["NYTLC (elm-as/NYTLC)"]
     ROOT --> SUB52["UKPPD (elm-as/UKPPD)"]
     ROOT --> SUB53["WBDEV (elm-as/WBDEV)"]
+    ROOT --> SUB54["DVBKE (elm-as/DVBKE)"]
+    ROOT --> SUB55["CIGBR (elm-as/CIGBR)"]
 
     SUB1 --> P_SRC["src/ Domain Architecture"]
     SUB1 --> P_SUB["submissions/ Nelder-Mead Rank-Logit Blend"]
@@ -262,6 +268,8 @@ flowchart TD
     SUB51 --> NY_SRC["ETL Hashed Landing, dbt Star Schema on DuckDB, Quality Flags, Reversal Pairing & HTML Report"]
     SUB52 --> UK_SRC["ETL Typed CSV Landing, Update Records, dbt Marts, Category B & Mix-Adjusted Report"]
     SUB53 --> WB_SRC["ETL Paginated API Snapshots, Aggregates vs Countries, Coverage & Country Scorecard"]
+    SUB54 --> DV_SRC["ETL Monthly Zip Landing, Incremental dbt Fact, SCD2 Station Snapshot & Join Check"]
+    SUB55 --> CI_SRC["ETL 14-Day API Windows, Overlap Removal, UTC/UK Half-Hour Grid & Grid Report"]
 
     style ROOT fill:#EEF2FF,stroke:#6366F1,color:#1e1b4b
     style SUB1 fill:#ECFDF5,stroke:#10B981,color:#064e3b
@@ -317,6 +325,8 @@ flowchart TD
     style SUB51 fill:#FEFCE8,stroke:#A16207,color:#713f12
     style SUB52 fill:#F5F3FF,stroke:#6D28D9,color:#4c1d95
     style SUB53 fill:#ECFEFF,stroke:#0E7490,color:#164e63
+    style SUB54 fill:#F0FDF4,stroke:#15803D,color:#14532d
+    style SUB55 fill:#FFF7ED,stroke:#C2410C,color:#7c2d12
 ```
 
 ---
@@ -2070,13 +2080,15 @@ Remplacer un analyseur certifié par cinq capteurs à oxyde métallique. Donnée
 
 ## Business Intelligence & Data Engineering
 
-Trois systèmes de données de bout en bout, sans modèle prédictif : extraction, chargement idempotent, entrepôt **DuckDB**, transformations et tests **dbt**, rapport HTML autonome. Chaque dépôt suit la même charte `ELMAS.md` (couches `core`, `ingestion`, `transformation`, `reporting`).
+Cinq systèmes de données de bout en bout, sans modèle prédictif : extraction, chargement idempotent, entrepôt **DuckDB**, transformations et tests **dbt**, rapport HTML autonome. Chaque dépôt suit la même charte `ELMAS.md` (couches `core`, `ingestion`, `transformation`, `reporting`).
 
 | Projet | Source | Volume | Entrepôt | Tests | Point clé |
 |---|---|---|---|---|---|
 | **NYTLC** | Fichiers mensuels TLC (Parquet) | 9 554 778 courses | Schéma en étoile, 9 modèles | 18 dbt + 9 pytest | Les remboursements se compensent, ils ne se suppriment pas : 2.99 M$ d'écart sur le trimestre. |
 | **UKPPD** | Land Registry Price Paid (CSV) | 1 794 981 ventes | 6 modèles | 15 dbt + 10 pytest | La catégorie B (17.9 % des ventes) fausse la moyenne ; prix et évolutions sur ventes standard. |
 | **WBDEV** | API Banque mondiale (JSON paginé) | 296 entités x 4 indicateurs x 25 ans | 8 modèles | 13 dbt + 10 pytest | 79 agrégats mêlés aux pays : sans filtre, la population mondiale est comptée dix fois. |
+| **DVBKE** | Trajets Divvy mensuels (ZIP/CSV) | 2 215 322 trajets | Fait incrémental + snapshot SCD2, 9 modèles | 13 dbt + 9 pytest | Les identifiants de station ne sont pas des clés : 5 ont été réattribués à 10-29 km d'un mois sur l'autre. |
+| **CIGBR** | API Carbon Intensity (JSON, fenêtres de 14 jours) | 17 568 demi-heures | Grille UTC + heure locale, 7 modèles | 11 dbt + 10 pytest | Fenêtres qui se chevauchent, demi-heures manquantes, jours de 46 et 50 demi-heures ; lire l'UTC comme heure locale fausse l'été de 20 g. |
 
 ### 51. [NYTLC - NYC Yellow Taxi ETL: Idempotent Landing, Quality Quarantine, a dbt Star Schema and a Revenue Report (9.55 M Trips)](https://github.com/elm-as/NYTLC)
 > **Dépôt officiel** : [`elm-as/NYTLC`](https://github.com/elm-as/NYTLC) &bull; **Livrable** : `Rapport Mensuel Qualité & Chiffre d'Affaires`
@@ -2143,6 +2155,52 @@ L'API de la Banque mondiale renvoie pays et agrégats (régions, groupes de reve
 <p align="center">
   <img src="images/wbdev_world_population_check.png" alt="WBDEV World Population Check" width="75%" /><br/>
   <sub><b>Figure 1. Agrégats.</b> Population mondiale selon trois méthodes.</sub>
+</p>
+
+---
+
+### 54. [DVBKE - Divvy Bike Share ETL: Month-by-Month Loads, an Incremental Fact, an SCD2 Station Snapshot and a Monthly Report (2.22 M Rides)](https://github.com/elm-as/DVBKE)
+> **Dépôt officiel** : [`elm-as/DVBKE`](https://github.com/elm-as/DVBKE) &bull; **Livrable** : `Rapport Mensuel Vélos en Libre-Service`
+
+#### A. Problématique
+Divvy (Chicago) publie un fichier de trajets par mois. Les stations changent de nom, et certains identifiants sont réutilisés pour un autre lieu.
+
+#### B. Démarche ETL
+1. **Chargement mois par mois** : manifeste haché, archive ZIP contrôlée, types explicites ; `dbt build` après chaque mois.
+2. **Fait incrémental** : `fct_rides` n'insère que les trajets des fichiers nouveaux.
+3. **Historique des stations (SCD2)** : snapshot dbt du nom dominant de chaque identifiant, daté par mois de données.
+
+#### C. Résultats Clés
+- **`97.5 %`** de trajets propres ; **`19.0 %`** partent sans station (vélos électriques en libre stationnement).
+- **8 identifiants renommés** entre juin et août : 3 corrections d'orthographe, **5 réattribués à 10-29 km**.
+- **Jointure sur l'identifiant seul** : 390 trajets reçoivent un autre nom, 13 sont placés à plus de 1 km de leur départ.
+
+<p align="center">
+  <img src="images/dvbke_station_history.png" alt="DVBKE Station History" width="55%" /><br/>
+  <sub><b>Figure 1. Historique SCD2.</b> Positions successives des identifiants renommés.</sub>
+</p>
+
+---
+
+### 55. [CIGBR - Great Britain Grid Carbon Intensity ETL: 14-Day API Windows, Overlaps, Clock Changes and a Grid Report (17 568 Half-Hours)](https://github.com/elm-as/CIGBR)
+> **Dépôt officiel** : [`elm-as/CIGBR`](https://github.com/elm-as/CIGBR) &bull; **Livrable** : `Rapport Carbone du Réseau Britannique`
+
+#### A. Problématique
+Mesurer, demi-heure par demi-heure, le CO2 de l'électricité britannique en 2024. L'API limite chaque requête à 14 jours, travaille en UTC, et le Royaume-Uni change d'heure deux fois par an.
+
+#### B. Démarche ETL
+1. **Extraction par fenêtres** : 27 fenêtres de 14 jours par point d'accès, fichiers écrits de façon atomique et versionnés.
+2. **Nettoyage** : **`26`** doublons dus au chevauchement des fenêtres supprimés ; grille complète de **`17 568`** demi-heures, **`31`** manquantes signalées.
+3. **Deux horloges** : chaque demi-heure en UTC et en heure britannique ; un test exige un jour de 46 et un jour de 50 demi-heures.
+
+#### C. Résultats Clés
+- **Intensité moyenne `125.1 g/kWh`** ; de `83.9` g en août à `171.4` g en novembre, au rythme de la part du gaz (17.5 % contre 38 %).
+- **Prévision** : erreur absolue moyenne de **`10.2 g`**.
+- **Fuseau horaire** : en été, lire l'UTC comme heure locale décale le pic du soir d'une heure, jusqu'à **`19.9 g`** d'erreur à 22 h.
+
+<p align="center">
+  <img src="images/cigbr_local_vs_utc.png" alt="CIGBR Local vs UTC" width="75%" /><br/>
+  <sub><b>Figure 1. Heure Locale contre UTC.</b> Profil horaire d'été de l'intensité carbone.</sub>
 </p>
 
 ---
@@ -2221,7 +2279,7 @@ L'orchestration des dépôts satellites et la cohérence de livraison entre le h
 
 ## Clonage & Reproduction Intégrale
 
-Pour cloner l'ensemble du hub et l'intégralité de ses 53 sous-modules en une seule commande :
+Pour cloner l'ensemble du hub et l'intégralité de ses 55 sous-modules en une seule commande :
 
 ```bash
 git clone --recurse-submodules https://github.com/elm-as/DataScience.git
@@ -2250,7 +2308,7 @@ Consultez **[`ELMAS.md`](./ELMAS.md)** pour le manifeste complet des règles de 
 |---|---|
 | **Auteur** | Elmas Tresor Oulobo, ElmasCore Research & Engineering |
 | **GitHub** | [@elm-as](https://github.com/elm-as) |
-| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 53 systèmes sous forme de sous-modules Git |
+| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 55 systèmes sous forme de sous-modules Git |
 | **Sous-dépôts** | `https://github.com/elm-as/<CODE>` (ex. [`elm-as/HPAVM`](https://github.com/elm-as/HPAVM), [`elm-as/RCPRB`](https://github.com/elm-as/RCPRB)) |
 
 Questions, retours ou propositions de collaboration : ouvrez une *issue* sur le dépôt parent [`elm-as/DataScience`](https://github.com/elm-as/DataScience/issues) ou sur le sous-dépôt concerné.

@@ -157,3 +157,9 @@
 [submodule "WBDEV"]
 	path = WBDEV
 	url = https://github.com/elm-as/WBDEV.git
+[submodule "DVBKE"]
+	path = DVBKE
+	url = https://github.com/elm-as/DVBKE.git
+[submodule "CIGBR"]
+	path = CIGBR
+	url = https://github.com/elm-as/CIGBR.git
