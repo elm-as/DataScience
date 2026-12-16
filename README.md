@@ -6,15 +6,15 @@
 <br/>
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git Submodules](https://img.shields.io/badge/Git-55%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
+![Git Submodules](https://img.shields.io/badge/Git-58%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
 ![Architectural Charter](https://img.shields.io/badge/Architecture-ElmasCore%20Charter-blue?style=flat-square)
-![Status](https://img.shields.io/badge/Status-55%20Active%20Systems-6366F1?style=flat-square)
+![Status](https://img.shields.io/badge/Status-58%20Active%20Systems-6366F1?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)
 
 <br/>
 
 **"From Data to Systems"**  
-Le hub d'orchestration souverain regroupant **cinquante-cinq systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, prévision macroéconomique de l'inflation, valeur client e-commerce, provisionnement IARD (Schedule P), prime de risque actions, probabilités de récession, télémarketing bancaire, évaluation immobilière automatisée, satisfaction client aérienne, annulations hôtelières, trafic routier, capteurs de qualité de l'air, ingénierie de données et reporting BI (ETL DuckDB + dbt), épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
+Le hub d'orchestration souverain regroupant **cinquante-huit systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, prévision macroéconomique de l'inflation, valeur client e-commerce, provisionnement IARD (Schedule P), prime de risque actions, probabilités de récession, télémarketing bancaire, évaluation immobilière automatisée, satisfaction client aérienne, annulations hôtelières, trafic routier, capteurs de qualité de l'air, ingénierie de données et reporting BI (ETL DuckDB + dbt), épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
 
 </div>
 
@@ -22,7 +22,7 @@ Le hub d'orchestration souverain regroupant **cinquante-cinq systèmes** de data
 
 <table align="center">
 <tr>
-<td align="center"><h2>55</h2><sub>systèmes souverains</sub></td>
+<td align="center"><h2>58</h2><sub>systèmes souverains</sub></td>
 <td align="center"><h2>38,000,000+</h2><sub>observations auditées</sub></td>
 <td align="center"><h2>0.95331</h2><sub>PCCF Public (#26 Top 2.0%)</sub></td>
 <td align="center"><h2>0.8309</h2><sub>BNBOR LambdaRank MAP@7</sub></td>
@@ -58,6 +58,9 @@ Le hub d'orchestration souverain regroupant **cinquante-cinq systèmes** de data
 <td align="center"><h2>79.5 → 8.06 Md</h2><sub>WBDEV population mondiale avec agrégats vs officielle</sub></td>
 <td align="center"><h2>5 sur 8</h2><sub>DVBKE identifiants de station renommés et déplacés de 10 à 29 km</sub></td>
 <td align="center"><h2>46 / 50</h2><sub>CIGBR demi-heures les jours de changement d'heure</sub></td>
+<td align="center"><h2>6.0 vs 9.7 g</h2><sub>CIFCT erreur à 1 h, modèle vs prévision officielle</sub></td>
+<td align="center"><h2>28.3 → 15.4</h2><sub>DVDMD erreur les jours de pluie, sans vs avec météo</sub></td>
+<td align="center"><h2>1.52 → 2.80 ans</h2><sub>WBLEX erreur pays-années mélangées vs pays inédits</sub></td>
 </tr>
 </table>
 
@@ -124,11 +127,15 @@ Le hub d'orchestration souverain regroupant **cinquante-cinq systèmes** de data
    - [53. WBDEV - World Bank API ETL: Paginated Snapshots, Aggregates Mixed with Countries, Coverage and a Country Scorecard (217 Economies)](#53-wbdev---world-bank-api-etl-paginated-snapshots-aggregates-mixed-with-countries-coverage-and-a-country-scorecard-217-economies)
    - [54. DVBKE - Divvy Bike Share ETL: Month-by-Month Loads, an Incremental Fact, an SCD2 Station Snapshot and a Monthly Report (2.22 M Rides)](#54-dvbke---divvy-bike-share-etl-month-by-month-loads-an-incremental-fact-an-scd2-station-snapshot-and-a-monthly-report-222-m-rides)
    - [55. CIGBR - Great Britain Grid Carbon Intensity ETL: 14-Day API Windows, Overlaps, Clock Changes and a Grid Report (17 568 Half-Hours)](#55-cigbr---great-britain-grid-carbon-intensity-etl-14-day-api-windows-overlaps-clock-changes-and-a-grid-report-17-568-half-hours)
-5. [Synthèse Comparative des Enseignements & Conclusions Déclaratives](#synthèse-comparative-des-enseignements--conclusions-déclaratives)
-6. [Protocole de Gouvernance & Synchronisation Multi-Dépôts](#protocole-de-gouvernance--synchronisation-multi-dépôts)
-7. [Clonage & Reproduction Intégrale](#clonage--reproduction-intégrale)
-8. [La Charte de Développement ElmasCore](#la-charte-de-développement-elmascore)
-9. [Auteur & Contact](#auteur--contact)
+5. [De l'Entrepôt au Modèle : Data Science sur les Produits BI](#de-lentrepôt-au-modèle--data-science-sur-les-produits-bi)
+   - [56. CIFCT - Forecasting Great Britain's Carbon Intensity from the CIGBR Warehouse (Six Horizons, 17 568 Half-Hours)](#56-cifct---forecasting-great-britains-carbon-intensity-from-the-cigbr-warehouse-six-horizons-17-568-half-hours)
+   - [57. DVDMD - Next-Day Demand at 100 Divvy Stations from the DVBKE Warehouse (Weather as the Missing Input)](#57-dvdmd---next-day-demand-at-100-divvy-stations-from-the-dvbke-warehouse-weather-as-the-missing-input)
+   - [58. WBLEX - Life Expectancy from the WBDEV Warehouse: Three Ways to Validate a Country Model (212 Countries)](#58-wblex---life-expectancy-from-the-wbdev-warehouse-three-ways-to-validate-a-country-model-212-countries)
+6. [Synthèse Comparative des Enseignements & Conclusions Déclaratives](#synthèse-comparative-des-enseignements--conclusions-déclaratives)
+7. [Protocole de Gouvernance & Synchronisation Multi-Dépôts](#protocole-de-gouvernance--synchronisation-multi-dépôts)
+8. [Clonage & Reproduction Intégrale](#clonage--reproduction-intégrale)
+9. [La Charte de Développement ElmasCore](#la-charte-de-développement-elmascore)
+10. [Auteur & Contact](#auteur--contact)
 
 ---
 
@@ -204,6 +211,9 @@ flowchart TD
     ROOT --> SUB53["WBDEV (elm-as/WBDEV)"]
     ROOT --> SUB54["DVBKE (elm-as/DVBKE)"]
     ROOT --> SUB55["CIGBR (elm-as/CIGBR)"]
+    ROOT --> SUB56["CIFCT (elm-as/CIFCT)"]
+    ROOT --> SUB57["DVDMD (elm-as/DVDMD)"]
+    ROOT --> SUB58["WBLEX (elm-as/WBLEX)"]
 
     SUB1 --> P_SRC["src/ Domain Architecture"]
     SUB1 --> P_SUB["submissions/ Nelder-Mead Rank-Logit Blend"]
@@ -270,6 +280,12 @@ flowchart TD
     SUB53 --> WB_SRC["ETL Paginated API Snapshots, Aggregates vs Countries, Coverage & Country Scorecard"]
     SUB54 --> DV_SRC["ETL Monthly Zip Landing, Incremental dbt Fact, SCD2 Station Snapshot & Join Check"]
     SUB55 --> CI_SRC["ETL 14-Day API Windows, Overlap Removal, UTC/UK Half-Hour Grid & Grid Report"]
+    SUB56 --> CF_SRC["Carbon Forecast on the CIGBR Mart, Six Horizons, Change Target & Leak Check"]
+    SUB57 --> DD_SRC["Station Demand on the DVBKE Fact, LightGBM Poisson & Open-Meteo Weather"]
+    SUB58 --> WL_SRC["Life Expectancy on the WBDEV Panel, Shuffled vs Unseen Countries vs Later Years"]
+    SUB55 -. "fct_half_hours" .-> SUB56
+    SUB54 -. "fct_rides" .-> SUB57
+    SUB53 -. "country panel" .-> SUB58
 
     style ROOT fill:#EEF2FF,stroke:#6366F1,color:#1e1b4b
     style SUB1 fill:#ECFDF5,stroke:#10B981,color:#064e3b
@@ -327,6 +343,9 @@ flowchart TD
     style SUB53 fill:#ECFEFF,stroke:#0E7490,color:#164e63
     style SUB54 fill:#F0FDF4,stroke:#15803D,color:#14532d
     style SUB55 fill:#FFF7ED,stroke:#C2410C,color:#7c2d12
+    style SUB56 fill:#ECFDF5,stroke:#047857,color:#064e3b
+    style SUB57 fill:#EFF6FF,stroke:#1D4ED8,color:#1e3a8a
+    style SUB58 fill:#FDF4FF,stroke:#A21CAF,color:#701a75
 ```
 
 ---
@@ -2205,6 +2224,85 @@ Mesurer, demi-heure par demi-heure, le CO2 de l'électricité britannique en 202
 
 ---
 
+## De l'Entrepôt au Modèle : Data Science sur les Produits BI
+
+Trois projets de Data Science qui partent des entrepôts construits plus haut au lieu de fichiers bruts. Chacun lit une table testée par dbt (ou la copie Parquet versionnée dans son dépôt), puis suit la structure habituelle des projets de modélisation (`core`, `ingestion`, `features`, `modeling`, `evaluation`, `visualization`).
+
+| Projet | Entrepôt source | Table lue | Question | Tests | Point clé |
+|---|---|---|---|---|---|
+| **CIFCT** | CIGBR | `fct_half_hours` | Prévoir l'intensité carbone de 30 min à 24 h | 10 pytest | L'historique seul bat la prévision officielle jusqu'à 1 h ; à 24 h il ne fait pas mieux que la veille. |
+| **DVDMD** | DVBKE | `fct_rides` + `mart_station_history` | Prévoir les départs du lendemain par station | 11 pytest | Sans météo, le modèle égale une moyenne par station et jour ; avec météo, l'erreur des jours de pluie est presque divisée par deux. |
+| **WBLEX** | WBDEV | `fct_indicator_values` + `dim_country` | Expliquer l'espérance de vie d'un pays | 11 pytest | Mélanger les années d'un pays divise l'erreur apparente par deux ; sur des pays inédits, une droite vaut le boosting. |
+
+### 56. [CIFCT - Forecasting Great Britain's Carbon Intensity from the CIGBR Warehouse (Six Horizons, 17 568 Half-Hours)](https://github.com/elm-as/CIFCT)
+> **Dépôt officiel** : [`elm-as/CIFCT`](https://github.com/elm-as/CIFCT) &bull; **Source** : [`CIGBR`](https://github.com/elm-as/CIGBR) `marts.fct_half_hours`
+
+#### A. Problématique
+Jusqu'à quelle échéance l'historique de l'intensité carbone suffit-il pour la prévoir, comparé à la prévision officielle ?
+
+#### B. Démarche
+1. **Entrée** : la grille complète de `17 568` demi-heures construite et testée par CIGBR (chevauchements supprimés, heure britannique).
+2. **Découpage temporel** : apprentissage janvier-septembre 2024, test octobre-décembre ; six échéances de 30 min à 24 h.
+3. **Cible en variation** : le modèle prédit l'écart à la dernière valeur connue ; une variante ajoute le mix de production de la demi-heure visée (fuite).
+
+#### C. Résultats Clés
+- **À 1 h** : erreur absolue moyenne de **`6.0 g`** contre **`9.7 g`** pour la prévision officielle.
+- **À 24 h** : **`44.5 g`**, comme la valeur de la veille (`44.7 g`) ; il manque la météo.
+- **Fuite** : avec le mix de la demi-heure visée, le modèle « bat » la prévision officielle (`9.3 g`) en lisant presque la réponse.
+
+<p align="center">
+  <img src="images/cifct_mae_by_horizon.png" alt="CIFCT MAE by Horizon" width="75%" /><br/>
+  <sub><b>Figure 1. Erreur par échéance.</b> Le modèle passe au-dessus de la prévision officielle à partir de 2 h.</sub>
+</p>
+
+---
+
+### 57. [DVDMD - Next-Day Demand at 100 Divvy Stations from the DVBKE Warehouse (Weather as the Missing Input)](https://github.com/elm-as/DVDMD)
+> **Dépôt officiel** : [`elm-as/DVDMD`](https://github.com/elm-as/DVDMD) &bull; **Source** : [`DVBKE`](https://github.com/elm-as/DVBKE) `marts.fct_rides`
+
+#### A. Problématique
+Prévoir la veille le nombre de départs de chaque station, pour redistribuer les vélos la nuit.
+
+#### B. Démarche
+1. **Entrée** : trajets propres de `fct_rides` pour les 100 stations les plus actives, **hors des 8 identifiants renommés** relevés par le snapshot SCD2 de DVBKE ; `850 223` trajets sur 92 jours.
+2. **Variables connues la veille** : jour, jours fériés, départs à J-1, J-7, J-14, moyenne sur 7 jours ; puis météo du jour (Open-Meteo).
+3. **Découpage** : apprentissage juin-juillet, test août 2024 ; LightGBM Poisson contre deux références simples.
+
+#### C. Résultats Clés
+- **Sans météo** : `16.78` départs d'erreur par station-jour, pas mieux que la moyenne par station et jour de semaine (`16.70`).
+- **Avec météo** : **`15.19`** ; les jours de pluie passent de `28.3` à **`15.4`**, l'erreur sur le total du réseau de `10.6 %` à **`7.3 %`**.
+- **Limite** : la météo utilisée est celle observée ; en production ce serait une prévision.
+
+<p align="center">
+  <img src="images/dvdmd_august_network.png" alt="DVDMD August Network" width="75%" /><br/>
+  <sub><b>Figure 1. Août 2024.</b> Départs réels et prévus, avec la pluie en journée.</sub>
+</p>
+
+---
+
+### 58. [WBLEX - Life Expectancy from the WBDEV Warehouse: Three Ways to Validate a Country Model (212 Countries)](https://github.com/elm-as/WBLEX)
+> **Dépôt officiel** : [`elm-as/WBLEX`](https://github.com/elm-as/WBLEX) &bull; **Source** : [`WBDEV`](https://github.com/elm-as/WBDEV) `marts.fct_indicator_values`
+
+#### A. Problématique
+Le PIB par habitant, l'accès à l'électricité, la population et la région expliquent-ils l'espérance de vie d'un pays, et comment le mesurer honnêtement ?
+
+#### B. Démarche
+1. **Entrée** : le panel pays de WBDEV ; le chargement refuse toute ligne sans région, donc **aucun agrégat** ; `5 195` pays-années complètes, 212 pays.
+2. **Trois validations** : pays-années mélangées, pays inédits (groupé par pays), années futures (apprentissage jusqu'à 2018).
+3. **Référence linéaire** et résidus par pays sur 2015-2024.
+
+#### C. Résultats Clés
+- **Validation** : **`1.52`** an d'erreur en mélangé contre **`2.80`** sur des pays inédits ; une régression linéaire fait `2.84`.
+- **COVID** : appris jusqu'en 2018, le modèle surestime 2021 de **`1.15`** an en moyenne.
+- **Résidus** : la Centrafrique (`-14.4` ans) et le Soudan du Sud (`-13.4`) vivent bien moins longtemps que prévu ; le Burundi (`+10.9`) et l'Éthiopie (`+8.1`) bien plus.
+
+<p align="center">
+  <img src="images/wblex_validation_schemes.png" alt="WBLEX Validation Schemes" width="75%" /><br/>
+  <sub><b>Figure 1. Trois validations.</b> Le même modèle, trois erreurs différentes.</sub>
+</p>
+
+---
+
 ## Synthèse Comparative des Enseignements & Conclusions Déclaratives
 
 Le tableau suivant récapitule les enseignements empiriques fondamentaux dégagés par chaque système :
@@ -2261,6 +2359,9 @@ Le tableau suivant récapitule les enseignements empiriques fondamentaux dégag�
 | **HTLBK** | Hôtellerie / Revenue Management | 119 390 réservations (2 hôtels, 2015-2017) | Logistique vs LightGBM, 3 jeux de variables | **AUC 0.957 → 0.834** | Colonnes d'arrivée et doublons gonflent le score ; avant l'arrivée, le top 20 % est annulé à 85 %, mais 2017 annule plus que prévu. |
 | **MTTRF** | Mobilité / Trafic Routier | 48 204 lignes sur 52 551 heures (I-94, 2012-2018) | Semaine précédente vs LightGBM J+1 | **MAE 215 véh./h (-37 % vs naïf)** | Une ligne par heure et un jour férié sur toute la journée valent plus que la météo (2 %) ; le K-fold mélangé flatte de 11 %. |
 | **AIRQL** | Environnement / Capteurs | 9 357 heures (6 941 complètes) | Linéaire vs LightGBM, calibration unique vs hebdomadaire | **MAE CO 0.62 → 0.38 mg/m³** | Les capteurs dérivent avec la saison ; le benzène « de référence » est calculé depuis un capteur ; recalibrer chaque semaine prime sur le modèle. |
+| **CIFCT** | Énergie / Prévision Carbone | 17 568 demi-heures (entrepôt CIGBR) | LightGBM par échéance, cible en variation | **MAE 6.0 g à 1 h (officiel 9.7 g)** | L'historique suffit à 1 h ; au-delà il faut la météo, et le mix de la demi-heure visée est une fuite. |
+| **DVDMD** | Mobilité / Vélos en Libre-Service | 9 200 stations-jours (entrepôt DVBKE) | LightGBM Poisson ± météo | **MAE 16.78 → 15.19 départs** | Sans météo, pas mieux qu'une moyenne ; la pluie explique les jours manqués. |
+| **WBLEX** | Développement / Santé Publique | 5 195 pays-années (entrepôt WBDEV) | LightGBM vs linéaire, 3 validations | **MAE 1.52 → 2.80 ans** | Mélanger les années d'un pays flatte le score ; sur pays inédits, une droite vaut le boosting. |
 
 ---
 
@@ -2279,7 +2380,7 @@ L'orchestration des dépôts satellites et la cohérence de livraison entre le h
 
 ## Clonage & Reproduction Intégrale
 
-Pour cloner l'ensemble du hub et l'intégralité de ses 55 sous-modules en une seule commande :
+Pour cloner l'ensemble du hub et l'intégralité de ses 58 sous-modules en une seule commande :
 
 ```bash
 git clone --recurse-submodules https://github.com/elm-as/DataScience.git
@@ -2308,7 +2409,7 @@ Consultez **[`ELMAS.md`](./ELMAS.md)** pour le manifeste complet des règles de 
 |---|---|
 | **Auteur** | Elmas Tresor Oulobo, ElmasCore Research & Engineering |
 | **GitHub** | [@elm-as](https://github.com/elm-as) |
-| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 55 systèmes sous forme de sous-modules Git |
+| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 58 systèmes sous forme de sous-modules Git |
 | **Sous-dépôts** | `https://github.com/elm-as/<CODE>` (ex. [`elm-as/HPAVM`](https://github.com/elm-as/HPAVM), [`elm-as/RCPRB`](https://github.com/elm-as/RCPRB)) |
 
 Questions, retours ou propositions de collaboration : ouvrez une *issue* sur le dépôt parent [`elm-as/DataScience`](https://github.com/elm-as/DataScience/issues) ou sur le sous-dépôt concerné.

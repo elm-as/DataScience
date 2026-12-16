@@ -163,3 +163,12 @@
 [submodule "CIGBR"]
 	path = CIGBR
 	url = https://github.com/elm-as/CIGBR.git
+[submodule "CIFCT"]
+	path = CIFCT
+	url = https://github.com/elm-as/CIFCT.git
+[submodule "DVDMD"]
+	path = DVDMD
+	url = https://github.com/elm-as/DVDMD.git
+[submodule "WBLEX"]
+	path = WBLEX
+	url = https://github.com/elm-as/WBLEX.git
