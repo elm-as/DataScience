@@ -139,3 +139,12 @@
 [submodule "OCCDT"]
 	path = OCCDT
 	url = https://github.com/elm-as/OCCDT.git
+[submodule "HTLBK"]
+	path = HTLBK
+	url = https://github.com/elm-as/HTLBK.git
+[submodule "MTTRF"]
+	path = MTTRF
+	url = https://github.com/elm-as/MTTRF.git
+[submodule "AIRQL"]
+	path = AIRQL
+	url = https://github.com/elm-as/AIRQL.git

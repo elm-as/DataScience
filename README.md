@@ -6,15 +6,15 @@
 <br/>
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git Submodules](https://img.shields.io/badge/Git-47%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
+![Git Submodules](https://img.shields.io/badge/Git-50%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
 ![Architectural Charter](https://img.shields.io/badge/Architecture-ElmasCore%20Charter-blue?style=flat-square)
-![Status](https://img.shields.io/badge/Status-47%20Active%20Systems-6366F1?style=flat-square)
+![Status](https://img.shields.io/badge/Status-50%20Active%20Systems-6366F1?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)
 
 <br/>
 
 **"From Data to Systems"**  
-Le hub d'orchestration souverain regroupant **quarante-sept systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, prévision macroéconomique de l'inflation, valeur client e-commerce, provisionnement IARD (Schedule P), prime de risque actions, probabilités de récession, télémarketing bancaire, évaluation immobilière automatisée, satisfaction client aérienne, épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
+Le hub d'orchestration souverain regroupant **cinquante systèmes** de data science appliquée : compétitions ML Kaggle, ingénierie bancaire quantitative (LCB-FT/AML, LGD IFRS 9, cross-sell ranking, trésorerie DAB, stress-testing systémique FDIC/FRED, VaR/ES FRTB, scoring PD IFRS 9, dépôts NMD, courbe des taux IRRBB, fraude carte coût-sensible, alerte précoce de faillite d'entreprises), tarification actuarielle auto, construction de portefeuille hors-échantillon, prévision macroéconomique de l'inflation, valeur client e-commerce, provisionnement IARD (Schedule P), prime de risque actions, probabilités de récession, télémarketing bancaire, évaluation immobilière automatisée, satisfaction client aérienne, annulations hôtelières, trafic routier, capteurs de qualité de l'air, épidémiologie clinique, cybersécurité zero-day, supply chain relationnelle, économétrie agricole et climatique, énergie renouvelable et survie industrielle.
 
 </div>
 
@@ -22,7 +22,7 @@ Le hub d'orchestration souverain regroupant **quarante-sept systèmes** de data 
 
 <table align="center">
 <tr>
-<td align="center"><h2>47</h2><sub>systèmes souverains</sub></td>
+<td align="center"><h2>50</h2><sub>systèmes souverains</sub></td>
 <td align="center"><h2>38,000,000+</h2><sub>observations auditées</sub></td>
 <td align="center"><h2>0.95331</h2><sub>PCCF Public (#26 Top 2.0%)</sub></td>
 <td align="center"><h2>0.8309</h2><sub>BNBOR LambdaRank MAP@7</sub></td>
@@ -50,6 +50,9 @@ Le hub d'orchestration souverain regroupant **quarante-sept systèmes** de data 
 <td align="center"><h2>0.95 → 0.72</h2><sub>TLMKT AUC avec durée d'appel vs avant l'appel et dans le futur</sub></td>
 <td align="center"><h2>0.89 → -0.57</h2><sub>PKTLM R² enregistrements mélangés vs patients inédits</sub></td>
 <td align="center"><h2>98.7% → 29.9%</h2><sub>OCCDT LightGBM sans lumière, mélangé vs semaine suivante</sub></td>
+<td align="center"><h2>0.957 → 0.834</h2><sub>HTLBK AUC toutes colonnes mélangé vs colonnes de réservation en 2017</sub></td>
+<td align="center"><h2>403 → 347</h2><sub>MTTRF erreur les jours fériés, drapeau à minuit vs journée entière</sub></td>
+<td align="center"><h2>0.62 → 0.38</h2><sub>AIRQL MAE CO (mg/m³), calibré une fois vs chaque semaine</sub></td>
 </tr>
 </table>
 
@@ -107,6 +110,9 @@ Le hub d'orchestration souverain regroupant **quarante-sept systèmes** de data 
    - [45. TLMKT - Bank Telemarketing: Call-Duration Leakage, the 2009 Market Shift and Who to Call Next (41 188 Calls)](#45-tlmkt---bank-telemarketing-call-duration-leakage-the-2009-market-shift-and-who-to-call-next-41-188-calls)
    - [46. PKTLM - Parkinson's Telemonitoring: Patient Leakage, Unseen-Patient Error and Within-Patient Tracking (5 875 Recordings)](#46-pktlm---parkinsons-telemonitoring-patient-leakage-unseen-patient-error-and-within-patient-tracking-5-875-recordings)
    - [47. OCCDT - Room Occupancy: the Light Sensor, Week-to-Week Drift and Why Shuffled Folds Lie (20 560 Minutes)](#47-occdt---room-occupancy-the-light-sensor-week-to-week-drift-and-why-shuffled-folds-lie-20-560-minutes)
+   - [48. HTLBK - Hotel Cancellations: Check-in Leaks, Duplicate Bookings and an Honest 2017 Test (119 390 Bookings)](#48-htlbk---hotel-cancellations-check-in-leaks-duplicate-bookings-and-an-honest-2017-test-119-390-bookings)
+   - [49. MTTRF - Interstate Traffic: Repeated Hours, a Midnight-Only Holiday Flag and Day-Ahead Forecasts (48 204 Rows)](#49-mttrf---interstate-traffic-repeated-hours-a-midnight-only-holiday-flag-and-day-ahead-forecasts-48-204-rows)
+   - [50. AIRQL - Low-Cost Gas Sensors: Missing Codes, a Computed Reference and Calibration Drift (9 357 Hours)](#50-airql---low-cost-gas-sensors-missing-codes-a-computed-reference-and-calibration-drift-9-357-hours)
 4. [Synthèse Comparative des Enseignements & Conclusions Déclaratives](#synthèse-comparative-des-enseignements--conclusions-déclaratives)
 5. [Protocole de Gouvernance & Synchronisation Multi-Dépôts](#protocole-de-gouvernance--synchronisation-multi-dépôts)
 6. [Clonage & Reproduction Intégrale](#clonage--reproduction-intégrale)
@@ -179,6 +185,9 @@ flowchart TD
     ROOT --> SUB45["TLMKT (elm-as/TLMKT)"]
     ROOT --> SUB46["PKTLM (elm-as/PKTLM)"]
     ROOT --> SUB47["OCCDT (elm-as/OCCDT)"]
+    ROOT --> SUB48["HTLBK (elm-as/HTLBK)"]
+    ROOT --> SUB49["MTTRF (elm-as/MTTRF)"]
+    ROOT --> SUB50["AIRQL (elm-as/AIRQL)"]
 
     SUB1 --> P_SRC["src/ Domain Architecture"]
     SUB1 --> P_SUB["submissions/ Nelder-Mead Rank-Logit Blend"]
@@ -237,6 +246,9 @@ flowchart TD
     SUB45 --> TM_SRC["src/ Call-Duration Audit, Three Feature Sets, Logit/LightGBM, Stratified vs Forward Split & Subscriber Capture"]
     SUB46 --> PK_SRC["src/ Patient Variance Audit, Mean/Ridge/LightGBM, Recording vs Patient-Grouped K-Fold & Within-Patient Tracking"]
     SUB47 --> OC_SRC["src/ Light-Rule Audit, Sensor Ablation, Logit/LightGBM, Shuffled vs Official Test Weeks & Sensor Drift"]
+    SUB48 --> HT_SRC["src/ Status & Check-in Leak Audit, Three Feature Sets, Logit/LightGBM, Shuffled vs 2017 Arrivals"]
+    SUB49 --> MT_SRC["src/ Hourly Grid Repair, Whole-Day Holidays, Naive/LightGBM Day-Ahead, Shuffled vs Final Year"]
+    SUB50 --> AQ_SRC["src/ -200 & Benzene Audit, Linear/LightGBM CO Calibration, Shuffled vs Once vs Weekly"]
 
     style ROOT fill:#EEF2FF,stroke:#6366F1,color:#1e1b4b
     style SUB1 fill:#ECFDF5,stroke:#10B981,color:#064e3b
@@ -286,6 +298,9 @@ flowchart TD
     style SUB45 fill:#EFF6FF,stroke:#1D4ED8,color:#1e3a8a
     style SUB46 fill:#FFF1F2,stroke:#BE123C,color:#881337
     style SUB47 fill:#FFFBEB,stroke:#D97706,color:#78350f
+    style SUB48 fill:#EFF6FF,stroke:#1D4ED8,color:#1e3a8a
+    style SUB49 fill:#F0FDF4,stroke:#15803D,color:#14532d
+    style SUB50 fill:#FFF1F2,stroke:#BE123C,color:#881337
 ```
 
 ---
@@ -1932,6 +1947,111 @@ Détecter la présence dans un bureau pour piloter chauffage et éclairage. Donn
 
 ---
 
+### 48. [HTLBK - Hotel Cancellations: Check-in Leaks, Duplicate Bookings and an Honest 2017 Test (119 390 Bookings)](https://github.com/elm-as/HTLBK)
+> **Dépôt officiel** : [`elm-as/HTLBK`](https://github.com/elm-as/HTLBK) &bull; **Cible** : `Annulation d'une Réservation d'Hôtel`
+
+#### A. Problématique Hôtellerie
+Prévoir les annulations pour piloter la surréservation. Données : Hotel Booking Demand (Antonio, Almeida & Nunes, 2019), 119 390 réservations d'un hôtel urbain et d'un hôtel balnéaire au Portugal, arrivées de juillet 2015 à août 2017, 37.0 % d'annulations.
+
+#### B. Démarche : Audit des Fuites, Trois Jeux de Variables & Test 2017
+1. **Audit (`booking_loader.py`)** : `reservation_status` recopie la cible ; **`31 994`** lignes en double ; colonnes remplies à l'arrivée (chambre attribuée, parking, modifications, pays).
+2. **Modèles (`cancellation_models.py`)** : logistique et LightGBM sur toutes les colonnes, sans colonnes d'arrivée, puis colonnes connues à la réservation seulement.
+3. **Protocoles** : K-fold mélangé sur toutes les années contre apprentissage 2015-2016 et test sur les arrivées 2017.
+
+#### C. Résultats Métriques Clés
+- **AUC** : **`0.957`** (toutes colonnes, mélangé) contre **`0.834`** (colonnes de réservation, 2017).
+- **Parking demandé** : **`0 %`** d'annulation ; chambre changée : `5.4 %` ; pays Portugal : `56.6 %` contre `23.6 %`.
+- **Top 20 % des réservations 2017** : **`85.4 %`** annulées, contre `38.7 %` en moyenne.
+
+<p align="center">
+  <img src="images/htlbk_auc_by_setting.png" alt="HTLBK AUC by Setting" width="82%" /><br/>
+  <sub><b>Figure 1. AUC par Protocole.</b> Colonnes d'arrivée et K-fold mélangé gonflent le score.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Un modèle d'annulation ne peut utiliser que ce qui est connu à la réservation** : le reste décrit les clients venus.
+> 2. **Les doublons et le mélange des années ajoutent 0.08 d'AUC.**
+> 3. **2017 annule plus** : tous les modèles sous-estiment le taux de 4 à 7 points, il faut recalibrer avant de surréserver.
+
+<p align="center">
+  <img src="images/htlbk_checkin_signals.png" alt="HTLBK Check-in Signals" width="90%" /><br/>
+  <sub><b>Figure 2. Signaux d'Arrivée.</b> Taux d'annulation par mois et selon les colonnes remplies à l'arrivée.</sub>
+</p>
+
+---
+
+### 49. [MTTRF - Interstate Traffic: Repeated Hours, a Midnight-Only Holiday Flag and Day-Ahead Forecasts (48 204 Rows)](https://github.com/elm-as/MTTRF)
+> **Dépôt officiel** : [`elm-as/MTTRF`](https://github.com/elm-as/MTTRF) &bull; **Cible** : `Véhicules par Heure, Prévision à J+1`
+
+#### A. Problématique Mobilité
+Prévoir le trafic horaire du lendemain sur l'I-94 (Minneapolis-St Paul). Données : UCI Metro Interstate Traffic Volume (Hogue, 2019), octobre 2012 à septembre 2018, avec météo et jours fériés.
+
+#### B. Démarche : Réparation de la Grille, Jours Fériés & Dernière Année
+1. **Audit (`traffic_loader.py`)** : **`7 629`** heures répétées, **`11 976`** heures manquantes (59 % de 2015), températures à 0 K, jour férié noté seulement sur la ligne de minuit (61 lignes).
+2. **Modèles (`traffic_models.py`)** : même heure la semaine précédente contre LightGBM (calendrier, décalages 24 h et 168 h, jour férié ; météo observée en option).
+3. **Protocoles** : K-fold mélangé sur lignes brutes, sur heures uniques, puis test sur la dernière année.
+
+#### C. Résultats Métriques Clés
+- **MAE LightGBM** : **`193`** (mélangé, lignes brutes), `202` (heures uniques), **`215`** véhicules/h sur la dernière année, contre `343` pour la référence naïve.
+- **Jours fériés** : erreur **`403`** avec le drapeau brut, **`347`** avec la journée entière.
+- **Météo observée** : seulement `-1.9 %` d'erreur, alors qu'elle n'est pas connue la veille.
+
+<p align="center">
+  <img src="images/mttrf_error_by_setting.png" alt="MTTRF Error by Setting" width="90%" /><br/>
+  <sub><b>Figure 1. Erreur par Protocole.</b> Même modèle, trois validations ; jours fériés contre autres jours.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Le trafic, c'est surtout le calendrier et la semaine précédente** : LightGBM bat la règle naïve de 37 %.
+> 2. **Le gain vient de la réparation des données** : une ligne par heure et un jour férié sur toute la journée.
+> 3. **La météo vaut 2 % au mieux.**
+
+<p align="center">
+  <img src="images/mttrf_thanksgiving_week.png" alt="MTTRF Thanksgiving Week" width="85%" /><br/>
+  <sub><b>Figure 2. Semaine de Thanksgiving 2017.</b> La règle naïve place une heure de pointe sur le jour férié.</sub>
+</p>
+
+---
+
+### 50. [AIRQL - Low-Cost Gas Sensors: Missing Codes, a Computed Reference and Calibration Drift (9 357 Hours)](https://github.com/elm-as/AIRQL)
+> **Dépôt officiel** : [`elm-as/AIRQL`](https://github.com/elm-as/AIRQL) &bull; **Cible** : `CO de Référence à partir de Capteurs Bon Marché`
+
+#### A. Problématique Environnement
+Remplacer un analyseur certifié par cinq capteurs à oxyde métallique. Données : UCI Air Quality (De Vito et al., 2008), relevés horaires de mars 2004 à avril 2005 dans une ville italienne.
+
+#### B. Démarche : Audit, Calibration Unique & Recalibration Hebdomadaire
+1. **Audit (`air_loader.py`)** : code `-200` pour les valeurs manquantes (18 % du CO, 90 % des NMHC) ; le benzène « de référence » est une courbe du capteur PT08.S2 (**R² `0.99998`**).
+2. **Modèles (`calibration_models.py`)** : régression linéaire et LightGBM ; capteurs seuls, avec météo, avec NOx/NO2 de référence.
+3. **Protocoles** : K-fold mélangé sur l'année, calibration une fois sur les 4 premières semaines, recalibration chaque semaine sur les 4 précédentes.
+
+#### C. Résultats Métriques Clés
+- **MAE linéaire** : **`0.33`** mg/m³ (mélangé), **`0.62`** (calibré une fois), **`0.38`** (chaque semaine).
+- **Biais de la calibration de mars** : **`-0.94`** mg/m³ en décembre.
+- **Recalibré chaque semaine**, le modèle linéaire vaut LightGBM (`0.376` contre `0.382`).
+
+<p align="center">
+  <img src="images/airql_mae_by_setting.png" alt="AIRQL MAE by Setting" width="88%" /><br/>
+  <sub><b>Figure 1. Erreur par Protocole.</b> Trois jeux de variables, deux modèles, trois validations.</sub>
+</p>
+
+#### D. Conclusion en Clair
+> [!IMPORTANT]
+> **Ce que montre l'étude concrètement** :
+> 1. **Le K-fold mélangé cache la dérive** des capteurs en mettant l'hiver dans l'apprentissage.
+> 2. **Une calibration unique lit trop bas dès novembre.**
+> 3. **Recalibrer chaque semaine compte plus que le choix du modèle.**
+
+<p align="center">
+  <img src="images/airql_monthly_drift.png" alt="AIRQL Monthly Drift" width="80%" /><br/>
+  <sub><b>Figure 2. Biais Mensuel.</b> Calibration de mars contre recalibration hebdomadaire.</sub>
+</p>
+
+---
+
 ## Synthèse Comparative des Enseignements & Conclusions Déclaratives
 
 Le tableau suivant récapitule les enseignements empiriques fondamentaux dégagés par chaque système :
@@ -1985,6 +2105,9 @@ Le tableau suivant récapitule les enseignements empiriques fondamentaux dégag�
 | **TLMKT** | Marketing Bancaire | 41 188 appels (2008-2010) | Logistique vs LightGBM, 3 jeux de variables | **AUC 0.951 → 0.722** | La durée d'appel n'existe qu'après l'appel et 2009 change le marché ; avant l'appel, le top 20 % touche 41 % des souscripteurs (1.9 appel par souscription). |
 | **PKTLM** | Santé Connectée / Neurologie | 5 875 enregistrements (42 patients) | Moyenne, ridge, LightGBM, CV par patient | **R² 0.89 → -0.57** | Le score publié reconnaît le patient ; sur un patient inédit, la voix ne bat pas la moyenne et ne suit pas son évolution (r 0.02). |
 | **OCCDT** | Bâtiment Intelligent | 20 560 minutes (3 périodes) | Règle de lumière, logistique, LightGBM | **98.6 % pour un seuil de lumière** | Sans lumière, LightGBM passe de 98.7 % (mélangé) à 29.9 % la semaine suivante : la pièce vide dérive vers les niveaux d'une pièce occupée. |
+| **HTLBK** | Hôtellerie / Revenue Management | 119 390 réservations (2 hôtels, 2015-2017) | Logistique vs LightGBM, 3 jeux de variables | **AUC 0.957 → 0.834** | Colonnes d'arrivée et doublons gonflent le score ; avant l'arrivée, le top 20 % est annulé à 85 %, mais 2017 annule plus que prévu. |
+| **MTTRF** | Mobilité / Trafic Routier | 48 204 lignes sur 52 551 heures (I-94, 2012-2018) | Semaine précédente vs LightGBM J+1 | **MAE 215 véh./h (-37 % vs naïf)** | Une ligne par heure et un jour férié sur toute la journée valent plus que la météo (2 %) ; le K-fold mélangé flatte de 11 %. |
+| **AIRQL** | Environnement / Capteurs | 9 357 heures (6 941 complètes) | Linéaire vs LightGBM, calibration unique vs hebdomadaire | **MAE CO 0.62 → 0.38 mg/m³** | Les capteurs dérivent avec la saison ; le benzène « de référence » est calculé depuis un capteur ; recalibrer chaque semaine prime sur le modèle. |
 
 ---
 
@@ -2003,7 +2126,7 @@ L'orchestration des dépôts satellites et la cohérence de livraison entre le h
 
 ## Clonage & Reproduction Intégrale
 
-Pour cloner l'ensemble du hub et l'intégralité de ses 47 sous-modules en une seule commande :
+Pour cloner l'ensemble du hub et l'intégralité de ses 50 sous-modules en une seule commande :
 
 ```bash
 git clone --recurse-submodules https://github.com/elm-as/DataScience.git
@@ -2032,7 +2155,7 @@ Consultez **[`ELMAS.md`](./ELMAS.md)** pour le manifeste complet des règles de 
 |---|---|
 | **Auteur** | Elmas Tresor Oulobo, ElmasCore Research & Engineering |
 | **GitHub** | [@elm-as](https://github.com/elm-as) |
-| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 47 systèmes sous forme de sous-modules Git |
+| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 50 systèmes sous forme de sous-modules Git |
 | **Sous-dépôts** | `https://github.com/elm-as/<CODE>` (ex. [`elm-as/HPAVM`](https://github.com/elm-as/HPAVM), [`elm-as/RCPRB`](https://github.com/elm-as/RCPRB)) |
 
 Questions, retours ou propositions de collaboration : ouvrez une *issue* sur le dépôt parent [`elm-as/DataScience`](https://github.com/elm-as/DataScience/issues) ou sur le sous-dépôt concerné.
