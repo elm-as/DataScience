@@ -172,3 +172,18 @@
 [submodule "WBLEX"]
 	path = WBLEX
 	url = https://github.com/elm-as/WBLEX.git
+[submodule "GTNOX"]
+	path = GTNOX
+	url = https://github.com/elm-as/GTNOX.git
+[submodule "SPCTC"]
+	path = SPCTC
+	url = https://github.com/elm-as/SPCTC.git
+[submodule "HARSM"]
+	path = HARSM
+	url = https://github.com/elm-as/HARSM.git
+[submodule "CVTYP"]
+	path = CVTYP
+	url = https://github.com/elm-as/CVTYP.git
+[submodule "USGEQ"]
+	path = USGEQ
+	url = https://github.com/elm-as/USGEQ.git
