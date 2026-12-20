@@ -187,3 +187,18 @@
 [submodule "USGEQ"]
 	path = USGEQ
 	url = https://github.com/elm-as/USGEQ.git
+[submodule "OBSYN"]
+	path = OBSYN
+	url = https://github.com/elm-as/OBSYN.git
+[submodule "CRVAN"]
+	path = CRVAN
+	url = https://github.com/elm-as/CRVAN.git
+[submodule "NWSPP"]
+	path = NWSPP
+	url = https://github.com/elm-as/NWSPP.git
+[submodule "HHPWR"]
+	path = HHPWR
+	url = https://github.com/elm-as/HHPWR.git
+[submodule "EUSTX"]
+	path = EUSTX
+	url = https://github.com/elm-as/EUSTX.git

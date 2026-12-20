@@ -6,15 +6,15 @@
 <br/>
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git Submodules](https://img.shields.io/badge/Git-63%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
+![Git Submodules](https://img.shields.io/badge/Git-68%20Submodules%20Hub-F05032?style=flat-square&logo=git&logoColor=white)
 ![Architectural Charter](https://img.shields.io/badge/Architecture-ElmasCore%20Charter-blue?style=flat-square)
-![Status](https://img.shields.io/badge/Status-63%20Active%20Systems-6366F1?style=flat-square)
+![Status](https://img.shields.io/badge/Status-68%20Active%20Systems-6366F1?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)
 
 <br/>
 
 **"From Data to Systems"**  
-Un hub de **63 systèmes** de data science appliquée et d'ingénierie de données, chacun dans son propre dépôt Git (sous-module), avec ses tests, son notebook de reproduction et ses figures. Les projets sont rangés en neuf domaines : banque et conformité, marchés et macroéconomie, assurance, santé, industrie et énergie, environnement et mobilité, client et société, data engineering, et data science sur les entrepôts construits par le hub.
+Un hub de **68 systèmes** de data science appliquée et d'ingénierie de données, chacun dans son propre dépôt Git (sous-module), avec ses tests, son notebook de reproduction et ses figures. Les projets sont rangés en neuf domaines : banque et conformité, marchés et macroéconomie, assurance, santé, industrie et énergie, environnement et mobilité, client et société, data engineering, et data science sur les entrepôts construits par le hub.
 
 </div>
 
@@ -22,18 +22,18 @@ Un hub de **63 systèmes** de data science appliquée et d'ingénierie de donné
 
 <table align="center">
 <tr>
-<td align="center"><h2>63</h2><sub>systèmes, 9 domaines</sub></td>
-<td align="center"><h2>38,000,000+</h2><sub>observations auditées</sub></td>
+<td align="center"><h2>68</h2><sub>systèmes, 9 domaines</sub></td>
+<td align="center"><h2>40,000,000+</h2><sub>observations auditées</sub></td>
 <td align="center"><h2>0.95331</h2><sub>PCCF, Kaggle public (#26, top 2 %)</sub></td>
 <td align="center"><h2>99.89 %</h2><sub>ATMLO, disponibilité de 111 DAB</sub></td>
 <td align="center"><h2>137.8 %</h2><sub>MTPLP, S/P de l'assureur GLM antisélectionné</sub></td>
 </tr>
 <tr>
-<td align="center"><h2>99.2 → 95.4 %</h2><sub>HARSM, exactitude sur fenêtres mélangées vs personnes inédites</sub></td>
-<td align="center"><h2>2.97 → 9.16</h2><sub>GTNOX, erreur NOx mélangée vs année suivante</sub></td>
-<td align="center"><h2>21.5 vs 4.7 K</h2><sub>SPCTC, Tc réelle vs prédite d'une famille inconnue</sub></td>
-<td align="center"><h2>87.6 → 40.6 %</h2><sub>CVTYP, exactitude aléatoire vs zone jamais vue</sub></td>
-<td align="center"><h2>M1.1 vs M4.6</h2><sub>USGEQ, seuil de complétude Californie vs monde</sub></td>
+<td align="center"><h2>85.3 → 52.4 %</h2><sub>OBSYN, exactitude toutes lignes vs lignes réelles</sub></td>
+<td align="center"><h2>119 vs 121</h2><sub>CRVAN, assurés trouvés vs gagnant de 2000</sub></td>
+<td align="center"><h2>+28 %</h2><sub>HHPWR, gain sur « comme la semaine dernière »</sub></td>
+<td align="center"><h2>0.738 = 0.738</h2><sub>NWSPP, AUC aléatoire vs chronologique</sub></td>
+<td align="center"><h2>0.028 pp</h2><sub>EUSTX, écart UE27 reconstruite vs publiée</sub></td>
 </tr>
 </table>
 
@@ -47,13 +47,13 @@ Un hub de **63 systèmes** de data science appliquée et d'ingénierie de donné
 4. [Monographies par Domaine](#monographies-par-domaine)
    - [Banque, Crédit & Conformité (1-12)](#banque-crédit--conformité-1-12)
    - [Marchés, ALM & Macroéconomie (13-22)](#marchés-alm--macroéconomie-13-22)
-   - [Assurance & Actuariat (23-25)](#assurance--actuariat-23-25)
-   - [Santé & Capteurs Humains (26-31)](#santé--capteurs-humains-26-31)
-   - [Industrie, Énergie & Matériaux (32-40)](#industrie-énergie--matériaux-32-40)
-   - [Environnement, Territoire & Mobilité (41-45)](#environnement-territoire--mobilité-41-45)
-   - [Client, Commerce & Société (46-54)](#client-commerce--société-46-54)
-   - [Business Intelligence & Data Engineering (55-60)](#business-intelligence--data-engineering-55-60)
-   - [De l'Entrepôt au Modèle : Data Science sur les Produits BI (61-63)](#de-lentrepôt-au-modèle--data-science-sur-les-produits-bi-61-63)
+   - [Assurance & Actuariat (23-26)](#assurance--actuariat-23-26)
+   - [Santé & Capteurs Humains (27-33)](#santé--capteurs-humains-27-33)
+   - [Industrie, Énergie & Matériaux (34-43)](#industrie-énergie--matériaux-34-43)
+   - [Environnement, Territoire & Mobilité (44-48)](#environnement-territoire--mobilité-44-48)
+   - [Client, Commerce & Société (49-58)](#client-commerce--société-49-58)
+   - [Business Intelligence & Data Engineering (59-65)](#business-intelligence--data-engineering-59-65)
+   - [De l'Entrepôt au Modèle : Data Science sur les Produits BI (66-68)](#de-lentrepôt-au-modèle--data-science-sur-les-produits-bi-66-68)
 5. [Protocole de Gouvernance & Synchronisation Multi-Dépôts](#protocole-de-gouvernance--synchronisation-multi-dépôts)
 6. [Clonage & Reproduction Intégrale](#clonage--reproduction-intégrale)
 7. [La Charte de Développement ElmasCore](#la-charte-de-développement-elmascore)
@@ -73,7 +73,7 @@ Le dépôt `DataScience/` n'est pas un catalogue hétérogène de scripts expér
 
 ## Catalogue par Domaine
 
-Les 63 systèmes sont rangés en neuf domaines. Chaque ligne renvoie à sa monographie dans ce document et à son dépôt.
+Les 68 systèmes sont rangés en neuf domaines. Chaque ligne renvoie à sa monographie dans ce document et à son dépôt.
 
 ### Banque, Crédit & Conformité
 
@@ -120,6 +120,7 @@ Tarification, provisionnement et assurance paramétrique.
 | 23 | [**MTPLP**](#23-mtplp---motor-tpl-pricing-glm-vs-lightgbm-tariffs--adverse-selection-fremtpl2-678k-policies) | Tarification Assurance Auto | 668 896 polices (freMTPL2) | GLM Poisson/Gamma vs LightGBM + Tweedie | **Gini 0.296 → 0.328 · S/P 137.8 %** | Le risque se lit dans la fréquence, pas le montant ; face à un tarif LightGBM, l'assureur GLM attire les risques sous-tarifés et finit à 137.8 % de S/P. |
 | 24 | [**LRSCP**](#24-lrscp---loss-reserving-on-cas-schedule-p-chain-ladder-mack-odp-bootstrap-and-lightgbm-vs-booked-reserves-374-triangles) | Provisionnement IARD | 374 triangles Schedule P × 6 branches (779 compagnies) | Chain-ladder, Cape Cod, Mack, bootstrap ODP, LightGBM mutualisé | **21.6 % erreur médiane · 66.8 % couverture à 90 %** | Les charges déclarées battent les paiements (57.8 % des triangles) ; les fourchettes Mack et ODP sont trop étroites et les provisions de 1997 redondantes de +8.7 %. |
 | 25 | [**AGCRS**](#25-agcrs---global-agricultural-yield-climate-shocks--parametric-crop-insurance) | Agronomie & Climat | 13 130 panel unique (101 pays) | Ridge FE + Conformal Adaptatif | **0.9658 R² · 89.77% PICP** | Dédupliquer -53.51 % révèle la vraie résilience ; Sorgho & Maïs subissent le choc sécheresse (-6.3 % à -7.4 %) et l'Afrique un risque FN de 7.80 %. |
+| 26 | [**CRVAN**](#26-crvan---coil-2000-caravan-insurance-challenge-replayed-with-bootstrap-intervals-5-822--4-000-customers) | Marketing Assurance / Ciblage | 5 822 + 4 000 clients (CoIL 2000) | Règle à 2 variables, Bayes naïf, logistique, LightGBM, bootstrap | **119 assurés sur 800 (gagnant : 121)** | Un modèle moderne atterrit au niveau du gagnant de 2000 ; l'écart entre bons modèles reste dans le bruit (90 % : 104 à 138). |
 
 ### Santé & Capteurs Humains
 
@@ -127,12 +128,13 @@ Imagerie, épidémiologie, réadmissions, télésurveillance et capteurs portés
 
 | # | Projet | Domaine d'application | Données | Modèles / Outils | Résultat clé | Conclusion |
 |---:|---|---|---|---|---|---|
-| 26 | [**Pneumonia**](#26-pneumonia---pediatric-chest-radiography-deep-diagnostic-system) | IA Clinique Pédiatrique | 5 856 radiographies | ResNet-18 + Tête MLP + Youden | **99.23% Sensibilité** (390 cas) | La perte asymétrique garantit zéro omission virale (100%) ; Grad-CAM valide les foyers de condensation anatomiques. |
-| 27 | [**CHDCF**](#27-chdcf---clinical-heart-disease-calibration--fairness-cdc-brfss-2022) | Épidémiologie Cardiaque | 246 022 adultes (BRFSS) | LightGBM + Isotonic + SHAP | **0.8861 AUC · 0.00017 ECE** | La calibration isotonique au seuil 0.0909 triple la sensibilité clinique (68.60 %) tout en auditant les proxys et l'équité. |
-| 28 | [**HREOP**](#28-hreop---hospital-30-day-readmission--clinical-triage-optimization-130-us-hospitals) | Clinique & Triage HRRP | 99 343 séjours (69 990 patients) | LightGBM Patient GroupKFold | **0.6787 AUC · +$4.42M HRRP** | Purger décès/hospice et grouper par patient élimine 41.57 % de fuite ; le Top 15 % maximise l'économie nette. |
-| 29 | [**PKTLM**](#29-pktlm---parkinsons-telemonitoring-patient-leakage-unseen-patient-error-and-within-patient-tracking-5-875-recordings) | Santé Connectée / Neurologie | 5 875 enregistrements (42 patients) | Moyenne, ridge, LightGBM, CV par patient | **R² 0.89 → -0.57** | Le score publié reconnaît le patient ; sur un patient inédit, la voix ne bat pas la moyenne et ne suit pas son évolution (r 0.02). |
-| 30 | [**HARSM**](#30-harsm---smartphone-activity-recognition-shuffled-windows-vs-people-the-model-has-never-seen-10-299-windows-30-volunteers) | Santé connectée / Capteurs portés | 10 299 fenêtres (30 volontaires) | Logistique vs LightGBM, CV par personne | **Exactitude 99.2 % → 95.4 %** | Mélanger les fenêtres cache 5/6 des erreurs ; sur une personne inédite la logistique gagne, et assis/debout reste la faiblesse. |
-| 31 | [**ISML**](#31-isml---impact-of-social-media-on-life-architecture-tri-cohortes--6-532-sujets-sur-113-pays) | Chronobiologie & Dépression | 6 532 sujets (113 pays) | GBDT Pondéré + Youden + OLS | **0.9962 Dépression AUC / 98.69% Acc** | Le ratio écran/sommeil > 1.0 déclenche +179% de stress ; l'activité physique constitue un bouclier protecteur (-84% de dépression). |
+| 27 | [**Pneumonia**](#27-pneumonia---pediatric-chest-radiography-deep-diagnostic-system) | IA Clinique Pédiatrique | 5 856 radiographies | ResNet-18 + Tête MLP + Youden | **99.23% Sensibilité** (390 cas) | La perte asymétrique garantit zéro omission virale (100%) ; Grad-CAM valide les foyers de condensation anatomiques. |
+| 28 | [**CHDCF**](#28-chdcf---clinical-heart-disease-calibration--fairness-cdc-brfss-2022) | Épidémiologie Cardiaque | 246 022 adultes (BRFSS) | LightGBM + Isotonic + SHAP | **0.8861 AUC · 0.00017 ECE** | La calibration isotonique au seuil 0.0909 triple la sensibilité clinique (68.60 %) tout en auditant les proxys et l'équité. |
+| 29 | [**HREOP**](#29-hreop---hospital-30-day-readmission--clinical-triage-optimization-130-us-hospitals) | Clinique & Triage HRRP | 99 343 séjours (69 990 patients) | LightGBM Patient GroupKFold | **0.6787 AUC · +$4.42M HRRP** | Purger décès/hospice et grouper par patient élimine 41.57 % de fuite ; le Top 15 % maximise l'économie nette. |
+| 30 | [**PKTLM**](#30-pktlm---parkinsons-telemonitoring-patient-leakage-unseen-patient-error-and-within-patient-tracking-5-875-recordings) | Santé Connectée / Neurologie | 5 875 enregistrements (42 patients) | Moyenne, ridge, LightGBM, CV par patient | **R² 0.89 → -0.57** | Le score publié reconnaît le patient ; sur un patient inédit, la voix ne bat pas la moyenne et ne suit pas son évolution (r 0.02). |
+| 31 | [**HARSM**](#31-harsm---smartphone-activity-recognition-shuffled-windows-vs-people-the-model-has-never-seen-10-299-windows-30-volunteers) | Santé connectée / Capteurs portés | 10 299 fenêtres (30 volontaires) | Logistique vs LightGBM, CV par personne | **Exactitude 99.2 % → 95.4 %** | Mélanger les fenêtres cache 5/6 des erreurs ; sur une personne inédite la logistique gagne, et assis/debout reste la faiblesse. |
+| 32 | [**ISML**](#32-isml---impact-of-social-media-on-life-architecture-tri-cohortes--6-532-sujets-sur-113-pays) | Chronobiologie & Dépression | 6 532 sujets (113 pays) | GBDT Pondéré + Youden + OLS | **0.9962 Dépression AUC / 98.69% Acc** | Le ratio écran/sommeil > 1.0 déclenche +179% de stress ; l'activité physique constitue un bouclier protecteur (-84% de dépression). |
+| 33 | [**OBSYN**](#33-obsyn---obesity-levels-survey-separating-515-real-answers-from-1-596-synthetic-rows-uci-544) | Santé publique / Données synthétiques | 2 111 lignes, dont 515 réelles (24.4 %) | Logistique vs LightGBM, 4 validations, détecteur de lignes synthétiques | **Exactitude 85.3 % → 52.4 %** | 76 % des lignes sont générées par SMOTE ; sur les seules lignes réelles, les habitudes de vie battent à peine la classe majoritaire (55.7 %). |
 
 ### Industrie, Énergie & Matériaux
 
@@ -140,15 +142,16 @@ Maintenance, émissions, prix de l'électricité, bâtiments, matériaux, qualit
 
 | # | Projet | Domaine d'application | Données | Modèles / Outils | Résultat clé | Conclusion |
 |---:|---|---|---|---|---|---|
-| 32 | [**CBMX**](#32-cbmx---condition-based-maintenance--survival-intelligence) | Survie & Maintenance | 200 moteurs (NASA FD001) | LightGBM GroupKFold + KM | **18.31 RMSE · 10.05 NASA Score** | La maintenance optimisée au seuil 0.90 réduit le coût attendu à 810 €/unité. |
-| 33 | [**GTNOX**](#33-gtnox---a-nox-soft-sensor-for-a-gas-turbine-tested-on-later-years-36-733-hours-2011-2015) | Industrie / Émissions | 36 733 heures (turbine à gaz, 2011-2015) | Ridge vs LightGBM, recalibrage hebdomadaire | **MAE NOx 2.97 → 9.16 → 4.90 mg/m³** | Le mélange des heures flatte le modèle par trois ; l'usine change en 2014, et seul un recalage régulier sur une mesure réelle tient la précision. |
-| 34 | [**ERGF**](#34-ergf---european-renewable-grid--price-forecasting) | Énergie & Prix Spot | 8 784 heures (DE-LU 2024) | DML Merit-Order + Conformal | **`-3.176 €/GW` · 90.88% PICP** | Chaque GW renouvelable comprime causalement le prix spot ; 457 h de prix négatifs observées. |
-| 35 | [**ENAPL**](#35-enapl---appliance-energy-random-vs-forward-split-a-built-in-random-feature-and-skill-over-persistence-19-735-readings) | Énergie / Bâtiment | 19 735 relevés de 10 min (137 jours) | Persistance, veille, LightGBM capteurs vs historique | **+17 % sur la persistance à 1 h (chronologique)** | Les capteurs seuls passent de +40 % à -34 % quand on teste dans le futur ; la colonne aléatoire finit dernière, seul l'historique de charge prévoit. |
-| 36 | [**OCCDT**](#36-occdt---room-occupancy-the-light-sensor-week-to-week-drift-and-why-shuffled-folds-lie-20-560-minutes) | Bâtiment Intelligent | 20 560 minutes (3 périodes) | Règle de lumière, logistique, LightGBM | **98.6 % pour un seuil de lumière** | Sans lumière, LightGBM passe de 98.7 % (mélangé) à 29.9 % la semaine suivante : la pièce vide dérive vers les niveaux d'une pièce occupée. |
-| 37 | [**CNCST**](#37-cncst---concrete-strength-mix-grouped-validation-monotone-gradient-boosting-and-age-extrapolation-1-030-specimens) | Génie Civil / Matériaux | 1 030 éprouvettes (428 formulations) | Loi d'Abrams, ridge, LightGBM, LightGBM monotone | **RMSE 5.16 MPa · R² 0.90 sur formulations inédites** | Le K-fold mélangé flatte LightGBM de 26 % ; la contrainte monotone supprime les incohérences d'âge, mais aucun modèle n'extrapole à 90 jours (biais -13 MPa). |
-| 38 | [**SPCTC**](#38-spctc---superconductor-critical-temperature-repeated-materials-grouped-folds-and-undiscovered-families-21-263-records) | Matériaux / Supraconducteurs | 21 263 mesures (15 542 formules) | LightGBM, 3 K-fold, une famille retirée | **RMSE 9.26 → 12.83 K · fer : 21.5 vs 4.7 K** | Le score habituel mesure les variantes de composés connus ; une famille inconnue est prédite comme un matériau ordinaire. |
-| 39 | [**WNQLT**](#39-wnqlt---wine-quality-duplicate-audit-ordinal-grade-models-and-colour-transfer-6-497-wines) | Agroalimentaire / Qualité | 6 497 vins (5 320 distincts) | Ridge arrondie, logit ordinal, LightGBM | **Kappa 0.548 groupé · 0.628 mélangé** | Un tiers des lignes sont des copies exactes ; seul LightGBM en profite (0.79 contre 0.55 sur les copies) et un modèle entraîné sur le blanc ne note pas le rouge (0.18). |
-| 40 | [**NIDSZ**](#40-nidsz---network-intrusion-detection--zero-day-generalization-unsw-nb15) | Cybersécurité Zero-Day | 257 673 flux (UNSW-NB15) | LightGBM Platt + LOAO | **80.77% @ 0.1% FPR · 143k/s** | L'ablation des raccourcis lab accélère le débit (+42 %) et renforce le zero-day `Exploits`/`Worms`, mais `Shellcode` reste fragile. |
+| 34 | [**CBMX**](#34-cbmx---condition-based-maintenance--survival-intelligence) | Survie & Maintenance | 200 moteurs (NASA FD001) | LightGBM GroupKFold + KM | **18.31 RMSE · 10.05 NASA Score** | La maintenance optimisée au seuil 0.90 réduit le coût attendu à 810 €/unité. |
+| 35 | [**GTNOX**](#35-gtnox---a-nox-soft-sensor-for-a-gas-turbine-tested-on-later-years-36-733-hours-2011-2015) | Industrie / Émissions | 36 733 heures (turbine à gaz, 2011-2015) | Ridge vs LightGBM, recalibrage hebdomadaire | **MAE NOx 2.97 → 9.16 → 4.90 mg/m³** | Le mélange des heures flatte le modèle par trois ; l'usine change en 2014, et seul un recalage régulier sur une mesure réelle tient la précision. |
+| 36 | [**ERGF**](#36-ergf---european-renewable-grid--price-forecasting) | Énergie & Prix Spot | 8 784 heures (DE-LU 2024) | DML Merit-Order + Conformal | **`-3.176 €/GW` · 90.88% PICP** | Chaque GW renouvelable comprime causalement le prix spot ; 457 h de prix négatifs observées. |
+| 37 | [**ENAPL**](#37-enapl---appliance-energy-random-vs-forward-split-a-built-in-random-feature-and-skill-over-persistence-19-735-readings) | Énergie / Bâtiment | 19 735 relevés de 10 min (137 jours) | Persistance, veille, LightGBM capteurs vs historique | **+17 % sur la persistance à 1 h (chronologique)** | Les capteurs seuls passent de +40 % à -34 % quand on teste dans le futur ; la colonne aléatoire finit dernière, seul l'historique de charge prévoit. |
+| 38 | [**OCCDT**](#38-occdt---room-occupancy-the-light-sensor-week-to-week-drift-and-why-shuffled-folds-lie-20-560-minutes) | Bâtiment Intelligent | 20 560 minutes (3 périodes) | Règle de lumière, logistique, LightGBM | **98.6 % pour un seuil de lumière** | Sans lumière, LightGBM passe de 98.7 % (mélangé) à 29.9 % la semaine suivante : la pièce vide dérive vers les niveaux d'une pièce occupée. |
+| 39 | [**CNCST**](#39-cncst---concrete-strength-mix-grouped-validation-monotone-gradient-boosting-and-age-extrapolation-1-030-specimens) | Génie Civil / Matériaux | 1 030 éprouvettes (428 formulations) | Loi d'Abrams, ridge, LightGBM, LightGBM monotone | **RMSE 5.16 MPa · R² 0.90 sur formulations inédites** | Le K-fold mélangé flatte LightGBM de 26 % ; la contrainte monotone supprime les incohérences d'âge, mais aucun modèle n'extrapole à 90 jours (biais -13 MPa). |
+| 40 | [**SPCTC**](#40-spctc---superconductor-critical-temperature-repeated-materials-grouped-folds-and-undiscovered-families-21-263-records) | Matériaux / Supraconducteurs | 21 263 mesures (15 542 formules) | LightGBM, 3 K-fold, une famille retirée | **RMSE 9.26 → 12.83 K · fer : 21.5 vs 4.7 K** | Le score habituel mesure les variantes de composés connus ; une famille inconnue est prédite comme un matériau ordinaire. |
+| 41 | [**WNQLT**](#41-wnqlt---wine-quality-duplicate-audit-ordinal-grade-models-and-colour-transfer-6-497-wines) | Agroalimentaire / Qualité | 6 497 vins (5 320 distincts) | Ridge arrondie, logit ordinal, LightGBM | **Kappa 0.548 groupé · 0.628 mélangé** | Un tiers des lignes sont des copies exactes ; seul LightGBM en profite (0.79 contre 0.55 sur les copies) et un modèle entraîné sur le blanc ne note pas le rouge (0.18). |
+| 42 | [**NIDSZ**](#42-nidsz---network-intrusion-detection--zero-day-generalization-unsw-nb15) | Cybersécurité Zero-Day | 257 673 flux (UNSW-NB15) | LightGBM Platt + LOAO | **80.77% @ 0.1% FPR · 143k/s** | L'ablation des raccourcis lab accélère le débit (+42 %) et renforce le zero-day `Exploits`/`Worms`, mais `Shellcode` reste fragile. |
+| 43 | [**HHPWR**](#43-hhpwr---day-ahead-hourly-forecast-of-one-households-electricity-use-2-075-259-minutes-2006-2010) | Énergie / Prévision de Charge | 2 075 259 minutes → 34 589 heures (1 foyer) | Bases naïves vs LightGBM point et quantiles | **MAE 0.577 → 0.417 kWh (+28 %)** | Prévoir à minuit l'heure par heure d'un foyer : la moyenne de 4 semaines gagne 15 %, LightGBM 28 %, et l'intervalle 10-90 % couvre 80.0 % des heures. |
 
 ### Environnement, Territoire & Mobilité
 
@@ -156,11 +159,11 @@ Qualité de l'air, couverture forestière, trafic et vélos en libre-service.
 
 | # | Projet | Domaine d'application | Données | Modèles / Outils | Résultat clé | Conclusion |
 |---:|---|---|---|---|---|---|
-| 41 | [**AQPMB**](#41-aqpmb---beijing-pm25-gap-audit-1-24-h-forecasts-exceedance-alerts-and-wind-cleaning-43-824-hours) | Environnement / Qualité de l'Air | 43 824 heures (Ambassade US Pékin 2010-2014) | Persistance, climatologie, ridge, LightGBM | **Gain -1 % / 6 % / 11 % sur la persistance à 1 / 6 / 24 h** | Sans prévision météo, PM2.5 reste quasi imprévisible à 24 h (AUC d'alerte 0.68) ; le vent du nord fait tomber la médiane de 97 à 15 µg/m³. |
-| 42 | [**AIRQL**](#42-airql---low-cost-gas-sensors-missing-codes-a-computed-reference-and-calibration-drift-9-357-hours) | Environnement / Capteurs | 9 357 heures (6 941 complètes) | Linéaire vs LightGBM, calibration unique vs hebdomadaire | **MAE CO 0.62 → 0.38 mg/m³** | Les capteurs dérivent avec la saison ; le benzène « de référence » est calculé depuis un capteur ; recalibrer chaque semaine prime sur le modèle. |
-| 43 | [**CVTYP**](#43-cvtyp---forest-cover-type-random-splits-neighbouring-cells-and-a-wilderness-area-never-seen-581-012-cells) | Environnement / Cartographie forestière | 581 012 parcelles de 30 m (4 zones) | LightGBM, plus proche voisin, une zone retirée | **Exactitude 87.6 % → 40.6-57.7 %** | Le découpage aléatoire mesure le voisinage (le plus proche voisin fait 91.4 %) ; sur une zone jamais vue, le modèle ne bat pas toujours la classe majoritaire. |
-| 44 | [**BKSHR**](#44-bkshr---bike-sharing-demand-hourly-audit-day-ahead-forecasts-and-weather-response-17-379-hours) | Mobilité Urbaine | 17 379 heures (Capital Bikeshare 2011-2012) | Naïf saisonnier, GLM de Poisson, LightGBM Poisson | **RMSLE 0.346 en réestimation mensuelle** | Le K-fold mélangé sous-estime l'erreur de 15 % ; séparer abonnés et occasionnels améliore la prévision, le froid retire 3/4 des occasionnels mais 1/4 des abonnés. |
-| 45 | [**MTTRF**](#45-mttrf---interstate-traffic-repeated-hours-a-midnight-only-holiday-flag-and-day-ahead-forecasts-48-204-rows) | Mobilité / Trafic Routier | 48 204 lignes sur 52 551 heures (I-94, 2012-2018) | Semaine précédente vs LightGBM J+1 | **MAE 215 véh./h (-37 % vs naïf)** | Une ligne par heure et un jour férié sur toute la journée valent plus que la météo (2 %) ; le K-fold mélangé flatte de 11 %. |
+| 44 | [**AQPMB**](#44-aqpmb---beijing-pm25-gap-audit-1-24-h-forecasts-exceedance-alerts-and-wind-cleaning-43-824-hours) | Environnement / Qualité de l'Air | 43 824 heures (Ambassade US Pékin 2010-2014) | Persistance, climatologie, ridge, LightGBM | **Gain -1 % / 6 % / 11 % sur la persistance à 1 / 6 / 24 h** | Sans prévision météo, PM2.5 reste quasi imprévisible à 24 h (AUC d'alerte 0.68) ; le vent du nord fait tomber la médiane de 97 à 15 µg/m³. |
+| 45 | [**AIRQL**](#45-airql---low-cost-gas-sensors-missing-codes-a-computed-reference-and-calibration-drift-9-357-hours) | Environnement / Capteurs | 9 357 heures (6 941 complètes) | Linéaire vs LightGBM, calibration unique vs hebdomadaire | **MAE CO 0.62 → 0.38 mg/m³** | Les capteurs dérivent avec la saison ; le benzène « de référence » est calculé depuis un capteur ; recalibrer chaque semaine prime sur le modèle. |
+| 46 | [**CVTYP**](#46-cvtyp---forest-cover-type-random-splits-neighbouring-cells-and-a-wilderness-area-never-seen-581-012-cells) | Environnement / Cartographie forestière | 581 012 parcelles de 30 m (4 zones) | LightGBM, plus proche voisin, une zone retirée | **Exactitude 87.6 % → 40.6-57.7 %** | Le découpage aléatoire mesure le voisinage (le plus proche voisin fait 91.4 %) ; sur une zone jamais vue, le modèle ne bat pas toujours la classe majoritaire. |
+| 47 | [**BKSHR**](#47-bkshr---bike-sharing-demand-hourly-audit-day-ahead-forecasts-and-weather-response-17-379-hours) | Mobilité Urbaine | 17 379 heures (Capital Bikeshare 2011-2012) | Naïf saisonnier, GLM de Poisson, LightGBM Poisson | **RMSLE 0.346 en réestimation mensuelle** | Le K-fold mélangé sous-estime l'erreur de 15 % ; séparer abonnés et occasionnels améliore la prévision, le froid retire 3/4 des occasionnels mais 1/4 des abonnés. |
+| 48 | [**MTTRF**](#48-mttrf---interstate-traffic-repeated-hours-a-midnight-only-holiday-flag-and-day-ahead-forecasts-48-204-rows) | Mobilité / Trafic Routier | 48 204 lignes sur 52 551 heures (I-94, 2012-2018) | Semaine précédente vs LightGBM J+1 | **MAE 215 véh./h (-37 % vs naïf)** | Une ligne par heure et un jour férié sur toute la journée valent plus que la météo (2 %) ; le K-fold mélangé flatte de 11 %. |
 
 ### Client, Commerce & Société
 
@@ -168,34 +171,36 @@ Valeur client, conversion, satisfaction, logistique, immobilier, éducation, éq
 
 | # | Projet | Domaine d'application | Données | Modèles / Outils | Résultat clé | Conclusion |
 |---:|---|---|---|---|---|---|
-| 46 | [**CLVBG**](#46-clvbg---customer-lifetime-value-bgnbd--gamma-gamma-vs-lightgbm-and-the-seasonality-trap-online-retail-ii-107m-lines) | Valeur Client E-commerce | 1 067 371 lignes → 4 936 clients (Online Retail II) | BG/NBD + Gamma-Gamma vs 3 designs LightGBM | **Achats prévus / observés 0.98 · top 20 % = 76 % du CA** | Le modèle probabiliste de 2005 bat LightGBM ; classer les clients est facile, mais LightGBM recopie le niveau de sa saison d'entraînement (0.48× à 1.54× le CA réel). |
-| 47 | [**OSPIN**](#47-ospin---online-shoppers-page-value-leakage-holiday-shift-and-buyer-targeting-12-330-sessions) | E-Commerce / Conversion | 12 330 sessions (10 mois) | Logistique vs LightGBM, avec/sans PageValues | **AUC 0.912 → 0.683** | `PageValues` vient des achats eux-mêmes ; sans elle et testé sur les fêtes, le modèle capte 18 % des acheteurs dans son top 10 % et sous-estime novembre de moitié. |
-| 48 | [**SCLDO**](#48-scldo---supply-chain-late-delivery--sla-risk-intelligence-olist-9-tables) | Supply Chain & SLA | 96 470 commandes (Olist 9 tables) | LightGBM OOT + Causal IPW | **0.7346 AUC · +46.2 pp (4-7j)** | La falaise causale `1★` s'ouvre dès J+4 (+46.2 pp) ; l'alerte SLA 8:1 économise 2 477 R$ / 10k commandes. |
-| 49 | [**HTLBK**](#49-htlbk---hotel-cancellations-check-in-leaks-duplicate-bookings-and-an-honest-2017-test-119-390-bookings) | Hôtellerie / Revenue Management | 119 390 réservations (2 hôtels, 2015-2017) | Logistique vs LightGBM, 3 jeux de variables | **AUC 0.957 → 0.834** | Colonnes d'arrivée et doublons gonflent le score ; avant l'arrivée, le top 20 % est annulé à 85 %, mais 2017 annule plus que prévu. |
-| 50 | [**APSAT**](#50-apsat---airline-passenger-satisfaction-data-audit-survey-vs-booking-predictors-and-service-priorities-103-905-answers) | Expérience Client Aérienne | 103 905 réponses → 103 893 nettoyées | Logistique vs LightGBM, 3 jeux de variables, leviers par segment | **AUC 0.996 avec notes · 0.868 sans questionnaire** | Une ligne piégée met toutes les corrélations à 1.00 ; 38 % des passagers ont une réponse quasi fixée par le segment et la note wifi, signe d'un jeu probablement synthétique. |
-| 51 | [**HPAVM**](#51-hpavm---automated-valuation-of-king-county-homes-validation-protocols-conformal-intervals-and-lending-risk-2014-2015) | Immobilier & Crédit Hypothécaire | 21 612 ventes (King County 2014-2015) | Hédonique, ventes comparables, 2 LightGBM + intervalles conformes | **7.9 % → 10.3 % MdAPE · LTV > 90 % : 12.7 % → 3.0 %** | Le code postal en catégorie échoue hors des zones vues (+24.7 % de biais) ; prêter sur la borne basse conforme divise par quatre les prêts à LTV réelle excessive. |
-| 52 | [**STDPF**](#52-stdpf---student-performance-zero-grade-audit-staged-early-warning-and-tutoring-capacity-1-044-enrolments) | Éducation / Alerte Précoce | 1 044 inscriptions (662 élèves, 2 matières) | Logistique vs LightGBM par étape, CV groupée par élève | **AUC 0.77 → 0.93 → 0.96** | Les notes de période font tout le travail ; à l'inscription, tutorer 20 % des élèves n'atteint que 45 % des futurs échecs, contre 66 % après la période 1. |
-| 53 | [**ADLTF**](#53-adltf---adult-income-fairness-audit-blind-features-proxies-and-threshold-policies-48-842-records) | Équité Algorithmique | 48 842 personnes (recensement 1994) | Logistique vs LightGBM, 3 variantes, seuils par sexe | **AUC 0.927 · proxy du sexe 0.93** | Retirer le sexe ne change rien, retirer ses proxys dérègle la calibration des femmes ; un seuil par sexe égalise le TPR (0.66) sans perte d'exactitude. |
-| 54 | [**GGVCF**](#54-ggvcf---global-gun-violence--civilian-firearms-2000-2024) | Économétrie Causale | 95 pays (3 120 obs) | Two-Way FE PanelOLS + RF | **$\rho = -0.0026$** ($p = 0.980$) | La saturation en armes civiles n'explique pas le taux d'homicides ; l'inégalité de Gini ($59.8\%$) est le moteur déterminant. |
+| 49 | [**CLVBG**](#49-clvbg---customer-lifetime-value-bgnbd--gamma-gamma-vs-lightgbm-and-the-seasonality-trap-online-retail-ii-107m-lines) | Valeur Client E-commerce | 1 067 371 lignes → 4 936 clients (Online Retail II) | BG/NBD + Gamma-Gamma vs 3 designs LightGBM | **Achats prévus / observés 0.98 · top 20 % = 76 % du CA** | Le modèle probabiliste de 2005 bat LightGBM ; classer les clients est facile, mais LightGBM recopie le niveau de sa saison d'entraînement (0.48× à 1.54× le CA réel). |
+| 50 | [**OSPIN**](#50-ospin---online-shoppers-page-value-leakage-holiday-shift-and-buyer-targeting-12-330-sessions) | E-Commerce / Conversion | 12 330 sessions (10 mois) | Logistique vs LightGBM, avec/sans PageValues | **AUC 0.912 → 0.683** | `PageValues` vient des achats eux-mêmes ; sans elle et testé sur les fêtes, le modèle capte 18 % des acheteurs dans son top 10 % et sous-estime novembre de moitié. |
+| 51 | [**SCLDO**](#51-scldo---supply-chain-late-delivery--sla-risk-intelligence-olist-9-tables) | Supply Chain & SLA | 96 470 commandes (Olist 9 tables) | LightGBM OOT + Causal IPW | **0.7346 AUC · +46.2 pp (4-7j)** | La falaise causale `1★` s'ouvre dès J+4 (+46.2 pp) ; l'alerte SLA 8:1 économise 2 477 R$ / 10k commandes. |
+| 52 | [**HTLBK**](#52-htlbk---hotel-cancellations-check-in-leaks-duplicate-bookings-and-an-honest-2017-test-119-390-bookings) | Hôtellerie / Revenue Management | 119 390 réservations (2 hôtels, 2015-2017) | Logistique vs LightGBM, 3 jeux de variables | **AUC 0.957 → 0.834** | Colonnes d'arrivée et doublons gonflent le score ; avant l'arrivée, le top 20 % est annulé à 85 %, mais 2017 annule plus que prévu. |
+| 53 | [**APSAT**](#53-apsat---airline-passenger-satisfaction-data-audit-survey-vs-booking-predictors-and-service-priorities-103-905-answers) | Expérience Client Aérienne | 103 905 réponses → 103 893 nettoyées | Logistique vs LightGBM, 3 jeux de variables, leviers par segment | **AUC 0.996 avec notes · 0.868 sans questionnaire** | Une ligne piégée met toutes les corrélations à 1.00 ; 38 % des passagers ont une réponse quasi fixée par le segment et la note wifi, signe d'un jeu probablement synthétique. |
+| 54 | [**HPAVM**](#54-hpavm---automated-valuation-of-king-county-homes-validation-protocols-conformal-intervals-and-lending-risk-2014-2015) | Immobilier & Crédit Hypothécaire | 21 612 ventes (King County 2014-2015) | Hédonique, ventes comparables, 2 LightGBM + intervalles conformes | **7.9 % → 10.3 % MdAPE · LTV > 90 % : 12.7 % → 3.0 %** | Le code postal en catégorie échoue hors des zones vues (+24.7 % de biais) ; prêter sur la borne basse conforme divise par quatre les prêts à LTV réelle excessive. |
+| 55 | [**STDPF**](#55-stdpf---student-performance-zero-grade-audit-staged-early-warning-and-tutoring-capacity-1-044-enrolments) | Éducation / Alerte Précoce | 1 044 inscriptions (662 élèves, 2 matières) | Logistique vs LightGBM par étape, CV groupée par élève | **AUC 0.77 → 0.93 → 0.96** | Les notes de période font tout le travail ; à l'inscription, tutorer 20 % des élèves n'atteint que 45 % des futurs échecs, contre 66 % après la période 1. |
+| 56 | [**ADLTF**](#56-adltf---adult-income-fairness-audit-blind-features-proxies-and-threshold-policies-48-842-records) | Équité Algorithmique | 48 842 personnes (recensement 1994) | Logistique vs LightGBM, 3 variantes, seuils par sexe | **AUC 0.927 · proxy du sexe 0.93** | Retirer le sexe ne change rien, retirer ses proxys dérègle la calibration des femmes ; un seuil par sexe égalise le TPR (0.66) sans perte d'exactitude. |
+| 57 | [**GGVCF**](#57-ggvcf---global-gun-violence--civilian-firearms-2000-2024) | Économétrie Causale | 95 pays (3 120 obs) | Two-Way FE PanelOLS + RF | **$\rho = -0.0026$** ($p = 0.980$) | La saturation en armes civiles n'explique pas le taux d'homicides ; l'inégalité de Gini ($59.8\%$) est le moteur déterminant. |
+| 58 | [**NWSPP**](#58-nwspp---online-news-popularity-random-vs-forward-split-label-age-and-an-editors-view-39-644-articles) | Médias / Popularité d'Articles | 39 644 articles (Mashable 2013-2014) | Logistique vs LightGBM, découpage chronologique, ablation | **AUC 0.738 aléatoire = 0.738 futur** | Le score publié tient dans le temps ; mais l'étiquette dépend de l'âge de l'article à la collecte, et le modèle classe sans prédire les partages (R² 0.15). |
 
 ### Business Intelligence & Data Engineering
 
 | # | Projet | Domaine d'application | Données | Modèles / Outils | Résultat clé | Conclusion |
 |---:|---|---|---|---|---|---|
-| 55 | [**NYTLC**](#55-nytlc---nyc-yellow-taxi-etl-idempotent-landing-quality-quarantine-a-dbt-star-schema-and-a-revenue-report-955-m-trips) | Fichiers mensuels TLC (Parquet) | 9 554 778 courses | Schéma en étoile, 9 modèles | 18 dbt + 9 pytest | Les remboursements se compensent, ils ne se suppriment pas : 2.99 M$ d'écart sur le trimestre. |
-| 56 | [**UKPPD**](#56-ukppd---england--wales-house-prices-price-paid-etl-update-records-category-b-and-a-mix-adjusted-market-report-179-m-sales) | Land Registry Price Paid (CSV) | 1 794 981 ventes | 6 modèles | 15 dbt + 10 pytest | La catégorie B (17.9 % des ventes) fausse la moyenne ; prix et évolutions sur ventes standard. |
-| 57 | [**WBDEV**](#57-wbdev---world-bank-api-etl-paginated-snapshots-aggregates-mixed-with-countries-coverage-and-a-country-scorecard-217-economies) | API Banque mondiale (JSON paginé) | 296 entités x 4 indicateurs x 25 ans | 8 modèles | 13 dbt + 10 pytest | 79 agrégats mêlés aux pays : sans filtre, la population mondiale est comptée dix fois. |
-| 58 | [**DVBKE**](#58-dvbke---divvy-bike-share-etl-month-by-month-loads-an-incremental-fact-an-scd2-station-snapshot-and-a-monthly-report-222-m-rides) | Trajets Divvy mensuels (ZIP/CSV) | 2 215 322 trajets | Fait incrémental + snapshot SCD2, 9 modèles | 13 dbt + 9 pytest | Les identifiants de station ne sont pas des clés : 5 ont été réattribués à 10-29 km d'un mois sur l'autre. |
-| 59 | [**CIGBR**](#59-cigbr---great-britain-grid-carbon-intensity-etl-14-day-api-windows-overlaps-clock-changes-and-a-grid-report-17-568-half-hours) | API Carbon Intensity (JSON, fenêtres de 14 jours) | 17 568 demi-heures | Grille UTC + heure locale, 7 modèles | 11 dbt + 10 pytest | Fenêtres qui se chevauchent, demi-heures manquantes, jours de 46 et 50 demi-heures ; lire l'UTC comme heure locale fausse l'été de 20 g. |
-| 60 | [**USGEQ**](#60-usgeq---usgs-earthquake-catalogue-etl-month-windows-under-an-api-limit-non-earthquakes-twelve-magnitude-scales-and-network-completeness-155-899-events) | Data Engineering / Sismologie | 155 899 événements (12 fenêtres API) | ETL DuckDB + dbt, complétude par réseau | **M1.1 vs M4.6 · 3 716 non-séismes** | Fenêtrer sous la limite de l'API, séparer types d'événements, échelles et réseaux avant de compter quoi que ce soit. |
+| 59 | [**NYTLC**](#59-nytlc---nyc-yellow-taxi-etl-idempotent-landing-quality-quarantine-a-dbt-star-schema-and-a-revenue-report-955-m-trips) | Fichiers mensuels TLC (Parquet) | 9 554 778 courses | Schéma en étoile, 9 modèles | 18 dbt + 9 pytest | Les remboursements se compensent, ils ne se suppriment pas : 2.99 M$ d'écart sur le trimestre. |
+| 60 | [**UKPPD**](#60-ukppd---england--wales-house-prices-price-paid-etl-update-records-category-b-and-a-mix-adjusted-market-report-179-m-sales) | Land Registry Price Paid (CSV) | 1 794 981 ventes | 6 modèles | 15 dbt + 10 pytest | La catégorie B (17.9 % des ventes) fausse la moyenne ; prix et évolutions sur ventes standard. |
+| 61 | [**WBDEV**](#61-wbdev---world-bank-api-etl-paginated-snapshots-aggregates-mixed-with-countries-coverage-and-a-country-scorecard-217-economies) | API Banque mondiale (JSON paginé) | 296 entités x 4 indicateurs x 25 ans | 8 modèles | 13 dbt + 10 pytest | 79 agrégats mêlés aux pays : sans filtre, la population mondiale est comptée dix fois. |
+| 62 | [**DVBKE**](#62-dvbke---divvy-bike-share-etl-month-by-month-loads-an-incremental-fact-an-scd2-station-snapshot-and-a-monthly-report-222-m-rides) | Trajets Divvy mensuels (ZIP/CSV) | 2 215 322 trajets | Fait incrémental + snapshot SCD2, 9 modèles | 13 dbt + 9 pytest | Les identifiants de station ne sont pas des clés : 5 ont été réattribués à 10-29 km d'un mois sur l'autre. |
+| 63 | [**CIGBR**](#63-cigbr---great-britain-grid-carbon-intensity-etl-14-day-api-windows-overlaps-clock-changes-and-a-grid-report-17-568-half-hours) | API Carbon Intensity (JSON, fenêtres de 14 jours) | 17 568 demi-heures | Grille UTC + heure locale, 7 modèles | 11 dbt + 10 pytest | Fenêtres qui se chevauchent, demi-heures manquantes, jours de 46 et 50 demi-heures ; lire l'UTC comme heure locale fausse l'été de 20 g. |
+| 64 | [**USGEQ**](#64-usgeq---usgs-earthquake-catalogue-etl-month-windows-under-an-api-limit-non-earthquakes-twelve-magnitude-scales-and-network-completeness-155-899-events) | Data Engineering / Sismologie | 155 899 événements (12 fenêtres API) | ETL DuckDB + dbt, complétude par réseau | **M1.1 vs M4.6 · 3 716 non-séismes** | Fenêtrer sous la limite de l'API, séparer types d'événements, échelles et réseaux avant de compter quoi que ce soit. |
+| 65 | [**EUSTX**](#65-eustx---eurostat-monthly-unemployment-etl-rebuilding-the-eu27-rate-trend-posing-as-seasonal-adjustment-and-uneven-coverage-67-028-observations) | Data Engineering / Statistique Publique | 67 028 observations (Eurostat une_rt_m, 38 zones) | ETL DuckDB + dbt, UE27 reconstruite | **Écart UE27 0.028 pp · 3 pays SA = tendance** | Le chiffre européen se reconstruit à partir des 27 pays, mais il paraît avant que tous aient publié, et « corrigé des variations saisonnières » n'a pas le même sens partout. |
 
 ### De l'Entrepôt au Modèle : Data Science sur les Produits BI
 
 | # | Projet | Domaine d'application | Données | Modèles / Outils | Résultat clé | Conclusion |
 |---:|---|---|---|---|---|---|
-| 61 | [**CIFCT**](#61-cifct---forecasting-great-britains-carbon-intensity-from-the-cigbr-warehouse-six-horizons-17-568-half-hours) | Énergie / Prévision Carbone | 17 568 demi-heures (entrepôt CIGBR) | LightGBM par échéance, cible en variation | **MAE 6.0 g à 1 h (officiel 9.7 g)** | L'historique suffit à 1 h ; au-delà il faut la météo, et le mix de la demi-heure visée est une fuite. |
-| 62 | [**DVDMD**](#62-dvdmd---next-day-demand-at-100-divvy-stations-from-the-dvbke-warehouse-weather-as-the-missing-input) | Mobilité / Vélos en Libre-Service | 9 200 stations-jours (entrepôt DVBKE) | LightGBM Poisson ± météo | **MAE 16.78 → 15.19 départs** | Sans météo, pas mieux qu'une moyenne ; la pluie explique les jours manqués. |
-| 63 | [**WBLEX**](#63-wblex---life-expectancy-from-the-wbdev-warehouse-three-ways-to-validate-a-country-model-212-countries) | Développement / Santé Publique | 5 195 pays-années (entrepôt WBDEV) | LightGBM vs linéaire, 3 validations | **MAE 1.52 → 2.80 ans** | Mélanger les années d'un pays flatte le score ; sur pays inédits, une droite vaut le boosting. |
+| 66 | [**CIFCT**](#66-cifct---forecasting-great-britains-carbon-intensity-from-the-cigbr-warehouse-six-horizons-17-568-half-hours) | Énergie / Prévision Carbone | 17 568 demi-heures (entrepôt CIGBR) | LightGBM par échéance, cible en variation | **MAE 6.0 g à 1 h (officiel 9.7 g)** | L'historique suffit à 1 h ; au-delà il faut la météo, et le mix de la demi-heure visée est une fuite. |
+| 67 | [**DVDMD**](#67-dvdmd---next-day-demand-at-100-divvy-stations-from-the-dvbke-warehouse-weather-as-the-missing-input) | Mobilité / Vélos en Libre-Service | 9 200 stations-jours (entrepôt DVBKE) | LightGBM Poisson ± météo | **MAE 16.78 → 15.19 départs** | Sans météo, pas mieux qu'une moyenne ; la pluie explique les jours manqués. |
+| 68 | [**WBLEX**](#68-wblex---life-expectancy-from-the-wbdev-warehouse-three-ways-to-validate-a-country-model-212-countries) | Développement / Santé Publique | 5 195 pays-années (entrepôt WBDEV) | LightGBM vs linéaire, 3 validations | **MAE 1.52 → 2.80 ans** | Mélanger les années d'un pays flatte le score ; sur pays inédits, une droite vaut le boosting. |
 
 ---
 
@@ -210,18 +215,18 @@ flowchart LR
     BANQUE --> BANQUE_P["CCARP · CRDPD · LGDIF · CBKEW · PCCF · CRDFX · AMLGM · BCCRI · BNBOR · BKMTL · TLMKT · ATMLO"]
     ROOT --> MARCHES["Marchés, ALM & Macroéconomie (10)"]
     MARCHES --> MARCHES_P["MRVAR · YCFMD · DEPRN · BSSTE · PTFOS · EQPRD · INFMD · RCPRB · GCMDL · FINSG"]
-    ROOT --> ASSURANCE["Assurance & Actuariat (3)"]
-    ASSURANCE --> ASSURANCE_P["MTPLP · LRSCP · AGCRS"]
-    ROOT --> SANTE["Santé & Capteurs Humains (6)"]
-    SANTE --> SANTE_P["Pneumonia · CHDCF · HREOP · PKTLM · HARSM · ISML"]
-    ROOT --> INDUSTRIE["Industrie, Énergie & Matériaux (9)"]
-    INDUSTRIE --> INDUSTRIE_P["CBMX · GTNOX · ERGF · ENAPL · OCCDT · CNCST · SPCTC · WNQLT · NIDSZ"]
+    ROOT --> ASSURANCE["Assurance & Actuariat (4)"]
+    ASSURANCE --> ASSURANCE_P["MTPLP · LRSCP · AGCRS · CRVAN"]
+    ROOT --> SANTE["Santé & Capteurs Humains (7)"]
+    SANTE --> SANTE_P["Pneumonia · CHDCF · HREOP · PKTLM · HARSM · ISML · OBSYN"]
+    ROOT --> INDUSTRIE["Industrie, Énergie & Matériaux (10)"]
+    INDUSTRIE --> INDUSTRIE_P["CBMX · GTNOX · ERGF · ENAPL · OCCDT · CNCST · SPCTC · WNQLT · NIDSZ · HHPWR"]
     ROOT --> ENVIRONNEMENT["Environnement, Territoire & Mobilité (5)"]
     ENVIRONNEMENT --> ENVIRONNEMENT_P["AQPMB · AIRQL · CVTYP · BKSHR · MTTRF"]
-    ROOT --> CLIENT["Client, Commerce & Société (9)"]
-    CLIENT --> CLIENT_P["CLVBG · OSPIN · SCLDO · HTLBK · APSAT · HPAVM · STDPF · ADLTF · GGVCF"]
-    ROOT --> BI["Business Intelligence & Data Engineering (6)"]
-    BI --> BI_P["NYTLC · UKPPD · WBDEV · DVBKE · CIGBR · USGEQ"]
+    ROOT --> CLIENT["Client, Commerce & Société (10)"]
+    CLIENT --> CLIENT_P["CLVBG · OSPIN · SCLDO · HTLBK · APSAT · HPAVM · STDPF · ADLTF · GGVCF · NWSPP"]
+    ROOT --> BI["Business Intelligence & Data Engineering (7)"]
+    BI --> BI_P["NYTLC · UKPPD · WBDEV · DVBKE · CIGBR · USGEQ · EUSTX"]
     ROOT --> ENTREPOT["De l'Entrepôt au Modèle: Data Science sur les Produits BI (3)"]
     ENTREPOT --> ENTREPOT_P["CIFCT · DVDMD · WBLEX"]
     BI_P -. "CIGBR, DVBKE, WBDEV" .-> ENTREPOT_P
@@ -1015,7 +1020,7 @@ Dans l'écosystème semi-conducteurs et cloud (`NVDA`, `AMD`, `INTC`, `TSM`, `AS
 
 ---
 
-## Assurance & Actuariat (23-25)
+## Assurance & Actuariat (23-26)
 
 ### 23. [MTPLP - Motor TPL Pricing, GLM vs LightGBM Tariffs & Adverse Selection (freMTPL2 678k Policies)](https://github.com/elm-as/MTPLP)
 > **Dépôt officiel** : [`elm-as/MTPLP`](https://github.com/elm-as/MTPLP) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/MTPLP/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Tarification Assurance Auto, Fréquence x Sévérité, Gini / Double Lift & Antisélection`
@@ -1124,9 +1129,32 @@ Sur le panel FAO/Banque Mondiale (`patelris/crop-yield-prediction-dataset`, `28 
 
 ---
 
-## Santé & Capteurs Humains (26-31)
+### 26. [CRVAN - CoIL 2000 Caravan Insurance Challenge Replayed with Bootstrap Intervals (5 822 + 4 000 Customers)](https://github.com/elm-as/CRVAN)
+> **Dépôt officiel** : [`elm-as/CRVAN`](https://github.com/elm-as/CRVAN) &bull; **Données** : UCI 125, *Insurance Company Benchmark (CoIL 2000)*, téléchargées à l'exécution (usage non commercial)
 
-### 26. [Pneumonia - Pediatric Chest Radiography Deep Diagnostic System](https://github.com/elm-as/Pneumonia)
+#### A. Problématique
+Concours de 2000 : choisir les 800 clients sur 4 000 les plus susceptibles d'avoir une assurance caravane. Le test contient 238 assurés ; un envoi au hasard en trouve 47.6, le gagnant 121. Avec les outils d'aujourd'hui, fait-on mieux, et quelle part d'un classement relève de la chance ?
+
+#### B. Démarche
+1. **Quatre classeurs** : une règle à deux variables sans apprentissage (cotisation auto puis pouvoir d'achat), Bayes naïf catégoriel, logistique L2, LightGBM peu profond.
+2. **Test officiel** : nombre d'assurés parmi les 800 premiers, avec **2 000 rééchantillonnages bootstrap** communs à tous les modèles.
+3. **Validation croisée** 5 × 5 sur l'entraînement, ramenée à 800 envois sur 4 000.
+
+#### C. Résultats Clés
+- **LightGBM `119`**, logistique `117`, Bayes naïf `102`, règle `96` ; le gagnant de 2000 en trouvait `121`.
+- **Bruit** : LightGBM bat la logistique dans `70 %` des rééchantillonnages seulement ; d'un pli à l'autre, de `106` à `155` assurés pour 800.
+- **Une variable** : le niveau 6 de cotisation auto regroupe `40 %` des clients mais `75 %` des assurés.
+
+<p align="center">
+  <img src="images/crvan_official_hits.png" alt="CRVAN Official Hits" width="75%" /><br/>
+  <sub><b>Figure 1. Assurés trouvés sur 800 envois.</b> Intervalles bootstrap à 90 %, gagnant de 2000 et envoi au hasard.</sub>
+</p>
+
+---
+
+## Santé & Capteurs Humains (27-33)
+
+### 27. [Pneumonia - Pediatric Chest Radiography Deep Diagnostic System](https://github.com/elm-as/Pneumonia)
 > **Dépôt officiel** : [`elm-as/Pneumonia`](https://github.com/elm-as/Pneumonia) &bull; **Benchmark Clinique** : `Cell 2018 (Kermany et al.)` &bull; **Cible** : `Imagerie Médicale & Explicabilité`
 
 #### A. Problématique & Enjeux Fondamentaux
@@ -1157,7 +1185,7 @@ La pneumonie pédiatrique constitue la première cause infectieuse de mortalité
 
 ---
 
-### 27. [CHDCF - Clinical Heart Disease Calibration & Fairness (CDC BRFSS 2022)](https://github.com/elm-as/CHDCF)
+### 28. [CHDCF - Clinical Heart Disease Calibration & Fairness (CDC BRFSS 2022)](https://github.com/elm-as/CHDCF)
 > **Dépôt officiel** : [`elm-as/CHDCF`](https://github.com/elm-as/CHDCF) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/CHDCF/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Épidémiologie Cardiovasculaire, Calibration Clinique & Équité`
 
 #### A. Problématique Clinique & Enjeux Épidémiologiques
@@ -1191,7 +1219,7 @@ Sur la cohorte populationnelle américaine **CDC BRFSS 2022** (`246 022` adultes
 
 ---
 
-### 28. [HREOP - Hospital 30-Day Readmission & Clinical Triage Optimization (130 US Hospitals)](https://github.com/elm-as/HREOP)
+### 29. [HREOP - Hospital 30-Day Readmission & Clinical Triage Optimization (130 US Hospitals)](https://github.com/elm-as/HREOP)
 > **Dépôt officiel** : [`elm-as/HREOP`](https://github.com/elm-as/HREOP) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/HREOP/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Réadmission Hospitalière à 30 Jours, GroupKFold Patient & Capacité Infirmière HRRP`
 
 #### A. Problématique Clinique & Double Piège Méthodologique
@@ -1224,7 +1252,7 @@ Sur les `101 766` séjours hospitaliers réels de 130 hôpitaux américains (`br
 
 ---
 
-### 29. [PKTLM - Parkinson's Telemonitoring: Patient Leakage, Unseen-Patient Error and Within-Patient Tracking (5 875 Recordings)](https://github.com/elm-as/PKTLM)
+### 30. [PKTLM - Parkinson's Telemonitoring: Patient Leakage, Unseen-Patient Error and Within-Patient Tracking (5 875 Recordings)](https://github.com/elm-as/PKTLM)
 > **Dépôt officiel** : [`elm-as/PKTLM`](https://github.com/elm-as/PKTLM) &bull; **Cible** : `Score Moteur UPDRS à Partir de la Voix, pour un Patient Jamais Vu`
 
 #### A. Problématique Santé Connectée
@@ -1259,7 +1287,7 @@ Un enregistrement de voix à domicile peut-il mesurer la sévérité de la malad
 
 ---
 
-### 30. [HARSM - Smartphone Activity Recognition: Shuffled Windows vs People the Model Has Never Seen (10 299 Windows, 30 Volunteers)](https://github.com/elm-as/HARSM)
+### 31. [HARSM - Smartphone Activity Recognition: Shuffled Windows vs People the Model Has Never Seen (10 299 Windows, 30 Volunteers)](https://github.com/elm-as/HARSM)
 > **Dépôt officiel** : [`elm-as/HARSM`](https://github.com/elm-as/HARSM) &bull; **Données** : UCI 240, *Human Activity Recognition Using Smartphones*
 
 #### A. Problématique
@@ -1282,7 +1310,7 @@ Un traqueur d'activité est entraîné sur un panel de volontaires puis utilisé
 
 ---
 
-### 31. [ISML - Impact of Social Media on Life (Architecture Tri-Cohortes : 6 532 Sujets sur 113 Pays)](https://github.com/elm-as/ISML)
+### 32. [ISML - Impact of Social Media on Life (Architecture Tri-Cohortes : 6 532 Sujets sur 113 Pays)](https://github.com/elm-as/ISML)
 > **Dépôt officiel** : [`elm-as/ISML`](https://github.com/elm-as/ISML) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/ISML/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Psychométrie, Chronobiologie & Dépression Adolescente`
 
 #### A. Problématique & Enjeux Fondamentaux
@@ -1319,9 +1347,32 @@ Pour éliminer les biais d'échantillonnage géographique et démographique, ISM
 
 ---
 
-## Industrie, Énergie & Matériaux (32-40)
+### 33. [OBSYN - Obesity Levels Survey: Separating 515 Real Answers from 1 596 Synthetic Rows (UCI 544)](https://github.com/elm-as/OBSYN)
+> **Dépôt officiel** : [`elm-as/OBSYN`](https://github.com/elm-as/OBSYN) &bull; **Données** : UCI 544, *Estimation of Obesity Levels Based on Eating Habits and Physical Condition*
 
-### 32. [CBMX - Condition-Based Maintenance & Survival Intelligence](https://github.com/elm-as/CBMX)
+#### A. Problématique
+Le jeu de données mélange un questionnaire réel (Mexique, Pérou, Colombie) et des lignes générées par SMOTE pour équilibrer les classes. Les scores publiés sont calculés sur l'ensemble, donc en grande partie sur des lignes inventées.
+
+#### B. Démarche
+1. **Retrouver les lignes réelles** : les réponses ordinales et l'âge sont des entiers dans le questionnaire, pas dans les lignes générées ; `515` lignes réelles (`24.4 %`), `24` doublons, et seulement `3` cas réels d'obésité de type III contre `321` synthétiques.
+2. **Quatre validations** : aléatoire sur tout, aléatoire noté sur le réel, réel tenu à l'écart avec synthétique à l'entraînement, réel seul ; avec et sans taille et poids.
+3. **Détecteur** : un modèle distingue-t-il les lignes synthétiques une fois les valeurs arrondies ?
+
+#### C. Résultats Clés
+- **Habitudes seules** : LightGBM passe de **`85.3 %`** (aléatoire, toutes lignes) à **`52.4 %`** sur les lignes réelles, sous la classe majoritaire (`55.7 %`).
+- **Avec taille et poids**, `97.4 %` : l'étiquette est l'IMC, elle ne correspond à sa propre classe que pour `96.9 %` des lignes réelles.
+- **Détecteur** : AUC **`0.955`** même après arrondi ; les lignes générées restent reconnaissables.
+
+<p align="center">
+  <img src="images/obsyn_validation_schemes.png" alt="OBSYN Validation Schemes" width="75%" /><br/>
+  <sub><b>Figure 1. Exactitude selon la validation.</b> Le score chute dès qu'on ne note que des lignes réelles.</sub>
+</p>
+
+---
+
+## Industrie, Énergie & Matériaux (34-43)
+
+### 34. [CBMX - Condition-Based Maintenance & Survival Intelligence](https://github.com/elm-as/CBMX)
 > **Dépôt officiel** : [`elm-as/CBMX`](https://github.com/elm-as/CBMX) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/CBMX/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Analyse de Survie Censurée à Droite & Politique RUL`
 
 #### A. Problématique Industrielle & Asymétrie du Risque
@@ -1354,7 +1405,7 @@ En maintenance aéronautique, prédire la durée de vie résiduelle (*Remaining 
 
 ---
 
-### 33. [GTNOX - A NOx Soft Sensor for a Gas Turbine, Tested on Later Years (36 733 Hours, 2011-2015)](https://github.com/elm-as/GTNOX)
+### 35. [GTNOX - A NOx Soft Sensor for a Gas Turbine, Tested on Later Years (36 733 Hours, 2011-2015)](https://github.com/elm-as/GTNOX)
 > **Dépôt officiel** : [`elm-as/GTNOX`](https://github.com/elm-as/GTNOX) &bull; **Données** : UCI 551, *Gas Turbine CO and NOx Emission*
 
 #### A. Problématique
@@ -1377,7 +1428,7 @@ Un capteur logiciel (PEMS) estime les NOx d'une turbine à partir de ses capteur
 
 ---
 
-### 34. [ERGF - European Renewable Grid & Price Forecasting](https://github.com/elm-as/ERGF)
+### 36. [ERGF - European Renewable Grid & Price Forecasting](https://github.com/elm-as/ERGF)
 > **Dépôt officiel** : [`elm-as/ERGF`](https://github.com/elm-as/ERGF) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/ERGF/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Séries Temporelles Probabilistes, Énergie & Inférence Causale`
 
 #### A. Problématique & Enjeux Énergétiques
@@ -1411,7 +1462,7 @@ L'essor massif du solaire et de l'éolien sur le réseau électrique européen t
 
 ---
 
-### 35. [ENAPL - Appliance Energy: Random vs Forward Split, a Built-In Random Feature and Skill over Persistence (19 735 Readings)](https://github.com/elm-as/ENAPL)
+### 37. [ENAPL - Appliance Energy: Random vs Forward Split, a Built-In Random Feature and Skill over Persistence (19 735 Readings)](https://github.com/elm-as/ENAPL)
 > **Dépôt officiel** : [`elm-as/ENAPL`](https://github.com/elm-as/ENAPL) &bull; **Cible** : `Consommation des Appareils à 10 min et 1 h`
 
 #### A. Problématique Énergie
@@ -1447,7 +1498,7 @@ Les capteurs de température et d'humidité d'une maison peuvent-ils prévoir la
 
 ---
 
-### 36. [OCCDT - Room Occupancy: the Light Sensor, Week-to-Week Drift and Why Shuffled Folds Lie (20 560 Minutes)](https://github.com/elm-as/OCCDT)
+### 38. [OCCDT - Room Occupancy: the Light Sensor, Week-to-Week Drift and Why Shuffled Folds Lie (20 560 Minutes)](https://github.com/elm-as/OCCDT)
 > **Dépôt officiel** : [`elm-as/OCCDT`](https://github.com/elm-as/OCCDT) &bull; **Cible** : `Présence dans un Bureau, Minute par Minute`
 
 #### A. Problématique Bâtiment Intelligent
@@ -1482,7 +1533,7 @@ Détecter la présence dans un bureau pour piloter chauffage et éclairage. Donn
 
 ---
 
-### 37. [CNCST - Concrete Strength: Mix-Grouped Validation, Monotone Gradient Boosting and Age Extrapolation (1 030 Specimens)](https://github.com/elm-as/CNCST)
+### 39. [CNCST - Concrete Strength: Mix-Grouped Validation, Monotone Gradient Boosting and Age Extrapolation (1 030 Specimens)](https://github.com/elm-as/CNCST)
 > **Dépôt officiel** : [`elm-as/CNCST`](https://github.com/elm-as/CNCST) &bull; **Cible** : `Résistance à la Compression (MPa) d'une Formulation Jamais Vue`
 
 #### A. Problématique Génie Civil
@@ -1518,7 +1569,7 @@ Un laboratoire veut estimer la résistance d'une nouvelle formulation de béton 
 
 ---
 
-### 38. [SPCTC - Superconductor Critical Temperature: Repeated Materials, Grouped Folds and Undiscovered Families (21 263 Records)](https://github.com/elm-as/SPCTC)
+### 40. [SPCTC - Superconductor Critical Temperature: Repeated Materials, Grouped Folds and Undiscovered Families (21 263 Records)](https://github.com/elm-as/SPCTC)
 > **Dépôt officiel** : [`elm-as/SPCTC`](https://github.com/elm-as/SPCTC) &bull; **Données** : UCI 464, Hamidieh (2018), base SuperCon
 
 #### A. Problématique
@@ -1541,7 +1592,7 @@ Un modèle qui prédit la température critique (Tc) d'un supraconducteur sert �
 
 ---
 
-### 39. [WNQLT - Wine Quality: Duplicate Audit, Ordinal Grade Models and Colour Transfer (6 497 Wines)](https://github.com/elm-as/WNQLT)
+### 41. [WNQLT - Wine Quality: Duplicate Audit, Ordinal Grade Models and Colour Transfer (6 497 Wines)](https://github.com/elm-as/WNQLT)
 > **Dépôt officiel** : [`elm-as/WNQLT`](https://github.com/elm-as/WNQLT) &bull; **Cible** : `Note Sensorielle (3 à 9) à partir de 11 Mesures de Laboratoire`
 
 #### A. Problématique Qualité Agroalimentaire
@@ -1577,7 +1628,7 @@ Les mesures de laboratoire suffisent-elles à prédire la note des dégustateurs
 
 ---
 
-### 40. [NIDSZ - Network Intrusion Detection & Zero-Day Generalization (UNSW-NB15)](https://github.com/elm-as/NIDSZ)
+### 42. [NIDSZ - Network Intrusion Detection & Zero-Day Generalization (UNSW-NB15)](https://github.com/elm-as/NIDSZ)
 > **Dépôt officiel** : [`elm-as/NIDSZ`](https://github.com/elm-as/NIDSZ) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/NIDSZ/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Cybersécurité Réseau, Généralisation Zero-Day (LOAO) & Contrainte Anti-Fatigue SOC`
 
 #### A. Problématique Cybersécurité & Illusion des Scores Globaux
@@ -1611,9 +1662,32 @@ Sur le benchmark réseau réel `UNSW-NB15` (**`257 673` flux** : `175 341` train
 
 ---
 
-## Environnement, Territoire & Mobilité (41-45)
+### 43. [HHPWR - Day-Ahead Hourly Forecast of One Household's Electricity Use (2 075 259 Minutes, 2006-2010)](https://github.com/elm-as/HHPWR)
+> **Dépôt officiel** : [`elm-as/HHPWR`](https://github.com/elm-as/HHPWR) &bull; **Données** : UCI 235, *Individual Household Electric Power Consumption*
 
-### 41. [AQPMB - Beijing PM2.5: Gap Audit, 1-24 h Forecasts, Exceedance Alerts and Wind Cleaning (43 824 Hours)](https://github.com/elm-as/AQPMB)
+#### A. Problématique
+À minuit, prévoir la consommation de chacune des 24 heures suivantes d'une maison de Sceaux, comme le ferait un fournisseur ou une batterie domestique. Combien gagne-t-on sur « comme la semaine dernière » ?
+
+#### B. Démarche
+1. **Audit** : `1.25 %` de minutes manquantes, surtout en neuf trous de plus d'une heure (le plus long dure cinq jours) ; une heure à moins de 45 minutes valides est laissée manquante (`438` heures).
+2. **Aucune information du jour visé** : veille, semaine précédente, moyenne de 4 semaines à la même heure, totaux de la veille, calendrier ; un test vérifie l'absence de fuite.
+3. **Entraînement 2007-2009, test 2010** : trois bases naïves, LightGBM en erreur absolue et deux modèles quantiles (10 % et 90 %).
+
+#### C. Résultats Clés
+- **MAE** : semaine précédente `0.577`, veille `0.556`, moyenne de 4 semaines `0.491`, **LightGBM `0.417` kWh** (**`+28 %`**).
+- **Intervalle 10-90 %** : couvre **`80.0 %`** des heures de 2010, comme prévu.
+- **L'erreur est le soir** : `0.15` kWh la nuit, `0.64` kWh à 21 h ; la forme de la journée est juste, les pics d'appareils ne se placent pas à l'heure près.
+
+<p align="center">
+  <img src="images/hhpwr_model_scores.png" alt="HHPWR Model Scores" width="75%" /><br/>
+  <sub><b>Figure 1. Erreur horaire en 2010.</b> Trois bases naïves et LightGBM.</sub>
+</p>
+
+---
+
+## Environnement, Territoire & Mobilité (44-48)
+
+### 44. [AQPMB - Beijing PM2.5: Gap Audit, 1-24 h Forecasts, Exceedance Alerts and Wind Cleaning (43 824 Hours)](https://github.com/elm-as/AQPMB)
 > **Dépôt officiel** : [`elm-as/AQPMB`](https://github.com/elm-as/AQPMB) &bull; **Cible** : `Concentration PM2.5 à 1, 6 et 24 h & Alerte au-delà de 75 µg/m³`
 
 #### A. Problématique Qualité de l'Air
@@ -1649,7 +1723,7 @@ Une alerte sanitaire ou une restriction de circulation se décide plusieurs heur
 
 ---
 
-### 42. [AIRQL - Low-Cost Gas Sensors: Missing Codes, a Computed Reference and Calibration Drift (9 357 Hours)](https://github.com/elm-as/AIRQL)
+### 45. [AIRQL - Low-Cost Gas Sensors: Missing Codes, a Computed Reference and Calibration Drift (9 357 Hours)](https://github.com/elm-as/AIRQL)
 > **Dépôt officiel** : [`elm-as/AIRQL`](https://github.com/elm-as/AIRQL) &bull; **Cible** : `CO de Référence à partir de Capteurs Bon Marché`
 
 #### A. Problématique Environnement
@@ -1684,7 +1758,7 @@ Remplacer un analyseur certifié par cinq capteurs à oxyde métallique. Donnée
 
 ---
 
-### 43. [CVTYP - Forest Cover Type: Random Splits, Neighbouring Cells and a Wilderness Area Never Seen (581 012 Cells)](https://github.com/elm-as/CVTYP)
+### 46. [CVTYP - Forest Cover Type: Random Splits, Neighbouring Cells and a Wilderness Area Never Seen (581 012 Cells)](https://github.com/elm-as/CVTYP)
 > **Dépôt officiel** : [`elm-as/CVTYP`](https://github.com/elm-as/CVTYP) &bull; **Données** : UCI 31, *Covertype* (forêt nationale de Roosevelt, Colorado)
 
 #### A. Problématique
@@ -1707,7 +1781,7 @@ Prédire l'essence dominante d'une parcelle de 30 m à partir du relief et du so
 
 ---
 
-### 44. [BKSHR - Bike Sharing Demand: Hourly Audit, Day-Ahead Forecasts and Weather Response (17 379 Hours)](https://github.com/elm-as/BKSHR)
+### 47. [BKSHR - Bike Sharing Demand: Hourly Audit, Day-Ahead Forecasts and Weather Response (17 379 Hours)](https://github.com/elm-as/BKSHR)
 > **Dépôt officiel** : [`elm-as/BKSHR`](https://github.com/elm-as/BKSHR) &bull; **Cible** : `Locations Horaires à J+1, Occasionnels vs Abonnés`
 
 #### A. Problématique Mobilité Urbaine
@@ -1743,7 +1817,7 @@ Un opérateur de vélos en libre-service rééquilibre ses stations et planifie 
 
 ---
 
-### 45. [MTTRF - Interstate Traffic: Repeated Hours, a Midnight-Only Holiday Flag and Day-Ahead Forecasts (48 204 Rows)](https://github.com/elm-as/MTTRF)
+### 48. [MTTRF - Interstate Traffic: Repeated Hours, a Midnight-Only Holiday Flag and Day-Ahead Forecasts (48 204 Rows)](https://github.com/elm-as/MTTRF)
 > **Dépôt officiel** : [`elm-as/MTTRF`](https://github.com/elm-as/MTTRF) &bull; **Cible** : `Véhicules par Heure, Prévision à J+1`
 
 #### A. Problématique Mobilité
@@ -1778,9 +1852,9 @@ Prévoir le trafic horaire du lendemain sur l'I-94 (Minneapolis-St Paul). Donné
 
 ---
 
-## Client, Commerce & Société (46-54)
+## Client, Commerce & Société (49-58)
 
-### 46. [CLVBG - Customer Lifetime Value: BG/NBD + Gamma-Gamma vs LightGBM and the Seasonality Trap (Online Retail II 1.07M Lines)](https://github.com/elm-as/CLVBG)
+### 49. [CLVBG - Customer Lifetime Value: BG/NBD + Gamma-Gamma vs LightGBM and the Seasonality Trap (Online Retail II 1.07M Lines)](https://github.com/elm-as/CLVBG)
 > **Dépôt officiel** : [`elm-as/CLVBG`](https://github.com/elm-as/CLVBG) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/CLVBG/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Valeur Client, Achats et Chiffre d'Affaires du Semestre Suivant, P(alive) & Ciblage`
 
 #### A. Problématique Valeur Client & Budget Marketing
@@ -1817,7 +1891,7 @@ Une équipe marketing fixe ses budgets de fidélisation et choisit ses cibles à
 
 ---
 
-### 47. [OSPIN - Online Shoppers: Page-Value Leakage, Holiday Shift and Buyer Targeting (12 330 Sessions)](https://github.com/elm-as/OSPIN)
+### 50. [OSPIN - Online Shoppers: Page-Value Leakage, Holiday Shift and Buyer Targeting (12 330 Sessions)](https://github.com/elm-as/OSPIN)
 > **Dépôt officiel** : [`elm-as/OSPIN`](https://github.com/elm-as/OSPIN) &bull; **Cible** : `Achat dans la Session, Prédit sans Information Postérieure`
 
 #### A. Problématique E-Commerce
@@ -1853,7 +1927,7 @@ Une boutique en ligne veut repérer les visiteurs prêts à acheter. Données : 
 
 ---
 
-### 48. [SCLDO - Supply Chain Late-Delivery & SLA Risk Intelligence (Olist 9 Tables)](https://github.com/elm-as/SCLDO)
+### 51. [SCLDO - Supply Chain Late-Delivery & SLA Risk Intelligence (Olist 9 Tables)](https://github.com/elm-as/SCLDO)
 > **Dépôt officiel** : [`elm-as/SCLDO`](https://github.com/elm-as/SCLDO) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/SCLDO/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Supply Chain E-Commerce, Risque de Retard Pré-Expédition & Politique SLA`
 
 #### A. Problématique & Enjeux Opérationnels
@@ -1887,7 +1961,7 @@ Sur le jeu relationnel réel `olistbr/brazilian-ecommerce` (**9 tables**, `99 44
 
 ---
 
-### 49. [HTLBK - Hotel Cancellations: Check-in Leaks, Duplicate Bookings and an Honest 2017 Test (119 390 Bookings)](https://github.com/elm-as/HTLBK)
+### 52. [HTLBK - Hotel Cancellations: Check-in Leaks, Duplicate Bookings and an Honest 2017 Test (119 390 Bookings)](https://github.com/elm-as/HTLBK)
 > **Dépôt officiel** : [`elm-as/HTLBK`](https://github.com/elm-as/HTLBK) &bull; **Cible** : `Annulation d'une Réservation d'Hôtel`
 
 #### A. Problématique Hôtellerie
@@ -1922,7 +1996,7 @@ Prévoir les annulations pour piloter la surréservation. Données : Hotel Booki
 
 ---
 
-### 50. [APSAT - Airline Passenger Satisfaction: Data Audit, Survey vs Booking Predictors and Service Priorities (103 905 Answers)](https://github.com/elm-as/APSAT)
+### 53. [APSAT - Airline Passenger Satisfaction: Data Audit, Survey vs Booking Predictors and Service Priorities (103 905 Answers)](https://github.com/elm-as/APSAT)
 > **Dépôt officiel** : [`elm-as/APSAT`](https://github.com/elm-as/APSAT) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/APSAT/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Satisfaction Globale du Passager, Leviers de Service par Segment & Effet des Retards`
 
 #### A. Problématique Expérience Client Aérienne
@@ -1960,7 +2034,7 @@ Une compagnie aérienne demande à ses passagers de noter 14 services de 1 à 5 
 
 ---
 
-### 51. [HPAVM - Automated Valuation of King County Homes: Validation Protocols, Conformal Intervals and Lending Risk (2014-2015)](https://github.com/elm-as/HPAVM)
+### 54. [HPAVM - Automated Valuation of King County Homes: Validation Protocols, Conformal Intervals and Lending Risk (2014-2015)](https://github.com/elm-as/HPAVM)
 > **Dépôt officiel** : [`elm-as/HPAVM`](https://github.com/elm-as/HPAVM) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/HPAVM/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Prix de Vente des Logements, Intervalles Conformes & LTV Réelle d'un Refinancement`
 
 #### A. Problématique Évaluation Immobilière & Crédit Hypothécaire
@@ -1998,7 +2072,7 @@ Un modèle d'évaluation automatisée (AVM) donne un prix à un logement sans ex
 
 ---
 
-### 52. [STDPF - Student Performance: Zero-Grade Audit, Staged Early Warning and Tutoring Capacity (1 044 Enrolments)](https://github.com/elm-as/STDPF)
+### 55. [STDPF - Student Performance: Zero-Grade Audit, Staged Early Warning and Tutoring Capacity (1 044 Enrolments)](https://github.com/elm-as/STDPF)
 > **Dépôt officiel** : [`elm-as/STDPF`](https://github.com/elm-as/STDPF) &bull; **Cible** : `Échec de l'Année (note finale < 10/20), Prédit à l'Inscription puis après Chaque Période`
 
 #### A. Problématique Éducation
@@ -2035,7 +2109,7 @@ Quels élèves vont échouer, et à quel moment l'établissement peut-il le savo
 
 ---
 
-### 53. [ADLTF - Adult Income: Fairness Audit, Blind Features, Proxies and Threshold Policies (48 842 Records)](https://github.com/elm-as/ADLTF)
+### 56. [ADLTF - Adult Income: Fairness Audit, Blind Features, Proxies and Threshold Policies (48 842 Records)](https://github.com/elm-as/ADLTF)
 > **Dépôt officiel** : [`elm-as/ADLTF`](https://github.com/elm-as/ADLTF) &bull; **Cible** : `Revenu > 50K $, Taux par Sexe et par Origine`
 
 #### A. Problématique Équité Algorithmique
@@ -2071,7 +2145,7 @@ Un modèle de revenu sert de filtre. Traite-t-il les femmes et les hommes de la 
 
 ---
 
-### 54. [GGVCF - Global Gun Violence & Civilian Firearms (2000-2024)](https://github.com/elm-as/GGVCF)
+### 57. [GGVCF - Global Gun Violence & Civilian Firearms (2000-2024)](https://github.com/elm-as/GGVCF)
 > **Dépôt officiel** : [`elm-as/GGVCF`](https://github.com/elm-as/GGVCF) &bull; **Dashboard** : [`artifacts/dashboard.html`](https://github.com/elm-as/GGVCF/blob/main/artifacts/dashboard.html) &bull; **Cible** : `Économétrie Causale & Criminologie`
 
 #### A. Problématique & Enjeux Fondamentaux
@@ -2101,9 +2175,33 @@ Dans le débat international sur les politiques publiques de sécurité, une ass
 
 ---
 
-## Business Intelligence & Data Engineering (55-60)
+### 58. [NWSPP - Online News Popularity: Random vs Forward Split, Label Age and an Editor's View (39 644 Articles)](https://github.com/elm-as/NWSPP)
+> **Dépôt officiel** : [`elm-as/NWSPP`](https://github.com/elm-as/NWSPP) &bull; **Données** : UCI 332, *Online News Popularity*
 
-Six systèmes de données de bout en bout, sans modèle prédictif : extraction, chargement idempotent, entrepôt **DuckDB**, transformations et tests **dbt**, rapport HTML autonome. Chaque dépôt suit la même charte `ELMAS.md` (couches `core`, `ingestion`, `transformation`, `reporting`).
+#### A. Problématique
+L'article d'origine prédit si un article de Mashable sera populaire (au moins 1 400 partages) par validation croisée aléatoire. Le résultat tient-il quand on entraîne sur le passé et teste sur le futur, et qu'apporte-t-il à une rédaction ?
+
+#### B. Démarche
+1. **Dates** tirées des URL ; `timedelta` place tous les articles dans la même semaine de collecte (début janvier 2015).
+2. **Validations** : aléatoire 5 plis, découpage au 1er juillet 2014, test mois par mois sur 2014 ; ablation des groupes de variables suspects (`kw_*`, `self_reference_*`).
+3. **Vue rédaction** : mettre en avant les 10 % d'articles aux partages prédits les plus élevés.
+
+#### C. Résultats Clés
+- **AUC `0.738`** en aléatoire comme en chronologique ; de `0.69` à `0.78` selon le mois, sans dérive.
+- **Pas de raccourci caché** : retirer les statistiques de mots-clés coûte `0.013` d'AUC, les partages des articles cités `0.006`.
+- **Âge de l'étiquette** : les articles de moins de 90 jours à la collecte sont populaires à `47-49 %`, contre `54-56 %` pour les plus anciens.
+- **Rédaction** : le top 10 % capte `2.4 fois` plus d'articles viraux que le hasard, mais le modèle n'explique que `15 %` de la variance des partages.
+
+<p align="center">
+  <img src="images/nwspp_validation_schemes.png" alt="NWSPP Validation Schemes" width="75%" /><br/>
+  <sub><b>Figure 1. Validation aléatoire contre chronologique, et ablation.</b></sub>
+</p>
+
+---
+
+## Business Intelligence & Data Engineering (59-65)
+
+Sept systèmes de données de bout en bout, sans modèle prédictif : extraction, chargement idempotent, entrepôt **DuckDB**, transformations et tests **dbt**, rapport HTML autonome. Chaque dépôt suit la même charte `ELMAS.md` (couches `core`, `ingestion`, `transformation`, `reporting`).
 
 | Projet | Source | Volume | Entrepôt | Tests | Point clé |
 |---|---|---|---|---|---|
@@ -2113,8 +2211,9 @@ Six systèmes de données de bout en bout, sans modèle prédictif : extraction,
 | **DVBKE** | Trajets Divvy mensuels (ZIP/CSV) | 2 215 322 trajets | Fait incrémental + snapshot SCD2, 9 modèles | 13 dbt + 9 pytest | Les identifiants de station ne sont pas des clés : 5 ont été réattribués à 10-29 km d'un mois sur l'autre. |
 | **CIGBR** | API Carbon Intensity (JSON, fenêtres de 14 jours) | 17 568 demi-heures | Grille UTC + heure locale, 7 modèles | 11 dbt + 10 pytest | Fenêtres qui se chevauchent, demi-heures manquantes, jours de 46 et 50 demi-heures ; lire l'UTC comme heure locale fausse l'été de 20 g. |
 | **USGEQ** | API FDSN de l'USGS (CSV, fenêtres mensuelles) | 155 899 événements | Fait par événement + 8 marts, 10 modèles | 10 dbt + 12 pytest | Limite de 20 000 lignes par requête, 3 716 non-séismes, 12 échelles de magnitude, un identifiant qui change en 30 min ; un comptage brut est une carte des sismomètres. |
+| **EUSTX** | API Eurostat (JSON-stat, 6 requêtes) | 67 028 observations | Fait pays-mois + 6 marts, 8 modèles | 10 dbt + 10 pytest | L'UE27 se reconstruit à 0.028 pp près, mais paraît avant que tous les pays aient publié ; trois pays publient leur tendance comme série corrigée. |
 
-### 55. [NYTLC - NYC Yellow Taxi ETL: Idempotent Landing, Quality Quarantine, a dbt Star Schema and a Revenue Report (9.55 M Trips)](https://github.com/elm-as/NYTLC)
+### 59. [NYTLC - NYC Yellow Taxi ETL: Idempotent Landing, Quality Quarantine, a dbt Star Schema and a Revenue Report (9.55 M Trips)](https://github.com/elm-as/NYTLC)
 > **Dépôt officiel** : [`elm-as/NYTLC`](https://github.com/elm-as/NYTLC) &bull; **Livrable** : `Rapport Mensuel Qualité & Chiffre d'Affaires`
 
 #### A. Problématique
@@ -2137,7 +2236,7 @@ Combien la flotte de taxis jaunes a-t-elle encaissé au premier trimestre 2024 ?
 
 ---
 
-### 56. [UKPPD - England & Wales House Prices: Price Paid ETL, Update Records, Category B and a Mix-Adjusted Market Report (1.79 M Sales)](https://github.com/elm-as/UKPPD)
+### 60. [UKPPD - England & Wales House Prices: Price Paid ETL, Update Records, Category B and a Mix-Adjusted Market Report (1.79 M Sales)](https://github.com/elm-as/UKPPD)
 > **Dépôt officiel** : [`elm-as/UKPPD`](https://github.com/elm-as/UKPPD) &bull; **Livrable** : `Rapport Marché Immobilier Angleterre & Pays de Galles`
 
 #### A. Problématique
@@ -2160,7 +2259,7 @@ Le registre foncier publie toutes les ventes résidentielles, mais mélange vent
 
 ---
 
-### 57. [WBDEV - World Bank API ETL: Paginated Snapshots, Aggregates Mixed with Countries, Coverage and a Country Scorecard (217 Economies)](https://github.com/elm-as/WBDEV)
+### 61. [WBDEV - World Bank API ETL: Paginated Snapshots, Aggregates Mixed with Countries, Coverage and a Country Scorecard (217 Economies)](https://github.com/elm-as/WBDEV)
 > **Dépôt officiel** : [`elm-as/WBDEV`](https://github.com/elm-as/WBDEV) &bull; **Livrable** : `Tableau de Bord Pays (Dernière Valeur Disponible)`
 
 #### A. Problématique
@@ -2183,7 +2282,7 @@ L'API de la Banque mondiale renvoie pays et agrégats (régions, groupes de reve
 
 ---
 
-### 58. [DVBKE - Divvy Bike Share ETL: Month-by-Month Loads, an Incremental Fact, an SCD2 Station Snapshot and a Monthly Report (2.22 M Rides)](https://github.com/elm-as/DVBKE)
+### 62. [DVBKE - Divvy Bike Share ETL: Month-by-Month Loads, an Incremental Fact, an SCD2 Station Snapshot and a Monthly Report (2.22 M Rides)](https://github.com/elm-as/DVBKE)
 > **Dépôt officiel** : [`elm-as/DVBKE`](https://github.com/elm-as/DVBKE) &bull; **Livrable** : `Rapport Mensuel Vélos en Libre-Service`
 
 #### A. Problématique
@@ -2206,7 +2305,7 @@ Divvy (Chicago) publie un fichier de trajets par mois. Les stations changent de 
 
 ---
 
-### 59. [CIGBR - Great Britain Grid Carbon Intensity ETL: 14-Day API Windows, Overlaps, Clock Changes and a Grid Report (17 568 Half-Hours)](https://github.com/elm-as/CIGBR)
+### 63. [CIGBR - Great Britain Grid Carbon Intensity ETL: 14-Day API Windows, Overlaps, Clock Changes and a Grid Report (17 568 Half-Hours)](https://github.com/elm-as/CIGBR)
 > **Dépôt officiel** : [`elm-as/CIGBR`](https://github.com/elm-as/CIGBR) &bull; **Livrable** : `Rapport Carbone du Réseau Britannique`
 
 #### A. Problématique
@@ -2229,7 +2328,7 @@ Mesurer, demi-heure par demi-heure, le CO2 de l'électricité britannique en 202
 
 ---
 
-### 60. [USGEQ - USGS Earthquake Catalogue ETL: Month Windows under an API Limit, Non-Earthquakes, Twelve Magnitude Scales and Network Completeness (155 899 Events)](https://github.com/elm-as/USGEQ)
+### 64. [USGEQ - USGS Earthquake Catalogue ETL: Month Windows under an API Limit, Non-Earthquakes, Twelve Magnitude Scales and Network Completeness (155 899 Events)](https://github.com/elm-as/USGEQ)
 > **Dépôt officiel** : [`elm-as/USGEQ`](https://github.com/elm-as/USGEQ) &bull; **Source** : API FDSN de l'USGS (catalogue ComCat)
 
 #### A. Problématique
@@ -2252,7 +2351,31 @@ Mesurer, demi-heure par demi-heure, le CO2 de l'électricité britannique en 202
 
 ---
 
-## De l'Entrepôt au Modèle : Data Science sur les Produits BI (61-63)
+### 65. [EUSTX - Eurostat Monthly Unemployment ETL: Rebuilding the EU27 Rate, Trend Posing as Seasonal Adjustment and Uneven Coverage (67 028 Observations)](https://github.com/elm-as/EUSTX)
+> **Dépôt officiel** : [`elm-as/EUSTX`](https://github.com/elm-as/EUSTX) &bull; **Source** : API de diffusion d'Eurostat, jeu `une_rt_m` (CC BY 4.0)
+
+#### A. Problématique
+Le taux de chômage européen publié chaque mois peut-il être reconstruit à partir des pays membres, et que cache la série (trous, signalements, méthodes d'ajustement) ?
+
+#### B. Démarche
+1. **Extraction** : six requêtes JSON-stat (taux et nombre × brut, corrigé des variations saisonnières, tendance), structure et filtres vérifiés, écriture via fichier `.partial`, un instantané par jour.
+2. **Chargement idempotent** dans DuckDB : cellules JSON-stat aplaties en lignes, drapeaux de statut conservés, manifeste SHA-256.
+3. **dbt** (19 nœuds) : `stg_observations`, `fct_unemployment`, 6 marts, liste des 27 membres en seed, tests dont `assert_eu_recompute_close` (écart UE27 au plus 0.1 pp).
+
+#### C. Résultats Clés
+- **UE27 reconstruite** à **`0.028 pp`** en moyenne (`0.075` au plus) sur 320 mois : la population active est déduite de taux publiés à une décimale.
+- **Publié avant tous les pays** : en octobre 2026 Malte n'a pas publié, mais le total européen dépasse de 11 000 la somme des 26 autres.
+- **Allemagne, Pays-Bas et Islande** : la série « corrigée des variations saisonnières » est identique à la tendance chaque mois ; ailleurs l'écart va jusqu'à 8.2 pp (Macédoine du Nord, avril 2013).
+- **Couverture** : Malte, Suisse, Türkiye et Bosnie-Herzégovine ont deux mois de retard ; les États-Unis n'ont pas d'octobre 2025.
+
+<p align="center">
+  <img src="images/eustx_eu_recompute.png" alt="EUSTX EU Recompute" width="75%" /><br/>
+  <sub><b>Figure 1. Taux UE27 reconstruit moins taux publié.</b> En rouge, un mois où un membre manque.</sub>
+</p>
+
+---
+
+## De l'Entrepôt au Modèle : Data Science sur les Produits BI (66-68)
 
 Trois projets de Data Science qui partent des entrepôts construits plus haut au lieu de fichiers bruts. Chacun lit une table testée par dbt (ou la copie Parquet versionnée dans son dépôt), puis suit la structure habituelle des projets de modélisation (`core`, `ingestion`, `features`, `modeling`, `evaluation`, `visualization`).
 
@@ -2262,7 +2385,7 @@ Trois projets de Data Science qui partent des entrepôts construits plus haut au
 | **DVDMD** | DVBKE | `fct_rides` + `mart_station_history` | Prévoir les départs du lendemain par station | 11 pytest | Sans météo, le modèle égale une moyenne par station et jour ; avec météo, l'erreur des jours de pluie est presque divisée par deux. |
 | **WBLEX** | WBDEV | `fct_indicator_values` + `dim_country` | Expliquer l'espérance de vie d'un pays | 11 pytest | Mélanger les années d'un pays divise l'erreur apparente par deux ; sur des pays inédits, une droite vaut le boosting. |
 
-### 61. [CIFCT - Forecasting Great Britain's Carbon Intensity from the CIGBR Warehouse (Six Horizons, 17 568 Half-Hours)](https://github.com/elm-as/CIFCT)
+### 66. [CIFCT - Forecasting Great Britain's Carbon Intensity from the CIGBR Warehouse (Six Horizons, 17 568 Half-Hours)](https://github.com/elm-as/CIFCT)
 > **Dépôt officiel** : [`elm-as/CIFCT`](https://github.com/elm-as/CIFCT) &bull; **Source** : [`CIGBR`](https://github.com/elm-as/CIGBR) `marts.fct_half_hours`
 
 #### A. Problématique
@@ -2285,7 +2408,7 @@ Jusqu'à quelle échéance l'historique de l'intensité carbone suffit-il pour l
 
 ---
 
-### 62. [DVDMD - Next-Day Demand at 100 Divvy Stations from the DVBKE Warehouse (Weather as the Missing Input)](https://github.com/elm-as/DVDMD)
+### 67. [DVDMD - Next-Day Demand at 100 Divvy Stations from the DVBKE Warehouse (Weather as the Missing Input)](https://github.com/elm-as/DVDMD)
 > **Dépôt officiel** : [`elm-as/DVDMD`](https://github.com/elm-as/DVDMD) &bull; **Source** : [`DVBKE`](https://github.com/elm-as/DVBKE) `marts.fct_rides`
 
 #### A. Problématique
@@ -2308,7 +2431,7 @@ Prévoir la veille le nombre de départs de chaque station, pour redistribuer le
 
 ---
 
-### 63. [WBLEX - Life Expectancy from the WBDEV Warehouse: Three Ways to Validate a Country Model (212 Countries)](https://github.com/elm-as/WBLEX)
+### 68. [WBLEX - Life Expectancy from the WBDEV Warehouse: Three Ways to Validate a Country Model (212 Countries)](https://github.com/elm-as/WBLEX)
 > **Dépôt officiel** : [`elm-as/WBLEX`](https://github.com/elm-as/WBLEX) &bull; **Source** : [`WBDEV`](https://github.com/elm-as/WBDEV) `marts.fct_indicator_values`
 
 #### A. Problématique
@@ -2346,7 +2469,7 @@ L'orchestration des dépôts satellites et la cohérence de livraison entre le h
 
 ## Clonage & Reproduction Intégrale
 
-Pour cloner l'ensemble du hub et l'intégralité de ses 63 sous-modules en une seule commande :
+Pour cloner l'ensemble du hub et l'intégralité de ses 68 sous-modules en une seule commande :
 
 ```bash
 git clone --recurse-submodules https://github.com/elm-as/DataScience.git
@@ -2375,7 +2498,7 @@ Consultez **[`ELMAS.md`](./ELMAS.md)** pour le manifeste complet des règles de 
 |---|---|
 | **Auteur** | Elmas Tresor Oulobo, ElmasCore Research & Engineering |
 | **GitHub** | [@elm-as](https://github.com/elm-as) |
-| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 63 systèmes sous forme de sous-modules Git |
+| **Dépôt parent (hub)** | [`elm-as/DataScience`](https://github.com/elm-as/DataScience) : point d'entrée unique qui référence les 68 systèmes sous forme de sous-modules Git |
 | **Sous-dépôts** | `https://github.com/elm-as/<CODE>` (ex. [`elm-as/HPAVM`](https://github.com/elm-as/HPAVM), [`elm-as/RCPRB`](https://github.com/elm-as/RCPRB)) |
 
 Questions, retours ou propositions de collaboration : ouvrez une *issue* sur le dépôt parent [`elm-as/DataScience`](https://github.com/elm-as/DataScience/issues) ou sur le sous-dépôt concerné.
