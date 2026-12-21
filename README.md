@@ -133,7 +133,7 @@ Imagerie, épidémiologie, réadmissions, télésurveillance et capteurs portés
 | 29 | [**HREOP**](#29-hreop---hospital-30-day-readmission--clinical-triage-optimization-130-us-hospitals) | Clinique & Triage HRRP | 99 343 séjours (69 990 patients) | LightGBM Patient GroupKFold | **0.6787 AUC · +$4.42M HRRP** | Purger décès/hospice et grouper par patient élimine 41.57 % de fuite ; le Top 15 % maximise l'économie nette. |
 | 30 | [**PKTLM**](#30-pktlm---parkinsons-telemonitoring-patient-leakage-unseen-patient-error-and-within-patient-tracking-5-875-recordings) | Santé Connectée / Neurologie | 5 875 enregistrements (42 patients) | Moyenne, ridge, LightGBM, CV par patient | **R² 0.89 → -0.57** | Le score publié reconnaît le patient ; sur un patient inédit, la voix ne bat pas la moyenne et ne suit pas son évolution (r 0.02). |
 | 31 | [**HARSM**](#31-harsm---smartphone-activity-recognition-shuffled-windows-vs-people-the-model-has-never-seen-10-299-windows-30-volunteers) | Santé connectée / Capteurs portés | 10 299 fenêtres (30 volontaires) | Logistique vs LightGBM, CV par personne | **Exactitude 99.2 % → 95.4 %** | Mélanger les fenêtres cache 5/6 des erreurs ; sur une personne inédite la logistique gagne, et assis/debout reste la faiblesse. |
-| 32 | [**ISML**](#32-isml---impact-of-social-media-on-life-architecture-tri-cohortes--6-532-sujets-sur-113-pays) | Chronobiologie & Dépression | 6 532 sujets (113 pays) | GBDT Pondéré + Youden + OLS | **0.9962 Dépression AUC / 98.69% Acc** | Le ratio écran/sommeil > 1.0 déclenche +179% de stress ; l'activité physique constitue un bouclier protecteur (-84% de dépression). |
+| 32 | [**ISML**](#32-isml---impact-of-social-media-on-life-architecture-tri-cohortes--6-532-sujets-sur-113-pays) | Chronobiologie & Dépression | 6 532 sujets (113 pays) | GBDT Pondéré + Youden + OLS | **0.9962 Dépression AUC / 98.69% Acc** (données simulées) | Les étiquettes suivent quelques seuils : le stress perçu seul donne 92 % d'exactitude. Les scores mesurent la règle qui a généré les données. |
 | 33 | [**OBSYN**](#33-obsyn---obesity-levels-survey-separating-515-real-answers-from-1-596-synthetic-rows-uci-544) | Santé publique / Données synthétiques | 2 111 lignes, dont 515 réelles (24.4 %) | Logistique vs LightGBM, 4 validations, détecteur de lignes synthétiques | **Exactitude 85.3 % → 52.4 %** | 76 % des lignes sont générées par SMOTE ; sur les seules lignes réelles, les habitudes de vie battent à peine la classe majoritaire (55.7 %). |
 
 ### Industrie, Énergie & Matériaux
@@ -1172,6 +1172,7 @@ La pneumonie pédiatrique constitue la première cause infectieuse de mortalité
 - **Détection des Pneumonies Virales** : **`100.0%` (148/148)** sans aucune omission.
 - **Détection des Pneumonies Bactériennes** : **`98.76%` (239/242)**.
 - **Discrimination Globale** : **`0.9415` ROC-AUC** et **`0.9632` PR-AUC** sur les 624 patients test.
+- **Spécificité** : **`33.3%`** (78 enfants sains sur 234) : le modèle signale deux enfants sains sur trois. Le seuil, pas le réseau, est à revoir.
 
 <p align="center">
   <img src="images/pneumonia_gradcam_panel.png" alt="Pneumonia Grad-CAM Panel" width="88%" /><br/>
@@ -1329,6 +1330,7 @@ Pour éliminer les biais d'échantillonnage géographique et démographique, ISM
 </p>
 
 #### C. Résultats Métriques Clés
+- **Avertissement (décembre 2026)** : ces jeux ont les marques de données simulées. Un arbre de profondeur 3 sur le seul stress perçu atteint 92,1 % (classe majoritaire : 81,8 %), et 4 variables suffisent pour une AUC de 0,98 chez les adolescents. Les scores ci-dessous mesurent la règle de génération, pas un phénomène clinique.
 - **Cohorte 1 (Impact Global 3 Classes)** : **`98.69%` Précision**, **`0.9654` Macro F1**, **`0.9461` F1** sur la classe rare critique `Négatif`.
 - **Cohorte 1 (Stress Psychométrique PSS)** : **`0.6332` $R^2$**, **$\rho = 0.7500$ ($p < 10^{-15}$)** de corrélation de rang de Spearman.
 - **Cohorte 2 (Atlas 113 Nations)** : **$r = -0.6668$** entre addiction et santé mentale ; **$r = +0.6642$** entre addiction et conflits ; **$61.42\%$** des étudiants rapportent un impact négatif sévère sur leurs études.
