@@ -108,7 +108,7 @@ Risque de marché, taux, dépôts, stress-tests bancaires, portefeuilles et pré
 | 18 | [**EQPRD**](#18-eqprd---predicting-the-us-equity-premium-out-of-sample-goyal-welch-predictors-combinations-and-machine-learning-1965-2023) | Allocation d'Actifs | 11 prédicteurs × 706 mois (1965-2023) | OLS univariées, combinaison, ridge, forêt aléatoire | **R² 0.60 % (Clark-West p = 0.005) · +94 bps/an** | Goyal-Welch tiennent : la flexibilité dégrade (régression complète -4.77 %) ; la moyenne des prévisions bat la référence et la prévisibilité vit dans les récessions. |
 | 19 | [**INFMD**](#19-infmd---us-inflation-forecasting-random-forest-vs-shrinkage-vs-random-walk-fred-md-1959-2025) | Prévision Macroéconomique | 126 séries FRED-MD × 1959-2025 (1 694 prévisions) | Marche aléatoire vs AR, facteurs, Ridge, LASSO, forêt aléatoire | **RMSE 0.84 × marche aléatoire à 12 mois (p = 0.044)** | Seule la forêt bat la règle naïve à tous les horizons ; aucun modèle n'a anticipé le choc 2021-2022 (1.4 à 2.1 points sous l'inflation réalisée). |
 | 20 | [**RCPRB**](#20-rcprb---us-recession-probabilities-in-pseudo-real-time-yield-curve-probit-vs-logit-and-lightgbm-1980-2026) | Cycle Économique | 9 séries FRED × 800 mois (562 prévisions) | Probit courbe des taux, probit financier, logit, LightGBM | **AUC 0.92 à 3 mois · 0.78 à 12 mois** | Le modèle riche gagne à court terme, la courbe des taux à 12 mois ; son signal le plus fort (73 % en 2023) a été sa seule fausse alerte. |
-| 21 | [**GCMDL**](#21-gcmdl---global-crypto-market-dynamics--liquidity-2026) | Microstructure Crypto | 1 000 crypto-actifs | Soft-Voting GBDT + Youden | **0.9996 Tail-Risk AUC** | Un faible ratio de flottant avec fort overhang FDV prédit à 99.9% un effondrement supérieur à -85% du pic. |
+| 21 | [**GCMDL**](#21-gcmdl---global-crypto-market-dynamics--liquidity-2026) | Microstructure Crypto | 1 000 crypto-actifs | Soft-Voting GBDT + Youden | **0.847 Tail-Risk AUC** | La moitié des 1 000 actifs a perdu plus de 85 % depuis son sommet ; sans les variables qui définissent les cibles, la liquidité reste difficile à prédire. |
 | 22 | [**FINSG**](#22-finsg---financial-narrative--systemic-graph-intelligence) | NLP & Risque Systémique | 501j · 240 dépêches · 12 titres | Scorer Lexical + Graphe Temporel | **0.6250 ROC-AUC · 0.6571 Macro-F1** | La propagation sur graphe pré-cutoff capture la contagion sectorielle sans fuite temporelle. |
 
 ### Assurance & Actuariat
@@ -975,15 +975,16 @@ Le marché mondial des crypto-actifs ($2.84 Trillions USD de capitalisation, 57.
 </p>
 
 #### C. Résultats Métriques Clés
-- **Classification du Turnover (Tâche 1)** : **`99.50%` Précision**, **`0.9958` Macro F1**, **`0.0141` Log-Loss**, **`0.0073` Brier Multi-Score**.
-- **Prédiction du Risque Extrême >85% (Tâche 2)** : **`0.9996` ROC-AUC**, **`0.9996` PR-AUC**, **`99.80%` Sensibilité**, **`99.80%` Spécificité**, **`0.0030` Brier Score**.
-- Attribution SHAP : Identification du ratio de flottant en circulation et du multiple FDV comme facteurs explicatifs majeurs (>92% de la variance).
+- **Correction de fuite (décembre 2026)** : une version précédente annonçait un F1 macro de 0,996 et une ROC-AUC de 0,9996. Ces scores étaient circulaires, car chaque cible était construite à partir d'une variable donnée en entrée au modèle. Ces variables sont désormais exclues de la tâche correspondante, et un test le vérifie.
+- **Classification du Turnover (Tâche 1)**, sans aucune variable de volume : **`0.398` Macro F1**, `39.1%` d'exactitude équilibrée (hasard : 25 %).
+- **Risque Extrême >85% (Tâche 2)**, sans la profondeur de baisse : **`0.847` ROC-AUC**, `0.849` PR-AUC, `84.7%` de sensibilité, `69.6%` de spécificité.
+- Les variables les plus utiles sont l'écart au plus bas historique et la capitalisation.
 
 #### D. Conclusion en Clair
 > [!IMPORTANT]
 > **Ce que montre l'étude concrètement** :
 > 1. **Une grosse valorisation crypto peut cacher un marché vide** : Plus de 40 % des 1 000 plus grosses cryptomonnaies manquent en réalité d'acheteurs. Dès que quelques gros porteurs vendent, le prix s'effondre instantanément.
-> 2. **Les projets qui gardent trop de tokens bloqués finissent presque toujours par s'écrouler** : Quand très peu de jetons circulent au lancement mais qu'une masse énorme reste à débloquer plus tard, le risque de chute de plus de 85 % est quasiment certain (prédit à 99.9 %). C'est un signal d'alerte simple à vérifier avant d'investir.
+> 2. **Sans le volume, la liquidité se devine mal** : la taille, l'offre en circulation et l'historique de prix ne séparent que les actifs les plus illiquides. La moitié des actifs a perdu plus de 85 % depuis son sommet, surtout les petits projets qui ne se sont jamais éloignés de leur plus bas. Ce recensement à une seule date décrit le marché ; il ne prévoit pas les baisses à venir.
 
 ---
 
